@@ -2,147 +2,147 @@
  "weather": {
   "cities": [
    {
-    "cond": "Mostly Sunny",
-    "hi": 58,
-    "lo": 38,
+    "cond": "Increasing Clouds",
+    "hi": 57,
+    "lo": 50,
     "name": "Baltimore",
     "rain": 0
    }
   ],
-  "date": "2026-11-28",
-  "updatedAt": "2026-11-28T12:05:00Z"
+  "date": "2026-11-29",
+  "updatedAt": "2026-11-29T11:40:02Z"
  },
  "digest": {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T12:10:00Z",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T11:41:04Z",
   "items": [
    {
-    "headline": "U.S. disables another ship trying to run Iran blockade",
+    "headline": "Supreme Court to rule on assault weapons bans",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/u-s-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports"
+      "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment"
      }
     ],
-    "summary": "U.S. Central Command said an aircraft fired precision munitions at the stern of the Palau-flagged Pacific Archer in the Gulf of Oman, disabling its propulsion without harming the crew. It is at least the 15th disclosed vessel the U.S. has disabled since the blockade of Iranian ports began."
+    "summary": "The Supreme Court will decide whether state bans on assault weapons violate the Second Amendment. PBS NewsHour frames the case through a Connecticut parent who lost a child to an AR-15-style rifle."
    },
    {
-    "headline": "Zelenskyy calls Trump's 'friend' remark about Putin strange",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-the-u-s-to-pressure-putin-calling-trumps-my-friend-remark-strange"
-     }
-    ],
-    "summary": "In a BBC interview, Ukrainian President Volodymyr Zelenskyy urged Washington to pressure Vladimir Putin and said of the Russian leader, \"He can't be a friend.\" President Trump defended his comments, saying, \"We want to make a deal. We want to stop the killing.\""
-   },
-   {
-    "headline": "Republicans signal openness to rethinking Trump's tariffs",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/republicans-rethink-tariffs-giving-democrats-an-opening-to-challenge-trump"
-     }
-    ],
-    "summary": "After midterm losses centered on rising costs, many congressional Republicans say they are open to reconsidering some tariffs, at least case by case. The shift follows the administration's proposal of new tariffs on China, the EU, Japan, South Korea, Taiwan and nine other partners."
-   },
-   {
-    "headline": "Storm outages ease as East Coast begins cleanup",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/heavy-rain-winds-down-as-power-remains-out-for-hundreds-of-thousands-on-the-east-coast"
-     }
-    ],
-    "summary": "More than 600,000 homes and businesses were still without power Friday morning, down from over 900,000 on Thursday, as heavy rain wound down. Crews carried out water rescues from New York to Virginia, including 39 people in Norfolk, and New York's Macy's parade was postponed to Saturday."
-   },
-   {
-    "headline": "Canada's top court upholds most of Quebec's religious-symbols ban",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants"
-     }
-    ],
-    "summary": "Canada's Supreme Court upheld most of Quebec's 2019 Bill 21, which bars public employees in positions of authority, such as teachers and police, from wearing religious symbols. Prime Minister Mark Carney said he respected the ruling but his government would not use the constitutional override the law relies on."
-   },
-   {
-    "headline": "Mexico files complaint over DEA crime tip line",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/mexicos-government-is-slamming-a-dea-crime-tip-line-as-foreign-interference-others-are-thrilled"
-     }
-    ],
-    "summary": "President Claudia Sheinbaum filed a formal complaint with the U.S. Embassy over an anonymous DEA tip line, which her government calls foreign interference. Some Mexicans, including a Sinaloa journalist, have welcomed the line amid frustration over cartel violence."
-   },
-   {
-    "headline": "Russia's Kaliningrad emerges as a NATO flashpoint",
-    "sources": [
-     {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/11/27/russian-exclave-kaliningrad-threat-nato-tensions-ukraine-war/"
-     }
-    ],
-    "summary": "Moscow announced about 47 billion rubles for two railway ferries to supply its Baltic exclave of Kaliningrad. Maritime incidents and rising tensions with NATO have made the territory a potential flashpoint."
-   },
-   {
-    "headline": "Thousands protest living costs in Puerto Rico",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/protesters-take-to-the-streets-in-puerto-ricos-capital-as-standard-of-living-deteriorates"
-     }
-    ],
-    "summary": "About 30 groups organized a Black Friday protest in San Juan over record electricity rates, the cost of living and failing services. The new residential power rate of 33.86 cents per kilowatt-hour compares with a U.S. mainland average of 18.3 cents."
-   },
-   {
-    "headline": "Depardieu ordered to stand trial for rape",
+    "headline": "School blast in eastern Afghanistan kills 7",
     "sources": [
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france"
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
      }
     ],
-    "summary": "French film star Gérard Depardieu has been ordered to stand trial for rape and sexual assault. The case is among the most prominent in France's reckoning with sexual violence."
+    "summary": "An explosion at a school in eastern Afghanistan killed seven people and wounded more than 90. Local officials said the blast appeared to start at a nearby explosives depot."
    },
    {
-    "headline": "Drones and a sniffer dog check on endangered orcas",
+    "headline": "COP31 talks end without fossil fuel deal",
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
+     }
+    ],
+    "summary": "U.N. climate talks failed to reach an agreement after negotiators split over whether the final text should mention fossil fuels. Several countries and the European Union refused to accept a final proposal without that language."
+   },
+   {
+    "headline": "Taiwan's opposition holds Taipei in local elections",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/science/using-a-drone-and-a-poop-sniffing-dog-scientists-perform-health-checks-on-endangered-orcas"
+      "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china"
      }
     ],
-    "summary": "Scientists are using drones to collect whale breath and a detection dog to find stool samples to monitor the 76 remaining Southern Resident killer whales in the Salish Sea. Researchers say restoring salmon runs is the most important step, as the Chinook salmon the orcas eat have shrunk sharply in size."
+    "summary": "The opposition Nationalist Party, or KMT, kept control of Taipei, its traditional stronghold, in Taiwan's local elections. China followed the vote closely."
+   },
+   {
+    "headline": "Israeli strike kills two Doctors Without Borders staff in Gaza",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news"
+     }
+    ],
+    "summary": "Doctors Without Borders condemned an Israeli strike that killed two of its staff members in Gaza. The same roundup reports an airstrike in Sanaa, Yemen, and a fire at a power plant in a Red Sea port."
+   },
+   {
+    "headline": "ACLU sues to stop unmasking of ICE critics online",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
+     }
+    ],
+    "summary": "A federal class action backed by the ACLU asks a court to block the Justice Department and Homeland Security from identifying anonymous social media critics of ICE. The suit argues those efforts violate free speech rights."
+   },
+   {
+    "headline": "Trump holds course despite midterm rebuke",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda"
+     }
+    ],
+    "summary": "An analysis finds President Trump has not shifted his priorities after voters' rebuke in the midterm elections. He has kept his focus on tariffs and related policies rather than on affordability concerns."
+   },
+   {
+    "headline": "El Niño rains flood rivers in Peru and Ecuador",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region"
+     }
+    ],
+    "summary": "Heavy rains linked to a powerful El Niño have pushed rivers over their banks in Peru and Ecuador. Ecuador has reported at least 34 deaths since late August."
+   },
+   {
+    "headline": "EPA finds no rise in contamination after Iowa detonation",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa"
+     }
+    ],
+    "summary": "The EPA said it found no increase in contamination after the Army detonated a stockpile of lead azide in Iowa. The finding is based on more than 1,500 samples taken before the blast and hundreds afterward."
+   },
+   {
+    "headline": "Musk's SpaceX stock pledge for children",
+    "sources": [
+     {
+      "name": "TIME",
+      "url": "https://time.com/article/2026/11/28/elon-musk-promised-spacex-stock-to-every-kid-in-america-who-qualifies-/"
+     }
+    ],
+    "summary": "Elon Musk has promised SpaceX stock to every child in America. TIME examines who would qualify under the pledge."
    }
   ],
-  "overview": "Thanksgiving storm outages fell from more than 900,000 customers Thursday to about 600,000 by Friday morning after water rescues from New York to Virginia. Many congressional Republicans said they are open to rethinking some of President Trump's tariffs after election losses driven by rising costs. Trump told U.S. service members that victory over Iran is \"at hand.\" Thousands marched in San Juan, Puerto Rico, against record electricity rates and failing public services. Los Angeles schools quietly switched off Google's AI features on student devices. An official confirmed hackers breached the Air Force's cloud computing platform earlier this year.\n\nAbroad, a U.S. aircraft disabled another blockade-running ship in the Gulf of Oman, and Kuwait formally protested to Iran over the drone strike that killed two Italians. Zelenskyy called Trump's description of Putin as a friend \"strange,\" and EU leaders will retry a 45 billion-euro Ukraine loan at a Dec. 17–18 summit. Ukrainian intelligence said North Korea has paused military support for Russia, and Iran told Seoul that foreign forces in the Gulf raise tensions as South Korea plans to widen its naval unit's area. Russia is funding new rail ferries to Kaliningrad amid NATO tensions. Canada's Supreme Court largely upheld Quebec's ban on religious symbols for public servants, and Mexico's Claudia Sheinbaum protested a DEA crime tip line. A French court ordered Gérard Depardieu to stand trial for rape and sexual assault, and Serbia's student movement nominated chemist Radomir Saicic for president. The U.N. warned hunger will worsen in 16 countries and regions, with Yemen, Somalia, Sudan and South Sudan most at risk."
+  "overview": "The Supreme Court agreed to decide whether state bans on assault weapons violate the Second Amendment. Regulators seized Indiana-based United Fidelity Bank, the largest U.S. bank failure since 2024, and handed its deposits to First Citizens Bank. An ACLU-backed lawsuit seeks to stop federal efforts to unmask anonymous online critics of ICE. The EPA said early sampling found no rise in contamination after the Army detonated a lead azide stockpile in Iowa. A magnitude 5 earthquake struck near Manhattan Beach, California, on Saturday, followed by more than 40 aftershocks. Macy's held its 100th Thanksgiving Day Parade on Saturday after weather forced a postponement.\n\nAbroad, U.N. climate talks ended without agreement after several countries and the EU rejected a final text that left out fossil fuels. Iran's Revolutionary Guard said a tanker caught fire after hitting a mine near the Strait of Hormuz, a claim not independently verified. Saudi-led forces said they intercepted a Houthi cruise missile aimed at Riyadh, and Pakistan will send troops to bolster Saudi defenses. Benjamin Netanyahu offered rival Gadi Eisenkot the first turn in a rotating Israeli unity government. An explosion at a school in eastern Afghanistan killed at least seven people. Taiwan's opposition KMT held Taipei in local elections as the ruling DPP made gains elsewhere. S&P cut France's credit outlook to negative. El Niño rains flooded rivers in Peru and Ecuador, and Uganda began Africa's first trial of an mRNA vaccine against the Bundibugyo Ebola strain."
  },
  "status": {
-  "lastRun": "2026-11-28T12:05:00Z",
+  "lastRun": "2026-11-29T11:40:02Z",
   "sources": {
    "e360": {
     "newCount": 0,
     "newest": "2026-11-25T15:25:00Z",
     "ok": true,
-    "stale": false
+    "stale": true
    },
    "npr": {
-    "newCount": 1,
-    "newest": "2026-11-27T11:59:02Z",
+    "newCount": 4,
+    "newest": "2026-11-28T14:28:45Z",
     "ok": true,
     "stale": true
    },
    "pbs": {
     "newCount": 10,
-    "newest": "2026-11-27T23:55:12Z",
+    "newest": "2026-11-28T22:57:54Z",
     "ok": true,
     "stale": false
    },
    "time": {
     "newCount": 1,
-    "newest": "2026-11-27T19:48:00Z",
+    "newest": "2026-11-28T12:00:00Z",
     "ok": true,
     "stale": true
    }
@@ -153,10 +153,45 @@
    "country": "ger",
    "group": "soccer",
    "name": "Bundesliga",
-   "note": "Niclas Füllkrug's 93rd-minute equalizer earned Werder Bremen a 3–3 draw with bottom side Gladbach, and leaders Dortmund host Leverkusen on Sunday after Bayern visit Hamburg.",
+   "note": "Bayern were held 0–0 at Hamburg and Paderborn routed Schalke 8–1, giving leaders Dortmund the chance to stretch their lead when they host Leverkusen on Sunday.",
    "order": 1,
    "phase": "Matchday 11 this weekend",
    "results": [
+    {
+     "as": 2,
+     "away": "Eintracht Frankfurt",
+     "home": "Stuttgart",
+     "hs": 2,
+     "t": "2026-11-28T17:30:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Bayern",
+     "home": "Hamburg",
+     "hs": 0,
+     "t": "2026-11-28T14:30:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Elversberg",
+     "home": "Köln",
+     "hs": 5,
+     "t": "2026-11-28T14:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Union Berlin",
+     "home": "Mainz",
+     "hs": 2,
+     "t": "2026-11-28T14:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Schalke",
+     "home": "Paderborn",
+     "hs": 8,
+     "t": "2026-11-28T14:30:00Z"
+    },
     {
      "as": 3,
      "away": "Gladbach",
@@ -178,41 +213,6 @@
      "home": "Augsburg",
      "hs": 3,
      "t": "2026-11-22T14:30:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Stuttgart",
-     "home": "Schalke",
-     "hs": 0,
-     "t": "2026-11-21T17:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Dortmund",
-     "home": "Gladbach",
-     "hs": 0,
-     "t": "2026-11-21T14:30:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Paderborn",
-     "home": "Leverkusen",
-     "hs": 4,
-     "t": "2026-11-21T14:30:00Z"
-    },
-    {
-     "as": 5,
-     "away": "RB Leipzig",
-     "home": "Union Berlin",
-     "hs": 1,
-     "t": "2026-11-21T14:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Freiburg",
-     "home": "Elversberg",
-     "hs": 0,
-     "t": "2026-11-21T14:30:00Z"
     }
    ],
    "table": [
@@ -227,12 +227,12 @@
      "w": 7
     },
     {
-     "d": 4,
+     "d": 5,
      "gd": 20,
-     "gp": 10,
+     "gp": 11,
      "l": 0,
      "pos": 2,
-     "pts": 22,
+     "pts": 23,
      "team": "Bayern",
      "w": 6
     },
@@ -279,19 +279,14 @@
    ],
    "upcoming": [
     {
-     "away": "Bayern",
-     "home": "Hamburg",
-     "t": "2026-11-28T14:30:00Z"
-    },
-    {
-     "away": "Eintracht Frankfurt",
-     "home": "Stuttgart",
-     "t": "2026-11-28T17:30:00Z"
-    },
-    {
      "away": "RB Leipzig",
      "home": "Freiburg",
      "t": "2026-11-29T14:30:00Z"
+    },
+    {
+     "away": "Augsburg",
+     "home": "Hoffenheim",
+     "t": "2026-11-29T16:30:00Z"
     },
     {
      "away": "Leverkusen",
@@ -299,71 +294,92 @@
      "t": "2026-11-29T18:30:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "championship": {
    "country": "eng",
    "group": "soccer",
    "name": "Championship",
-   "note": "Southampton beat leaders Middlesbrough 2–0 with goals from Ryan Manning and Finn Azaz; Southampton's total reflects a four-point deduction.",
+   "note": "Wolves drew 0–0 at Lincoln and West Brom beat Bristol City 1–0 to join Middlesbrough and Stoke on 35 points, while Southampton sit sixth on 31 after a four-point deduction.",
    "order": 2,
-   "phase": "Matchday 18 this weekend",
+   "phase": "Matchday 18 · Swansea–Cardiff Sunday",
    "results": [
     {
      "as": 0,
-     "away": "Middlesbrough",
-     "home": "Southampton",
-     "hs": 2,
-     "t": "2026-11-27T20:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Millwall",
-     "home": "Stoke",
-     "hs": 2,
-     "t": "2026-11-25T20:00:00Z"
-    },
-    {
-     "as": 3,
-     "away": "West Brom",
-     "home": "Bolton",
+     "away": "Charlton",
+     "home": "Blackburn",
      "hs": 1,
-     "t": "2026-11-25T19:45:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Birmingham",
-     "home": "Burnley",
-     "hs": 0,
-     "t": "2026-11-25T19:45:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Blackburn",
-     "home": "Watford",
-     "hs": 0,
-     "t": "2026-11-25T19:45:00Z"
+     "t": "2026-11-28T12:30:00Z"
     },
     {
      "as": 0,
-     "away": "Derby",
-     "home": "Wolves",
-     "hs": 3,
-     "t": "2026-11-24T20:00:00Z"
+     "away": "Wolves",
+     "home": "Lincoln City",
+     "hs": 0,
+     "t": "2026-11-28T12:30:00Z"
     },
     {
      "as": 1,
-     "away": "Swansea",
-     "home": "Middlesbrough",
-     "hs": 2,
-     "t": "2026-11-24T19:45:00Z"
-    },
-    {
-     "as": 1,
-     "away": "QPR",
-     "home": "Norwich",
+     "away": "Norwich",
+     "home": "Preston",
      "hs": 1,
-     "t": "2026-11-24T19:45:00Z"
+     "t": "2026-11-28T12:30:00Z"
+    },
+    {
+     "as": 4,
+     "away": "Bolton",
+     "dateOnly": true,
+     "home": "Birmingham",
+     "hs": 2,
+     "t": "2026-11-28T12:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Watford",
+     "dateOnly": true,
+     "home": "Derby",
+     "hs": 0,
+     "t": "2026-11-28T12:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Burnley",
+     "dateOnly": true,
+     "home": "Millwall",
+     "hs": 0,
+     "t": "2026-11-28T12:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Sheffield United",
+     "dateOnly": true,
+     "home": "QPR",
+     "hs": 1,
+     "t": "2026-11-28T12:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Bristol City",
+     "dateOnly": true,
+     "home": "West Brom",
+     "hs": 1,
+     "t": "2026-11-28T12:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Stoke",
+     "dateOnly": true,
+     "home": "West Ham",
+     "hs": 1,
+     "t": "2026-11-28T12:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Portsmouth",
+     "dateOnly": true,
+     "home": "Wrexham",
+     "hs": 1,
+     "t": "2026-11-28T12:00:00Z"
     }
    ],
    "table": [
@@ -378,43 +394,43 @@
      "w": 10
     },
     {
-     "d": 2,
-     "gd": 8,
-     "gp": 17,
-     "l": 4,
+     "d": 5,
+     "gd": 12,
+     "gp": 18,
+     "l": 3,
      "pos": 2,
      "pts": 35,
-     "team": "Stoke",
-     "w": 11
-    },
-    {
-     "d": 4,
-     "gd": 12,
-     "gp": 17,
-     "l": 3,
-     "pos": 3,
-     "pts": 34,
      "team": "Wolves",
      "w": 10
     },
     {
      "d": 5,
-     "gd": 15,
-     "gp": 17,
+     "gd": 11,
+     "gp": 18,
      "l": 3,
+     "pos": 3,
+     "pts": 35,
+     "team": "West Brom",
+     "w": 10
+    },
+    {
+     "d": 2,
+     "gd": 7,
+     "gp": 18,
+     "l": 5,
      "pos": 4,
-     "pts": 32,
-     "team": "Birmingham",
-     "w": 9
+     "pts": 35,
+     "team": "Stoke",
+     "w": 11
     },
     {
      "d": 5,
-     "gd": 10,
-     "gp": 17,
-     "l": 3,
+     "gd": 13,
+     "gp": 18,
+     "l": 4,
      "pos": 5,
      "pts": 32,
-     "team": "West Brom",
+     "team": "Birmingham",
      "w": 9
     },
     {
@@ -430,32 +446,38 @@
    ],
    "upcoming": [
     {
-     "away": "Charlton",
-     "home": "Blackburn",
-     "t": "2026-11-28T12:30:00Z"
+     "away": "Cardiff",
+     "home": "Swansea",
+     "label": "South Wales derby",
+     "t": "2026-11-29T12:00:00Z"
     },
     {
-     "away": "Wolves",
-     "home": "Lincoln City",
-     "t": "2026-11-28T12:30:00Z"
+     "away": "West Ham",
+     "home": "Sheffield United",
+     "t": "2026-12-04T20:00:00Z"
     },
     {
-     "away": "Norwich",
-     "home": "Preston",
-     "t": "2026-11-28T12:30:00Z"
+     "away": "Blackburn",
+     "home": "Bolton",
+     "t": "2026-12-05T12:30:00Z"
     },
     {
-     "away": "Bolton",
-     "home": "Birmingham",
-     "t": "2026-11-28T15:00:00Z"
+     "away": "Derby",
+     "home": "Middlesbrough",
+     "t": "2026-12-05T12:30:00Z"
     },
     {
-     "away": "Stoke",
-     "home": "West Ham",
-     "t": "2026-11-28T15:00:00Z"
+     "away": "Millwall",
+     "home": "Watford",
+     "t": "2026-12-05T12:30:00Z"
+    },
+    {
+     "away": "Swansea",
+     "home": "Bristol City",
+     "t": "2026-12-05T12:30:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "eflcup": {
    "country": "eng",
@@ -551,16 +573,37 @@
      "t": "2026-12-16T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "epl": {
    "country": "eng",
    "group": "soccer",
    "name": "Premier League",
-   "note": "Nottingham Forest beat Chelsea 3–2 on Morgan Gibbs-White's double, Chelsea's third straight league defeat, and Sunday brings the Merseyside derby and leaders Arsenal hosting Man City.",
+   "note": "Brentford won 4–0 at Old Trafford with two goals from Callum Wilson, Sean Longstaff's double lifted Leeds into the top six, and Sunday brings the Merseyside derby and leaders Arsenal hosting Man City.",
    "order": 1,
    "phase": "Matchday 12 this weekend",
    "results": [
+    {
+     "as": 2,
+     "away": "Aston Villa",
+     "home": "Ipswich",
+     "hs": 2,
+     "t": "2026-11-28T17:30:00Z"
+    },
+    {
+     "as": 4,
+     "away": "Brentford",
+     "home": "Man United",
+     "hs": 0,
+     "t": "2026-11-28T15:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Coventry",
+     "home": "Leeds",
+     "hs": 3,
+     "t": "2026-11-28T15:00:00Z"
+    },
     {
      "as": 2,
      "away": "Chelsea",
@@ -597,27 +640,6 @@
      "home": "Newcastle",
      "hs": 2,
      "t": "2026-11-21T17:30:00Z"
-    },
-    {
-     "as": 4,
-     "away": "Leeds",
-     "home": "Chelsea",
-     "hs": 1,
-     "t": "2026-11-21T15:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Ipswich",
-     "home": "Tottenham",
-     "hs": 2,
-     "t": "2026-11-21T15:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Fulham",
-     "home": "Man City",
-     "hs": 1,
-     "t": "2026-11-21T12:30:00Z"
     }
    ],
    "table": [
@@ -662,42 +684,27 @@
      "w": 6
     },
     {
-     "d": 3,
-     "gd": 4,
-     "gp": 11,
-     "l": 3,
+     "d": 5,
+     "gd": 13,
+     "gp": 12,
+     "l": 2,
      "pos": 5,
-     "pts": 18,
-     "team": "Bournemouth",
+     "pts": 20,
+     "team": "Brentford",
      "w": 5
     },
     {
      "d": 5,
-     "gd": 9,
-     "gp": 11,
+     "gd": 8,
+     "gp": 12,
      "l": 2,
      "pos": 6,
-     "pts": 17,
-     "team": "Brentford",
-     "w": 4
+     "pts": 20,
+     "team": "Leeds",
+     "w": 5
     }
    ],
    "upcoming": [
-    {
-     "away": "Coventry",
-     "home": "Leeds",
-     "t": "2026-11-28T15:00:00Z"
-    },
-    {
-     "away": "Brentford",
-     "home": "Man United",
-     "t": "2026-11-28T15:00:00Z"
-    },
-    {
-     "away": "Aston Villa",
-     "home": "Ipswich",
-     "t": "2026-11-28T17:30:00Z"
-    },
     {
      "away": "Liverpool",
      "home": "Everton",
@@ -705,12 +712,32 @@
      "t": "2026-11-29T12:00:00Z"
     },
     {
+     "away": "Hull",
+     "home": "Crystal Palace",
+     "t": "2026-11-29T14:05:00Z"
+    },
+    {
+     "away": "Tottenham",
+     "home": "Sunderland",
+     "t": "2026-11-29T14:05:00Z"
+    },
+    {
+     "away": "Bournemouth",
+     "home": "Fulham",
+     "t": "2026-11-29T14:05:00Z"
+    },
+    {
+     "away": "Newcastle",
+     "home": "Brighton",
+     "t": "2026-11-29T14:05:00Z"
+    },
+    {
      "away": "Man City",
      "home": "Arsenal",
      "t": "2026-11-29T16:30:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "facup": {
    "country": "eng",
@@ -819,7 +846,7 @@
      "t": "2026-12-06T14:30:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "intl": {
    "country": "intl",
@@ -923,7 +950,7 @@
      "label": "Nations League QF · March 2027"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "kbo": {
    "group": "kbo",
@@ -1048,16 +1075,30 @@
    ],
    "tableTitle": "Standings",
    "upcoming": [],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "kleague1": {
    "country": "kor",
    "group": "soccer",
    "name": "K League 1",
-   "note": "Champions FC Seoul beat Daejeon 4–1, leaving Daejeon a point behind second-place Ulsan HD, who host Jeonbuk on Sunday before the two meet in the final round on Dec. 6.",
+   "note": "Jeonbuk won 2–1 at Ulsan HD and Gangwon won 4–1 at Incheon, leaving Ulsan a point ahead of Daejeon for second before the two meet in the final round on Dec. 6.",
    "order": 1,
-   "phase": "Final A/B split · Round 37 ends Sunday",
+   "phase": "Final A/B split · Final round Dec. 5–6",
    "results": [
+    {
+     "as": 4,
+     "away": "Gangwon",
+     "home": "Incheon",
+     "hs": 1,
+     "t": "2026-11-29T07:30:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Jeonbuk",
+     "home": "Ulsan HD",
+     "hs": 1,
+     "t": "2026-11-29T05:00:00Z"
+    },
     {
      "as": 2,
      "away": "Gimcheon",
@@ -1099,20 +1140,6 @@
      "home": "Gwangju",
      "hs": 4,
      "t": "2026-11-22T05:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Ulsan HD",
-     "home": "Incheon",
-     "hs": 2,
-     "t": "2026-11-21T07:30:00Z"
-    },
-    {
-     "as": 3,
-     "away": "Daejeon",
-     "home": "Gangwon",
-     "hs": 1,
-     "t": "2026-11-21T07:30:00Z"
     }
    ],
    "table": [
@@ -1128,9 +1155,9 @@
     },
     {
      "d": 6,
-     "gd": 6,
-     "gp": 36,
-     "l": 13,
+     "gd": 5,
+     "gp": 37,
+     "l": 14,
      "pos": 2,
      "pts": 57,
      "team": "Ulsan HD",
@@ -1147,63 +1174,120 @@
      "w": 15
     },
     {
-     "d": 10,
-     "gd": 8,
-     "gp": 36,
-     "l": 12,
-     "pos": 4,
-     "pts": 52,
-     "team": "Incheon",
-     "w": 14
-    },
-    {
      "d": 15,
-     "gd": 8,
-     "gp": 36,
+     "gd": 11,
+     "gp": 37,
      "l": 9,
-     "pos": 5,
-     "pts": 51,
+     "pos": 4,
+     "pts": 54,
      "team": "Gangwon",
-     "w": 12
+     "w": 13
     },
     {
      "d": 13,
-     "gd": 8,
-     "gp": 36,
+     "gd": 9,
+     "gp": 37,
      "l": 11,
-     "pos": 6,
-     "pts": 49,
+     "pos": 5,
+     "pts": 52,
      "team": "Jeonbuk",
-     "w": 12
+     "w": 13
+    },
+    {
+     "d": 10,
+     "gd": 5,
+     "gp": 37,
+     "l": 13,
+     "pos": 6,
+     "pts": 52,
+     "team": "Incheon",
+     "w": 14
     }
    ],
    "upcoming": [
     {
-     "away": "Jeonbuk",
-     "home": "Ulsan HD",
-     "t": "2026-11-29T05:00:00Z"
+     "away": "Bucheon",
+     "home": "Jeju SK",
+     "t": "2026-12-05T05:00:00Z"
     },
     {
-     "away": "Gangwon",
-     "home": "Incheon",
-     "t": "2026-11-29T07:30:00Z"
+     "away": "Gwangju",
+     "home": "Anyang",
+     "t": "2026-12-05T05:00:00Z"
+    },
+    {
+     "away": "Pohang",
+     "home": "Gimcheon",
+     "t": "2026-12-05T05:00:00Z"
     },
     {
      "away": "Ulsan HD",
      "home": "Daejeon",
      "t": "2026-12-06T05:00:00Z"
+    },
+    {
+     "away": "FC Seoul",
+     "home": "Gangwon",
+     "t": "2026-12-06T05:00:00Z"
+    },
+    {
+     "away": "Incheon",
+     "home": "Jeonbuk",
+     "t": "2026-12-06T05:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "kleague2": {
    "country": "kor",
    "group": "soccer",
    "name": "K League 2",
-   "note": "Sunday's final round settles the playoff order, with Daegu a point ahead of Seoul E-Land for third, before the semi-playoffs on Dec. 2 and the promotion playoff on Dec. 5.",
+   "note": "Seoul E-Land won 2–0 at Gyeongnam to overtake Daegu for third, setting up Dec. 2 semi-playoffs with E-Land hosting Busan IPark and Daegu hosting Hwaseong; champions Suwon Samsung and runners-up Suwon FC go up automatically.",
    "order": 2,
-   "phase": "Suwon Samsung champions · Final round Sunday",
+   "phase": "Regular season over · Semi-playoffs Dec. 2",
    "results": [
+    {
+     "as": 2,
+     "away": "Seoul E-Land",
+     "home": "Gyeongnam",
+     "hs": 0,
+     "t": "2026-11-29T05:00:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Suwon Samsung",
+     "home": "Jeonnam",
+     "hs": 2,
+     "t": "2026-11-29T05:00:00Z"
+    },
+    {
+     "as": 3,
+     "away": "Chungbuk Cheongju",
+     "home": "Suwon FC",
+     "hs": 3,
+     "t": "2026-11-29T05:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Hwaseong",
+     "home": "Gimpo",
+     "hs": 0,
+     "t": "2026-11-29T05:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Daegu",
+     "home": "Cheonan",
+     "hs": 1,
+     "t": "2026-11-29T05:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Busan IPark",
+     "home": "Chungnam Asan",
+     "hs": 0,
+     "t": "2026-11-29T05:00:00Z"
+    },
     {
      "as": 2,
      "away": "Paju",
@@ -1217,154 +1301,122 @@
      "home": "Gimhae",
      "hs": 0,
      "t": "2026-11-28T05:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Chungnam Asan",
-     "home": "Seoul E-Land",
-     "hs": 1,
-     "t": "2026-11-22T07:30:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Cheonan",
-     "home": "Paju",
-     "hs": 1,
-     "t": "2026-11-22T07:30:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Gimhae",
-     "home": "Daegu",
-     "hs": 3,
-     "t": "2026-11-22T05:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Ansan",
-     "home": "Jeonnam",
-     "hs": 1,
-     "t": "2026-11-22T05:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Yongin",
-     "home": "Seongnam",
-     "hs": 5,
-     "t": "2026-11-21T07:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Suwon FC",
-     "home": "Gimpo",
-     "hs": 0,
-     "t": "2026-11-21T07:30:00Z"
     }
    ],
    "table": [
     {
-     "d": 6,
+     "d": 7,
      "gd": 29,
-     "gp": 31,
+     "gp": 32,
      "l": 4,
      "pos": 1,
-     "pts": 69,
+     "pts": 70,
      "team": "Suwon Samsung",
      "w": 21
     },
     {
-     "d": 9,
+     "d": 10,
      "gd": 27,
-     "gp": 31,
+     "gp": 32,
      "l": 4,
      "pos": 2,
-     "pts": 63,
+     "pts": 64,
      "team": "Suwon FC",
      "w": 18
     },
     {
-     "d": 8,
+     "d": 7,
      "gd": 21,
-     "gp": 31,
-     "l": 6,
+     "gp": 32,
+     "l": 7,
      "pos": 3,
-     "pts": 59,
+     "pts": 61,
+     "team": "Seoul E-Land",
+     "w": 18
+    },
+    {
+     "d": 9,
+     "gd": 21,
+     "gp": 32,
+     "l": 6,
+     "pos": 4,
+     "pts": 60,
      "team": "Daegu",
      "w": 17
     },
     {
-     "d": 7,
-     "gd": 19,
-     "gp": 31,
-     "l": 7,
-     "pos": 4,
-     "pts": 58,
-     "team": "Seoul E-Land",
-     "w": 17
-    },
-    {
-     "d": 7,
-     "gd": 9,
-     "gp": 31,
-     "l": 10,
+     "d": 9,
+     "gd": 13,
+     "gp": 32,
+     "l": 9,
      "pos": 5,
-     "pts": 49,
-     "team": "Busan IPark",
+     "pts": 51,
+     "team": "Hwaseong",
      "w": 14
     },
     {
-     "d": 9,
-     "gd": 12,
-     "gp": 31,
-     "l": 9,
+     "d": 8,
+     "gd": 9,
+     "gp": 32,
+     "l": 10,
      "pos": 6,
-     "pts": 48,
-     "team": "Hwaseong",
-     "w": 13
+     "pts": 50,
+     "team": "Busan IPark",
+     "w": 14
     }
    ],
    "upcoming": [
     {
-     "away": "Suwon Samsung",
-     "home": "Jeonnam",
-     "t": "2026-11-29T05:00:00Z"
-    },
-    {
-     "away": "Seoul E-Land",
-     "home": "Gyeongnam",
-     "t": "2026-11-29T05:00:00Z"
-    },
-    {
-     "away": "Daegu",
-     "home": "Cheonan",
-     "t": "2026-11-29T05:00:00Z"
-    },
-    {
      "away": "Busan IPark",
-     "home": "Chungnam Asan",
-     "t": "2026-11-29T05:00:00Z"
+     "home": "Seoul E-Land",
+     "label": "Semi-playoff",
+     "t": "2026-12-02T10:00:00Z"
     },
     {
      "away": "Hwaseong",
-     "home": "Gimpo",
-     "t": "2026-11-29T05:00:00Z"
-    },
-    {
-     "away": "Chungbuk Cheongju",
-     "home": "Suwon FC",
-     "t": "2026-11-29T05:00:00Z"
+     "home": "Daegu",
+     "label": "Semi-playoff",
+     "t": "2026-12-02T10:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "laliga": {
    "country": "esp",
    "group": "soccer",
    "name": "La Liga",
-   "note": "Racing Santander won 3–1 at Levante to climb to sixth, and leaders Barcelona visit Deportivo on Sunday after Real Madrid host Alavés on Saturday.",
+   "note": "Alavés won 2–1 at Real Madrid despite a Kylian Mbappé goal, Atlético moved up to second with a 3–2 win at Elche, and leaders Barcelona visit Deportivo on Sunday.",
    "order": 1,
    "phase": "Matchday 14 this weekend",
    "results": [
+    {
+     "as": 2,
+     "away": "Alavés",
+     "home": "Real Madrid",
+     "hs": 1,
+     "t": "2026-11-28T20:00:00Z"
+    },
+    {
+     "as": 3,
+     "away": "Atlético",
+     "home": "Elche",
+     "hs": 2,
+     "t": "2026-11-28T17:30:00Z"
+    },
+    {
+     "as": 4,
+     "away": "Athletic Club",
+     "home": "Málaga",
+     "hs": 3,
+     "t": "2026-11-28T15:15:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Rayo Vallecano",
+     "home": "Real Betis",
+     "hs": 0,
+     "t": "2026-11-28T13:00:00Z"
+    },
     {
      "as": 3,
      "away": "Racing Santander",
@@ -1392,37 +1444,6 @@
      "home": "Racing Santander",
      "hs": 3,
      "t": "2026-11-22T15:15:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Villarreal",
-     "home": "Barcelona",
-     "hs": 3,
-     "t": "2026-11-22T13:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Málaga",
-     "dateOnly": true,
-     "home": "Osasuna",
-     "hs": 1,
-     "t": "2026-11-22T12:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Real Betis",
-     "home": "Sevilla",
-     "hs": 1,
-     "label": "Seville derby",
-     "t": "2026-11-21T17:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Celta Vigo",
-     "dateOnly": true,
-     "home": "Real Madrid",
-     "hs": 2,
-     "t": "2026-11-21T12:00:00Z"
     }
    ],
    "table": [
@@ -1437,30 +1458,30 @@
      "w": 12
     },
     {
-     "d": 0,
-     "gd": 22,
-     "gp": 13,
+     "d": 1,
+     "gd": 17,
+     "gp": 14,
      "l": 2,
      "pos": 2,
+     "pts": 34,
+     "team": "Atlético",
+     "w": 11
+    },
+    {
+     "d": 0,
+     "gd": 21,
+     "gp": 14,
+     "l": 3,
+     "pos": 3,
      "pts": 33,
      "team": "Real Madrid",
      "w": 11
     },
     {
-     "d": 1,
-     "gd": 16,
-     "gp": 13,
-     "l": 2,
-     "pos": 3,
-     "pts": 31,
-     "team": "Atlético",
-     "w": 10
-    },
-    {
      "d": 3,
-     "gd": 5,
-     "gp": 13,
-     "l": 2,
+     "gd": 4,
+     "gp": 14,
+     "l": 3,
      "pos": 4,
      "pts": 27,
      "team": "Real Betis",
@@ -1489,19 +1510,9 @@
    ],
    "upcoming": [
     {
-     "away": "Rayo Vallecano",
-     "home": "Real Betis",
-     "t": "2026-11-28T13:00:00Z"
-    },
-    {
-     "away": "Atlético",
-     "home": "Elche",
-     "t": "2026-11-28T17:30:00Z"
-    },
-    {
-     "away": "Alavés",
-     "home": "Real Madrid",
-     "t": "2026-11-28T20:00:00Z"
+     "away": "Osasuna",
+     "home": "Valencia",
+     "t": "2026-11-29T13:00:00Z"
     },
     {
      "away": "Barcelona",
@@ -1509,21 +1520,66 @@
      "t": "2026-11-29T15:15:00Z"
     },
     {
+     "away": "Villarreal",
+     "home": "Celta Vigo",
+     "t": "2026-11-29T17:30:00Z"
+    },
+    {
      "away": "Sevilla",
      "home": "Real Sociedad",
      "t": "2026-11-29T20:00:00Z"
+    },
+    {
+     "away": "Getafe",
+     "home": "Espanyol",
+     "t": "2026-11-30T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "ligue1": {
    "country": "fra",
    "group": "soccer",
    "name": "Ligue 1",
-   "note": "Luck Zogbe's goal gave Brest a 1–0 win over Paris FC, lifting Brest to third, and leaders PSG host Lorient on Saturday.",
+   "note": "PSG beat Lorient 2–0 to go six points clear, Elye Wahi scored a hat trick in Nice's 4–1 win over Troyes, and Abdallah Sima scored five in Lens' 5–2 win at Angers.",
    "order": 1,
    "phase": "Matchday 12 this weekend",
    "results": [
+    {
+     "as": 0,
+     "away": "Lorient",
+     "home": "PSG",
+     "hs": 2,
+     "t": "2026-11-28T19:45:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Troyes",
+     "home": "Nice",
+     "hs": 4,
+     "t": "2026-11-28T19:45:00Z"
+    },
+    {
+     "as": 3,
+     "away": "Strasbourg",
+     "home": "Le Havre",
+     "hs": 1,
+     "t": "2026-11-28T19:45:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Lille",
+     "home": "Le Mans",
+     "hs": 2,
+     "t": "2026-11-28T19:45:00Z"
+    },
+    {
+     "as": 5,
+     "away": "Lens",
+     "home": "Angers",
+     "hs": 2,
+     "t": "2026-11-28T16:15:00Z"
+    },
     {
      "as": 0,
      "away": "Paris FC",
@@ -1544,46 +1600,18 @@
      "home": "Lorient",
      "hs": 1,
      "t": "2026-11-22T16:15:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Angers",
-     "home": "Paris FC",
-     "hs": 4,
-     "t": "2026-11-22T14:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Lyon",
-     "home": "Lille",
-     "hs": 0,
-     "t": "2026-11-21T19:45:00Z"
-    },
-    {
-     "as": 3,
-     "away": "PSG",
-     "home": "Nice",
-     "hs": 2,
-     "t": "2026-11-21T16:15:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Le Havre",
-     "home": "Troyes",
-     "hs": 3,
-     "t": "2026-11-20T19:45:00Z"
     }
    ],
    "table": [
     {
      "d": 2,
-     "gd": 13,
-     "gp": 11,
+     "gd": 15,
+     "gp": 12,
      "l": 1,
      "pos": 1,
-     "pts": 26,
+     "pts": 29,
      "team": "PSG",
-     "w": 8
+     "w": 9
     },
     {
      "d": 2,
@@ -1607,9 +1635,9 @@
     },
     {
      "d": 3,
-     "gd": 6,
-     "gp": 11,
-     "l": 2,
+     "gd": 5,
+     "gp": 12,
+     "l": 3,
      "pos": 4,
      "pts": 21,
      "team": "Lille",
@@ -1626,36 +1654,26 @@
      "w": 6
     },
     {
-     "d": 0,
-     "gd": 7,
-     "gp": 11,
-     "l": 5,
+     "d": 2,
+     "gd": 5,
+     "gp": 12,
+     "l": 4,
      "pos": 6,
-     "pts": 18,
-     "team": "Marseille",
+     "pts": 20,
+     "team": "Nice",
      "w": 6
     }
    ],
    "upcoming": [
     {
-     "away": "Lens",
-     "home": "Angers",
-     "t": "2026-11-28T16:15:00Z"
-    },
-    {
-     "away": "Lorient",
-     "home": "PSG",
-     "t": "2026-11-28T19:45:00Z"
-    },
-    {
-     "away": "Lille",
-     "home": "Le Mans",
-     "t": "2026-11-28T19:45:00Z"
-    },
-    {
      "away": "Marseille",
      "home": "Auxerre",
      "t": "2026-11-29T14:00:00Z"
+    },
+    {
+     "away": "Rennes",
+     "home": "Toulouse",
+     "t": "2026-11-29T16:15:00Z"
     },
     {
      "away": "Monaco",
@@ -1663,7 +1681,7 @@
      "t": "2026-11-29T19:45:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "mlb": {
    "group": "mlb",
@@ -1759,16 +1777,64 @@
     }
    ],
    "upcoming": [],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "mls": {
    "country": "usa",
    "group": "soccer",
    "name": "MLS",
-   "note": "Columbus swept defending champions Inter Miami on Santi Rodríguez's stoppage-time winner and Vancouver swept Real Salt Lake, while the other six Round One series continue Saturday with the Game 1 winners able to advance.",
+   "note": "Ninth seed Cincinnati swept Supporters' Shield winners Nashville on Samuel Gidi's 88th-minute winner, Charlotte and FC Dallas also advanced, and three series go to deciding Game 3s on Dec. 2.",
    "order": 1,
-   "phase": "Playoffs: Round One",
+   "phase": "Playoffs: Round One · Game 3s Dec. 2",
    "results": [
+    {
+     "as": 2,
+     "away": "FC Dallas",
+     "home": "Portland",
+     "hs": 2,
+     "label": "Round One G2 · Dallas win 5–3 on pens",
+     "t": "2026-11-29T03:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "St. Louis",
+     "home": "LAFC",
+     "hs": 4,
+     "label": "Round One G2",
+     "t": "2026-11-29T01:30:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Nashville",
+     "home": "Cincinnati",
+     "hs": 1,
+     "label": "Round One G2",
+     "t": "2026-11-28T23:30:00Z"
+    },
+    {
+     "as": 0,
+     "away": "New England",
+     "home": "Philadelphia",
+     "hs": 1,
+     "label": "Round One G2",
+     "t": "2026-11-28T21:30:00Z"
+    },
+    {
+     "as": 2,
+     "away": "San Jose",
+     "home": "Houston",
+     "hs": 3,
+     "label": "Round One G2",
+     "t": "2026-11-28T19:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Chicago",
+     "home": "Charlotte",
+     "hs": 2,
+     "label": "Round One G2",
+     "t": "2026-11-28T17:30:00Z"
+    },
     {
      "as": 1,
      "away": "Vancouver",
@@ -1784,54 +1850,6 @@
      "hs": 1,
      "label": "Round One G2",
      "t": "2026-11-28T01:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Houston",
-     "home": "San Jose",
-     "hs": 2,
-     "label": "Round One G1",
-     "t": "2026-11-25T03:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "LAFC",
-     "home": "St. Louis",
-     "hs": 3,
-     "label": "Round One G1",
-     "t": "2026-11-24T01:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Real Salt Lake",
-     "home": "Vancouver",
-     "hs": 2,
-     "label": "Round One G1",
-     "t": "2026-11-23T01:30:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Charlotte",
-     "home": "Chicago",
-     "hs": 1,
-     "label": "Round One G1",
-     "t": "2026-11-22T23:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Cincinnati",
-     "home": "Nashville",
-     "hs": 0,
-     "label": "Round One G1",
-     "t": "2026-11-22T21:00:00Z"
-    },
-    {
-     "as": 3,
-     "away": "Columbus",
-     "home": "Inter Miami",
-     "hs": 0,
-     "label": "Round One G1",
-     "t": "2026-11-21T23:00:00Z"
     }
    ],
    "table": [
@@ -1898,66 +1916,67 @@
    ],
    "upcoming": [
     {
-     "away": "Chicago",
-     "home": "Charlotte",
-     "label": "Round One G2",
-     "t": "2026-11-28T17:30:00Z"
+     "away": "Philadelphia",
+     "home": "New England",
+     "label": "Round One G3",
+     "t": "2026-12-03T00:00:00Z"
     },
     {
-     "away": "San Jose",
-     "home": "Houston",
-     "label": "Round One G2",
-     "t": "2026-11-28T19:30:00Z"
+     "away": "LAFC",
+     "home": "St. Louis",
+     "label": "Round One G3",
+     "t": "2026-12-03T01:00:00Z"
     },
     {
-     "away": "New England",
-     "home": "Philadelphia",
-     "label": "Round One G2",
-     "t": "2026-11-28T21:30:00Z"
-    },
-    {
-     "away": "Nashville",
-     "home": "Cincinnati",
-     "label": "Round One G2",
-     "t": "2026-11-28T23:30:00Z"
-    },
-    {
-     "away": "St. Louis",
-     "home": "LAFC",
-     "label": "Round One G2",
-     "t": "2026-11-29T01:30:00Z"
-    },
-    {
-     "away": "FC Dallas",
-     "home": "Portland",
-     "label": "Round One G2",
-     "t": "2026-11-29T03:30:00Z"
+     "away": "Houston",
+     "home": "San Jose",
+     "label": "Round One G3",
+     "t": "2026-12-03T03:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "nba": {
    "group": "nba",
    "name": "NBA",
-   "note": "Group play ended with the Pistons, Hawks, 76ers, Mavericks, Grizzlies and Trail Blazers winning groups and the Celtics and Spurs taking wild cards; the quarterfinals are Dec. 4–5 and the final is Dec. 11 in Indianapolis.",
+   "note": "Kel'el Ware scored a career-high 30 as the Bucks beat the Thunder 119–111, the Rockets routed a short-handed 76ers team 131–93, and the NBA Cup quarterfinals are Dec. 4–5 with the final Dec. 11 in Indianapolis.",
    "order": 1,
    "phase": "NBA Cup quarterfinals Dec. 4–5",
    "results": [
     {
-     "as": 96,
-     "away": "Lakers",
-     "home": "Spurs",
-     "hs": 99,
-     "label": "In-Season Tournament",
-     "t": "2026-11-28T02:30:00Z"
+     "as": 93,
+     "away": "76ers",
+     "home": "Rockets",
+     "hs": 131,
+     "t": "2026-11-29T01:30:00Z"
     },
     {
-     "as": 120,
-     "away": "Nuggets",
-     "home": "Jazz",
-     "hs": 107,
-     "label": "In-Season Tournament",
-     "t": "2026-11-28T02:30:00Z"
+     "as": 107,
+     "away": "Pacers",
+     "home": "Bulls",
+     "hs": 108,
+     "t": "2026-11-29T01:00:00Z"
+    },
+    {
+     "as": 111,
+     "away": "Thunder",
+     "home": "Bucks",
+     "hs": 119,
+     "t": "2026-11-29T01:00:00Z"
+    },
+    {
+     "as": 118,
+     "away": "Nets",
+     "home": "Hornets",
+     "hs": 116,
+     "t": "2026-11-28T23:00:00Z"
+    },
+    {
+     "as": 116,
+     "away": "Magic",
+     "home": "Wizards",
+     "hs": 91,
+     "t": "2026-11-28T22:00:00Z"
     },
     {
      "as": 105,
@@ -1972,6 +1991,22 @@
      "away": "Warriors",
      "home": "Trail Blazers",
      "hs": 116,
+     "label": "In-Season Tournament",
+     "t": "2026-11-28T02:30:00Z"
+    },
+    {
+     "as": 96,
+     "away": "Lakers",
+     "home": "Spurs",
+     "hs": 99,
+     "label": "In-Season Tournament",
+     "t": "2026-11-28T02:30:00Z"
+    },
+    {
+     "as": 120,
+     "away": "Nuggets",
+     "home": "Jazz",
+     "hs": 107,
      "label": "In-Season Tournament",
      "t": "2026-11-28T02:30:00Z"
     },
@@ -2030,95 +2065,23 @@
      "hs": 105,
      "label": "In-Season Tournament",
      "t": "2026-11-28T00:00:00Z"
-    },
-    {
-     "as": 110,
-     "away": "Kings",
-     "home": "Warriors",
-     "hs": 129,
-     "label": "In-Season Tournament",
-     "t": "2026-11-26T03:00:00Z"
-    },
-    {
-     "as": 111,
-     "away": "Spurs",
-     "home": "Trail Blazers",
-     "hs": 116,
-     "label": "In-Season Tournament",
-     "t": "2026-11-26T03:00:00Z"
-    },
-    {
-     "as": 104,
-     "away": "Suns",
-     "home": "Rockets",
-     "hs": 116,
-     "label": "In-Season Tournament",
-     "t": "2026-11-26T01:30:00Z"
-    },
-    {
-     "as": 97,
-     "away": "Clippers",
-     "home": "Grizzlies",
-     "hs": 115,
-     "label": "In-Season Tournament",
-     "t": "2026-11-26T01:00:00Z"
-    },
-    {
-     "as": 104,
-     "away": "Nets",
-     "home": "Bucks",
-     "hs": 97,
-     "label": "In-Season Tournament",
-     "t": "2026-11-26T01:00:00Z"
-    },
-    {
-     "as": 102,
-     "away": "Cavaliers",
-     "home": "Knicks",
-     "hs": 121,
-     "label": "In-Season Tournament",
-     "t": "2026-11-26T00:30:00Z"
-    },
-    {
-     "as": 113,
-     "away": "Timberwolves",
-     "home": "Thunder",
-     "hs": 106,
-     "label": "In-Season Tournament",
-     "t": "2026-11-26T00:30:00Z"
-    },
-    {
-     "as": 107,
-     "away": "Bulls",
-     "home": "Hornets",
-     "hs": 105,
-     "label": "In-Season Tournament",
-     "t": "2026-11-26T00:00:00Z"
-    },
-    {
-     "as": 104,
-     "away": "Heat",
-     "home": "76ers",
-     "hs": 111,
-     "label": "In-Season Tournament",
-     "t": "2026-11-25T22:00:00Z"
     }
    ],
    "table": [
     {
      "note": "East",
-     "rec": "16-4",
+     "rec": "16-5",
      "team": "76ers"
     },
     {
      "note": "East",
      "rec": "12-6",
-     "team": "Pistons"
+     "team": "Hawks"
     },
     {
      "note": "East",
      "rec": "12-6",
-     "team": "Hawks"
+     "team": "Pistons"
     },
     {
      "note": "East",
@@ -2142,49 +2105,24 @@
     },
     {
      "note": "West",
-     "rec": "14-5",
+     "rec": "15-5",
      "team": "Rockets"
     }
    ],
    "upcoming": [
-    {
-     "away": "Magic",
-     "home": "Wizards",
-     "t": "2026-11-28T22:00:00Z"
-    },
-    {
-     "away": "Nets",
-     "home": "Hornets",
-     "t": "2026-11-28T23:00:00Z"
-    },
-    {
-     "away": "Pacers",
-     "home": "Bulls",
-     "t": "2026-11-29T01:00:00Z"
-    },
-    {
-     "away": "Thunder",
-     "home": "Bucks",
-     "t": "2026-11-29T01:00:00Z"
-    },
-    {
-     "away": "76ers",
-     "home": "Rockets",
-     "t": "2026-11-29T01:30:00Z"
-    },
     {
      "away": "Heat",
      "home": "Cavaliers",
      "t": "2026-11-29T20:30:00Z"
     },
     {
-     "away": "Lakers",
-     "home": "Grizzlies",
+     "away": "Celtics",
+     "home": "Spurs",
      "t": "2026-11-29T21:00:00Z"
     },
     {
-     "away": "Celtics",
-     "home": "Spurs",
+     "away": "Lakers",
+     "home": "Grizzlies",
      "t": "2026-11-29T21:00:00Z"
     },
     {
@@ -2203,13 +2141,13 @@
      "t": "2026-11-29T23:00:00Z"
     },
     {
-     "away": "Nuggets",
-     "home": "Raptors",
+     "away": "Pelicans",
+     "home": "Trail Blazers",
      "t": "2026-11-29T23:00:00Z"
     },
     {
-     "away": "Pelicans",
-     "home": "Trail Blazers",
+     "away": "Nuggets",
+     "home": "Raptors",
      "t": "2026-11-29T23:00:00Z"
     },
     {
@@ -2221,9 +2159,44 @@
      "away": "Timberwolves",
      "home": "Kings",
      "t": "2026-11-30T02:00:00Z"
+    },
+    {
+     "away": "Nuggets",
+     "home": "Pistons",
+     "t": "2026-12-01T00:00:00Z"
+    },
+    {
+     "away": "Wizards",
+     "home": "Hornets",
+     "t": "2026-12-01T00:00:00Z"
+    },
+    {
+     "away": "Lakers",
+     "home": "Rockets",
+     "t": "2026-12-01T00:30:00Z"
+    },
+    {
+     "away": "Thunder",
+     "home": "Nets",
+     "t": "2026-12-01T00:30:00Z"
+    },
+    {
+     "away": "Celtics",
+     "home": "Mavericks",
+     "t": "2026-12-01T01:00:00Z"
+    },
+    {
+     "away": "Spurs",
+     "home": "Bucks",
+     "t": "2026-12-01T01:00:00Z"
+    },
+    {
+     "away": "Pelicans",
+     "home": "Kings",
+     "t": "2026-12-01T03:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "nfl": {
    "group": "nfl",
@@ -2540,7 +2513,7 @@
      "t": "2026-12-08T01:15:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "ucl": {
    "country": "eur",
@@ -2701,7 +2674,7 @@
      "t": "2026-12-09T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "uecl": {
    "country": "eur",
@@ -2862,7 +2835,7 @@
      "t": "2026-12-10T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   },
   "uel": {
    "country": "eur",
@@ -3023,72 +2996,62 @@
      "t": "2026-12-10T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-11-28T12:30:00Z"
+   "updatedAt": "2026-11-29T11:42:14Z"
   }
  },
  "sportsnews": {
   "home": {
-   "overview": "Pittsburgh's defense scored twice in a 27–5 Black Friday rout of Denver, a final score never before seen in the NFL, as Mason Rudolph found DK Metcalf for a touchdown in the Steelers' first game since releasing Aaron Rodgers; the loss leaves the Broncos and Chiefs tied at 8-3 atop the AFC West. Brock Purdy, Justin Herbert and Drake Maye are all out Sunday, with DJ Uiagalelei set to start for the Chargers. NBA Cup group play ended with Miami knocking out the Knicks 108–105 behind Giannis Antetokounmpo's 22 points and 23 rebounds and San Antonio erasing a 20-point deficit to beat the Lakers 99–96; the Dec. 4–5 quarterfinals pair 76ers–Hawks, Spurs–Mavericks, Celtics–Pistons and Grizzlies–Trail Blazers. Baseball's labor deal expires Tuesday night.\n\nNottingham Forest beat Chelsea 3–2 on Morgan Gibbs-White's double, and Sunday brings Arsenal–Man City and the Merseyside derby, plus Dortmund–Leverkusen and Barcelona at Deportivo. Niclas Füllkrug's stoppage-time goal rescued a 3–3 draw for Werder Bremen against Gladbach, Brest beat Paris FC 1–0, and Southampton toppled Championship leaders Middlesbrough 2–0. In MLS, Columbus swept Inter Miami and Vancouver swept Real Salt Lake. K League 1 champions FC Seoul thrashed Daejeon 4–1. In the KBO, Kia's Kim Do-yeong became the youngest two-time MVP.",
-   "updatedAt": "2026-11-28T12:40:00Z"
+   "overview": "Week 12 resumes Sunday with DJ Uiagalelei making his first start for the Chargers in place of the injured Justin Herbert, while the Aaron Rodgers fallout rolls on as Jerry Jones and Brian Schottenheimer defended Mike McCarthy. In the NBA, Kel'el Ware's career-high 30 lifted the Bucks past the Thunder 119–111, the Rockets hammered a short-handed 76ers team 131–93, and the Bulls edged the Pacers 108–107. Philadelphia still leads the East at 16-5, with the Spurs (16-4) and Lakers (15-4) atop the West, and Sunday's 10 games include Celtics–Spurs and Hawks–Knicks. Baseball's labor deal expires Tuesday night, and Freddy Peralta landed a five-year, $125 million deal with Baltimore.\n\nBrentford stunned Manchester United 4–0 at Old Trafford, Leeds climbed into the top six, and Alavés won 2–1 at Real Madrid as Atlético moved second in La Liga. Bayern were held 0–0 at Hamburg, Paderborn routed Schalke 8–1, and PSG went six points clear in Ligue 1. Sunday's headliners are the Merseyside derby, Arsenal–Man City, Dortmund–Leverkusen and Barcelona at Deportivo. In MLS, Cincinnati swept Supporters' Shield winners Nashville, and Jeonbuk's 2–1 win at Ulsan HD set up a tense K League 1 finale. In the KBO, SSG signed Japanese pitcher Daiki Iwashita as its 2027 Asian quota player.",
+   "updatedAt": "2026-11-29T11:43:30Z"
   },
   "kbo": {
    "brief": [
-    "Kia's Kim Do-yeong, 23, became the youngest player to win two KBO MVP awards after a 45-homer season.",
-    "Hanwha Eagles catcher Heo In-seo was voted the KBO's top rookie for 2026.",
-    "Lotte re-signed Victor Reyes, the KBO's single-season hits record-holder, for a fourth season on a reported $1.8 million deal.",
-    "LG acquired 37-year-old catcher Kim Min-sik for depth, while Korean Series MVP Koo Ja-wook weighs MLB interest against offers from Samsung and other clubs."
+    "The SSG Landers signed Japanese independent-league pitcher Daiki Iwashita as their Asian quota player for 2027.",
+    "Korean Series MVP Koo Ja-wook, a free agent for the first time in his 12-year career, said he is excited about a possible move to MLB.",
+    "Most KBO clubs are set to bring in new foreign players for 2027 after Wednesday's deadline to declare which ones they will keep.",
+    "Samsung are the defending champions, and the 2027 season starts in late March."
    ],
    "headlines": [
     {
-     "source": "Korea Times",
-     "title": "Tigers superstar Kim Do-yeong claims 2nd KBO MVP award",
-     "url": "https://www.koreatimes.co.kr/sports/20261126/tigers-superstar-kim-do-yeong-claims-2nd-kbo-mvp-award"
-    },
-    {
-     "source": "Korea Times",
-     "title": "Eagles catcher Heo In-seo voted KBO's top rookie for 2026",
-     "url": "https://www.koreatimes.co.kr/sports/20261126/eagles-catcher-heo-in-seo-voted-kbos-top-rookie-for-2026"
+     "source": "Korea JoongAng Daily",
+     "title": "SSG Landers sign independent circuit pitcher Daiki Iwashita as 2027 Asian quota player",
+     "url": "https://www.koreajoongangdaily.com/sports/ssg-landers-sign-independent-circuit-pitcher-daiki-iwashita-as-2027-asian-quota-player/12996453"
     },
     {
      "source": "Korea JoongAng Daily",
-     "title": "Giants re-sign hitting superstar Victor Reyes for fourth season",
-     "url": "https://www.koreajoongangdaily.com/sports/giants-resign-hitting-superstar-victor-reyes-for-fourth-season/12992304"
+     "title": "Free agent Koo Ja-wook excited about potential MLB move",
+     "url": "https://www.koreajoongangdaily.com/sports/free-agent-koo-jawook-excited-about-potential-mlb-move/12993933"
     },
     {
-     "source": "Korea JoongAng Daily",
+     "source": "Korea Times",
+     "title": "Most KBO clubs looking to sign new foreign players for 2027",
+     "url": "https://www.koreatimes.co.kr/sports/20261125/most-kbo-clubs-looking-to-sign-new-foreign-players-for-2027"
+    },
+    {
+     "source": "Korea Times",
+     "title": "Kim Do-yeong joins elite company with 2nd career KBO MVP award",
+     "url": "https://www.koreatimes.co.kr/sports/20261126/kim-do-yeong-joins-elite-company-with-2nd-career-kbo-mvp-award"
+    },
+    {
+     "source": "Korea Times",
+     "title": "Lotte Giants re-sign outfielder Victor Reyes for 4th season",
+     "url": "https://www.koreatimes.co.kr/sports/20261126/lotte-giants-re-sign-outfielder-victor-reyes-for-4th-season"
+    },
+    {
+     "source": "Korea Times",
      "title": "Twins acquire veteran catcher Kim Min-sik",
-     "url": "https://www.koreajoongangdaily.com/sports/twins-acquire-veteran-catcher-kim-minsik/12992145"
-    },
-    {
-     "source": "Korea Herald",
-     "title": "Free agent outfielder Koo Ja-wook excited about potential MLB opportunity",
-     "url": "https://www.koreaherald.com/article/10951644"
-    },
-    {
-     "source": "Korea Herald",
-     "title": "Heroes bring back 3 foreign players from 2026 season, acquire new Japanese pitcher",
-     "url": "https://www.koreaherald.com/article/10943543"
-    },
-    {
-     "source": "Korea Times",
-     "title": "Landers retain own free agent outfielder Choi Ji-hoon",
-     "url": "https://www.koreatimes.co.kr/sports/20261118/landers-retain-own-free-agent-outfielder-choi-ji-hoon"
-    },
-    {
-     "source": "Korea JoongAng Daily",
-     "title": "Doosan Bears retain veteran catcher Yang Eui-ji in 5.5 billion won free-agent deal",
-     "url": "https://www.koreajoongangdaily.com/sports/doosan-bears-retain-veteran-catcher-yang-euiji-in-55-billion-won-freeagent-deal/12977084"
+     "url": "https://www.koreatimes.co.kr/sports/20261126/twins-acquire-veteran-catcher-kim-min-sik"
     }
    ],
-   "updatedAt": "2026-11-28T12:40:00Z"
+   "updatedAt": "2026-11-29T11:43:30Z"
   },
   "mlb": {
    "brief": [
-    "MLB's collective bargaining agreement expires at 11:59 p.m. ET on Tuesday, Dec. 1, after the league and union traded new proposals over revenue sharing.",
-    "The Mets signed two-time Cy Young winner Tarik Skubal to a nine-year, $450 million contract, the most lucrative pitcher deal in MLB history.",
-    "The Cubs have rebuilt their rotation and lineup with Trevor Rogers on a five-year, $120 million deal and NPB slugger Teruaki Sato on a six-year, $120 million contract.",
-    "Corey Seager is reportedly willing to waive his no-trade clause for the Phillies.",
-    "The Giants are reportedly open to trading starter Logan Webb, though the asking price is high."
+    "MLB's labor deal expires at 11:59 p.m. ET on Tuesday, Dec. 1, with a lockout expected if the league and union cannot agree.",
+    "ALCS MVP Freddy Peralta signed a five-year, $125 million deal with the Orioles.",
+    "The Blue Jays agreed to a five-year, $80 million contract with NPB pitcher Kaima Taira after missing out on Tarik Skubal.",
+    "Corey Seager is reportedly willing to waive his no-trade clause for a move to the Phillies.",
+    "The Mets and A.J. Ewing agreed to an eight-year, $95 million extension as teams look to lock up players before the CBA expires."
    ],
    "headlines": [
     {
@@ -3098,124 +3061,129 @@
     },
     {
      "source": "CBS Sports",
+     "title": "Freddy Peralta lands with Orioles: After post-trade turnaround, ALCS MVP scores five-year, $125 million deal",
+     "url": "https://www.cbssports.com/mlb/news/freddy-peralta-orioles-free-agency-contract/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Blue Jays signing 5-foot-8 NPB pitcher Kaima Taira after striking out on Tarik Skubal, other FA targets",
+     "url": "https://www.cbssports.com/mlb/news/blue-jays-kaima-taira-free-agency-contract/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "MLB rumors: Corey Seager willing to waive his NTC for Phillies, plus news on Mets, Nationals, Yankees, more",
+     "url": "https://www.cbssports.com/mlb/news/mlb-rumors-mets-cubs-twins-guardians-kris-bubic/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Snyder's Soapbox: Until MLB owners open the books, there's no reason to listen to pleas of poverty",
+     "url": "https://www.cbssports.com/mlb/news/snyders-soapbox-mlb-owners-books-poverty/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Cubs signing NPB slugger Teruaki Sato on six-year, $120 million contract as offseason overhaul continues",
+     "url": "https://www.cbssports.com/mlb/news/cubs-teruaki-sato-free-agency-contract/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Trevor Rogers signing with Cubs: Chicago begins rotation rebuild with five-year, $120 million deal, per report",
+     "url": "https://www.cbssports.com/mlb/news/trevor-rogers-cubs-free-agency-contract/"
+    },
+    {
+     "source": "CBS Sports",
      "title": "2026-27 MLB free agent tracker: Mets land Skubal, Cubs go holiday shopping with Trevor Rogers, Teruaki Sato",
      "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/"
     },
     {
      "source": "CBS Sports",
+     "title": "So you missed out on Tarik Skubal: The best starting pitchers still available through free agency, trade",
+     "url": "https://www.cbssports.com/mlb/news/mlb-starting-pitchers-available-free-agency-trade-tarik-skubal-suitors/"
+    },
+    {
+     "source": "CBS Sports",
      "title": "Tarik Skubal signing with Mets: Two-time Cy Young winner lands historic nine-year, $450 million contract",
      "url": "https://www.cbssports.com/mlb/news/tarik-skubal-mets-free-agency-contract/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Why Mets owner Steve Cohen was willing to give Tarik Skubal the most lucrative pitcher contract in MLB history",
-     "url": "https://www.cbssports.com/mlb/news/tarik-skubal-mets-steve-cohen-new-york/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "MLB rumors: Mets' Tarik Skubal follow-up, where Blue Jays turn now, plus Yankees, Phillies, Red Sox, more",
-     "url": "https://www.cbssports.com/mlb/news/mlb-rumors-mets-paul-goldschmidt-blue-jays-freddy-peralta-teruaki-sato-jarren-duran/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "MLB extension candidates: 10 players who could get deals before CBA expires, including two Cy Young winners",
-     "url": "https://www.cbssports.com/mlb/news/mlb-extension-candidates-jacob-misiorowski-cam-schlittler-nolan-mclean-payton-tolle/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Predicting MLB's next mega contracts: Paul Skenes, Junior Caminero, James Wood and more in line to get paid",
-     "url": "https://www.cbssports.com/mlb/news/predicting-mlb-next-mega-contracts-paul-skenes-junior-caminero-james-wood-elly-de-la-cruz/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "What's next for the Mets after record-breaking deal with Tarik Skubal? Biggest needs for 2027",
-     "url": "https://www.cbssports.com/mlb/news/whats-next-for-mets-tarik-skubal-rotation-bullpen-first-baseman-extensions/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Logan Webb landing spots: Five possible destinations for Giants starting pitcher on the trading block",
-     "url": "https://www.cbssports.com/mlb/news/logan-webb-landing-spots-giants-trade/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Is Tarik Skubal a Hall of Famer? Where new Mets ace stands now and where he could end up",
-     "url": "https://www.cbssports.com/mlb/news/tarik-skubal-hall-of-fame-case/"
     }
    ],
-   "updatedAt": "2026-11-28T12:40:00Z"
+   "updatedAt": "2026-11-29T11:43:30Z"
   },
   "nba": {
    "brief": [
-    "Giannis Antetokounmpo had 22 points and 23 rebounds as the Heat beat the Knicks 108–105, eliminating New York from the NBA Cup.",
-    "The Spurs erased a 20-point deficit to beat the Lakers 99–96 behind Stephon Castle's 26 points and Victor Wembanyama's 25, advancing as a wild card.",
-    "Cooper Flagg had 34 points, 8 assists, 5 steals and 4 blocks as Dallas finished group play as the only 4-0 team, and the Hawks edged the Celtics 87–86, with Boston still advancing on point differential.",
-    "The NBA Cup quarterfinals are 76ers at Hawks and Spurs at Mavericks on Dec. 4 and Celtics at Pistons and Grizzlies at Trail Blazers on Dec. 5, with the final Dec. 11 in Indianapolis.",
-    "Minnesota played without LaMelo Ball (left ankle sprain), and Stephen Curry remains out with an oblique injury but is making progress.",
-    "Saturday's five-game slate includes Thunder at Bucks and 76ers at Rockets."
+    "Kel'el Ware had a career-high 30 points and 13 rebounds as the Bucks beat the Thunder 119–111 despite 31 from Shai Gilgeous-Alexander, but Myles Turner left with an apparent knee injury.",
+    "The Rockets routed the 76ers 131–93 behind Alperen Sengun's 21 points as Philadelphia sat Joel Embiid, LeBron James and Jaylen Brown.",
+    "The Bulls edged the Pacers 108–107, the Nets won 118–116 at Charlotte and the Magic beat the Wizards 116–91.",
+    "Stephen Curry is making \"good progress\" from his oblique injury ahead of a re-evaluation next Wednesday.",
+    "Luka Dončić was shoved by a fan after flinging his wristband into the crowd.",
+    "Sunday's 10-game slate includes Celtics at Spurs, Lakers at Grizzlies and Hawks at Knicks."
    ],
    "headlines": [
     {
-     "source": "Yahoo Sports",
-     "title": "NBA Cup quarterfinals set: Celtics-Pistons, 76ers-Hawks, Spurs-Mavericks, Grizzlies-Trail Blazers",
-     "url": "https://sports.yahoo.com/nba/articles/nba-cup-quarterfinals-set-celtics-053300086.html"
+     "source": "CBS Sports",
+     "title": "NBA Cup bracket, group stage winners and losers: West filled with surprises; Knicks, Lakers flame out",
+     "url": "https://www.cbssports.com/nba/news/2026-nba-cup-bracket-schedule-group-stage-winners-and-losers/"
     },
     {
-     "source": "Yahoo Sports",
-     "title": "Heat eliminate Knicks from NBA Cup contention behind Giannis Antetokounmpo's 20-20 game",
-     "url": "https://sports.yahoo.com/nba/articles/heat-eliminate-knicks-nba-cup-025159018.html"
+     "source": "CBS Sports",
+     "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
+     "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/"
     },
     {
-     "source": "Yahoo Sports",
-     "title": "Spurs erase 20-point deficit to eliminate Lakers in NBA Cup action, advance to knockout round as wild card",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/spurs-erase-20-point-deficit-to-eliminate-lakers-in-nba-cup-action-advance-to-knockout-round-as-wild-card-051458498.html"
+     "source": "CBS Sports",
+     "title": "Fan shoves Luka Dončić after he flings his wristband at a woman in crowd",
+     "url": "https://www.cbssports.com/nba/news/fan-shoves-luka-doncic-after-he-flings-his-wristband-at-a-woman-in-crowd/"
     },
     {
-     "source": "Yahoo Sports",
-     "title": "Knicks' NBA Cup title reign is a short one after they are eliminated in the group stage",
-     "url": "https://sports.yahoo.com/nba/articles/knicks-nba-cup-title-reign-040614452.html"
+     "source": "CBS Sports",
+     "title": "Former lottery pick Rob Dillingham sucker-punched in G League game, leading to scrum, multiple ejections",
+     "url": "https://www.cbssports.com/nba/news/rob-dillingham-punched-ejected-g-league-game-felix-okpara/"
     },
     {
-     "source": "Yahoo Sports",
-     "title": "Lakers blow 20-point lead in NBA Cup loss to Spurs in biggest test of season",
-     "url": "https://sports.yahoo.com/nba/articles/lakers-blow-20-point-lead-062242417.html"
+     "source": "CBS Sports",
+     "title": "Luka Dončić reveals he 'wanted Walker' Kessler, helped push Lakers GM Rob Pelinka for big trade",
+     "url": "https://www.cbssports.com/nba/news/luka-doncic-walker-kessler-lakers-rob-pelinka-trade/"
     },
     {
-     "source": "Yahoo Sports",
-     "title": "3 Takeaways as Stephon Castle keys Spurs' NBA Cup comeback",
-     "url": "https://sports.yahoo.com/nba/articles/3-takeaways-stephon-castle-keys-082346604.html"
+     "source": "CBS Sports",
+     "title": "Mike Brown downplays Knicks' win streak amid offensive struggles",
+     "url": "https://www.cbssports.com/nba/news/mike-brown-downplays-knicks-win-streak/"
     },
     {
-     "source": "Yahoo Sports",
-     "title": "Spurs set to play at Dallas in NBA Cup quarterfinals",
-     "url": "https://sports.yahoo.com/nba/articles/spurs-set-play-dallas-nba-085021279.html"
+     "source": "CBS Sports",
+     "title": "Scoring each round of the Draymond Green vs. Eddie Johnson beef, which goes back further than you think",
+     "url": "https://www.cbssports.com/nba/news/draymond-green-eddie-johnson-beef-scoring-each-round/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "NBA Power Rankings: Knicks making their move as Karl-Anthony Towns has taken center stage",
+     "url": "https://www.cbssports.com/nba/news/nba-power-rankings-knicks-karl-anthony-towns/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "NBA rumors: Latest on Knicks and Karl-Anthony Towns, plus Wizards' Anthony Davis plan, a Nets trade candidate",
+     "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-karl-anthony-towns-wizards-anthony-davis-nets-michael-porter-jr/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Why asking Trae Young to score less is a band-aid, not a fix for the Wizards' self-inflicted problem",
+     "url": "https://www.cbssports.com/nba/news/trae-young-wizards-scoring-less-aj-dybantsa-anthony-davis/"
     }
    ],
-   "updatedAt": "2026-11-28T12:40:00Z"
+   "updatedAt": "2026-11-29T11:43:30Z"
   },
   "nfl": {
    "brief": [
-    "The Steelers routed the Broncos 27–5 on Black Friday, the first time that final score has occurred in NFL history, as T.J. Watt returned a fumble and Jalen Ramsey a pick-six for touchdowns.",
-    "Mason Rudolph, starting after Pittsburgh released Aaron Rodgers, went 9 of 15 for 142 yards with a 22-yard touchdown to DK Metcalf, while Bo Nix threw two interceptions.",
-    "Denver's loss leaves the Broncos and Chiefs tied at 8-3 atop the AFC West.",
-    "Brock Purdy, Justin Herbert and Drake Maye are ruled out for Week 12, and the Chargers are set to start DJ Uiagalelei against the Patriots.",
-    "Bears tight end Colston Loveland is seeking a second opinion on a knee injury, and Jacksonville lost WR Parker Washington and RB Bhayshul Tuten to injuries.",
-    "Sunday's slate includes Ravens–Texans and Seahawks–49ers, with Raiders–Browns on Sunday night and Panthers–Buccaneers on Monday night."
+    "Jerry Jones and Brian Schottenheimer pushed back on Aaron Rodgers' accusations, calling Mike McCarthy \"outstanding.\"",
+    "Rodgers said he was \"barred\" from the Steelers' facility after Pittsburgh released him, as the Steelers won their first game without him 27–5 over Denver.",
+    "Dallas, 5-7 after a Thanksgiving collapse against the Eagles, faces mounting questions about Schottenheimer's job security.",
+    "The final seconds of Buffalo's 13–10 Thanksgiving win over Kansas City are under scrutiny for a clock controversy.",
+    "DJ Uiagalelei makes his first career start for the Chargers on Sunday with Justin Herbert out, one of several quarterbacks sidelined along with Brock Purdy.",
+    "Week 12 continues Sunday with Ravens–Texans and Seahawks–49ers, and Panthers–Buccaneers closes the week on Monday night."
    ],
    "headlines": [
     {
      "source": "CBS Sports",
-     "title": "Black Friday scorigami: Steelers-Broncos ends with final score that's never happened before in NFL history",
-     "url": "https://www.cbssports.com/nfl/news/black-friday-scorigami-steelers-broncos-final-score-nfl-history/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Aaron Rodgers claims he was 'barred' from Steelers' facility: Why QB went scorched earth on Mike McCarthy",
-     "url": "https://www.cbssports.com/nfl/news/aaron-rodgers-barred-from-steelers-facility-qb-went-scorched-earth-on-mike-mccarthy/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Mason Rudolph and Steelers defense can clean up Aaron Rodgers' mess, but the franchise's problems run deeper",
-     "url": "https://www.cbssports.com/nfl/news/mason-rudolph-defense-can-steady-steelers-but-real-progress-far-off/"
+     "title": "Chargers poised to start DJ Uiagalelei with Justin Herbert ruled out for Week 12",
+     "url": "https://www.cbssports.com/nfl/news/chargers-poised-to-start-dj-uiagalelei-with-justin-herbert-ruled-out-for-week-12/"
     },
     {
      "source": "CBS Sports",
@@ -3224,28 +3192,28 @@
     },
     {
      "source": "CBS Sports",
-     "title": "Chargers poised to start DJ Uiagalelei with Justin Herbert ruled out for Week 12",
-     "url": "https://www.cbssports.com/nfl/news/chargers-poised-to-start-dj-uiagalelei-with-justin-herbert-ruled-out-for-week-12/"
+     "title": "Jerry Jones, Brian Schottenheimer refute Aaron Rodgers' accusations: Mike McCarthy 'was outstanding'",
+     "url": "https://www.cbssports.com/nfl/news/jerry-jones-calls-mike-mccarthy-outstanding-refutes-aaron-rodgers-accusations/"
     },
     {
      "source": "CBS Sports",
-     "title": "Broncos troll Steelers, Aaron Rodgers with 'discount double-check' celebration after safety",
-     "url": "https://www.cbssports.com/nfl/news/broncos-troll-steelers-aaron-rodgers-discount-double-check-celebration-safety/"
+     "title": "Aaron Rodgers claims he was 'barred' from Steelers' facility: Why QB went scorched earth on Mike McCarthy",
+     "url": "https://www.cbssports.com/nfl/news/aaron-rodgers-barred-from-steelers-facility-qb-went-scorched-earth-on-mike-mccarthy/"
     },
     {
      "source": "CBS Sports",
-     "title": "Tom Brady torches Aaron Rodgers for 'private things becoming public' after Steelers' release",
-     "url": "https://www.cbssports.com/nfl/news/tom-brady-torches-aaron-rodgers-after-steelers-release-mike-mccarthy/"
+     "title": "NFL Week 12 grades for Black Friday and Thanksgiving: Steelers ace post Aaron Rodgers test",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-12-grades-thanksgiving-bears-earn-b-packers-get-d/"
     },
     {
      "source": "CBS Sports",
-     "title": "Did Chiefs get hosed by NFL clock controversy? Breaking down the final seconds of Bills' wild Thanksgiving win",
-     "url": "https://www.cbssports.com/nfl/news/did-chiefs-get-hosed-by-nfl-clock-controversy-breaking-down-the-final-seconds-of-bills-wild-thanksgiving-win/"
+     "title": "Mason Rudolph and Steelers defense can clean up Aaron Rodgers' mess, but the franchise's problems run deeper",
+     "url": "https://www.cbssports.com/nfl/news/mason-rudolph-defense-can-steady-steelers-but-real-progress-far-off/"
     },
     {
      "source": "CBS Sports",
-     "title": "Hope is now gone for Cowboys' season after historic Thanksgiving collapse vs. Eagles",
-     "url": "https://www.cbssports.com/nfl/news/hope-is-gone-for-dak-prescott-cowboys-thanksgiving-loss-eagles/"
+     "title": "A premature, unauthorized, tiered ranking of every possible Dallas Cowboys coach -- should Jerry Jones need it",
+     "url": "https://www.cbssports.com/nfl/news/dallas-cowboys-coach-candidates-if-jerry-jones-fires-brian-schottenheimer/"
     },
     {
      "source": "CBS Sports",
@@ -3254,92 +3222,223 @@
     },
     {
      "source": "CBS Sports",
-     "title": "Bears feared to lose another TE long-term as Colston Loveland looks for second opinion on knee injury",
-     "url": "https://www.cbssports.com/nfl/news/bears-te-colston-loveland-second-opinion-knee-injury-thanksgiving-win/"
+     "title": "Broncos at Steelers: Why the NFL isn't allowed to schedule the Black Friday game for primetime",
+     "url": "https://www.cbssports.com/nfl/news/broncos-steelers-why-nfl-cant-schedule-primetime-black-friday-game/"
     },
     {
      "source": "CBS Sports",
-     "title": "Jaguars lose WR Parker Washington, RB Bhayshul Tuten to injury as playoffs draw near",
-     "url": "https://www.cbssports.com/nfl/news/jaguars-wr-parker-washington-out-week-12-considered-week-to-week-shoulder-injury-playoffs/"
+     "title": "Rick Pitino takes thinly veiled jab at Aaron Rodgers over scathing Mike McCarthy comments",
+     "url": "https://www.cbssports.com/nfl/news/rick-pitino-takes-jab-at-aaron-rodgers-steelers-mike-mccarthy-comments/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Black Friday scorigami: Steelers-Broncos ends with final score that's never happened before in NFL history",
+     "url": "https://www.cbssports.com/nfl/news/black-friday-scorigami-steelers-broncos-final-score-nfl-history/"
     }
    ],
-   "updatedAt": "2026-11-28T12:40:00Z"
+   "updatedAt": "2026-11-29T11:43:30Z"
   },
   "soccer": {
    "brief": [
-    "Nottingham Forest beat Chelsea 3–2 as Morgan Gibbs-White scored twice after Igor Jesus's fifth-minute opener, handing Chelsea a third straight league defeat despite two goals from Emmanuel Emegha.",
-    "Southampton beat Championship leaders Middlesbrough 2–0 with goals from Ryan Manning and Finn Azaz.",
-    "Niclas Füllkrug's 93rd-minute goal earned Werder Bremen a 3–3 draw with bottom side Gladbach, Brest beat Paris FC 1–0 to climb to third in Ligue 1, and Racing Santander won 3–1 at Levante.",
-    "Columbus swept Inter Miami out of the MLS playoffs on Santi Rodríguez's stoppage-time winner, and Vancouver swept Real Salt Lake.",
-    "Sunday brings Arsenal–Man City and the Merseyside derby, with Hamburg–Bayern, Dortmund–Leverkusen, Real Madrid–Alavés and Deportivo–Barcelona also on the weekend slate.",
-    "K League 1 champions FC Seoul beat Daejeon 4–1, leaving second-place Ulsan HD a point clear as they host Jeonbuk on Sunday, while K League 2's final round Sunday sets the promotion playoff order."
+    "Brentford won 4–0 at Old Trafford with two goals from Callum Wilson, leaving Manchester United 19th on eight points.",
+    "Sean Longstaff scored twice as Leeds beat Coventry 3–0 to move into the Premier League top six, while Ipswich drew 2–2 with Aston Villa.",
+    "Alavés won 2–1 at Real Madrid despite a Kylian Mbappé goal, and Atlético's 3–2 win at Elche lifted them to second behind Barcelona.",
+    "Bayern were held 0–0 at Hamburg, Paderborn routed Schalke 8–1, and PSG beat Lorient 2–0 to go six points clear in Ligue 1 as Elye Wahi hit a hat trick for Nice.",
+    "Sunday brings the Merseyside derby, Arsenal–Man City, Dortmund–Leverkusen and Barcelona at Deportivo.",
+    "Ninth seed Cincinnati swept Supporters' Shield winners Nashville in the MLS playoffs, Charlotte and FC Dallas also advanced, and three series go to Game 3s on Dec. 2.",
+    "Jeonbuk won 2–1 at Ulsan HD to keep Daejeon a point off second in K League 1, and Seoul E-Land took third in K League 2 to host Busan IPark in the Dec. 2 semi-playoff."
    ],
    "headlines": [
     {
-     "source": "Yahoo Sports",
-     "title": "Morgan Gibbs-White double seals Nottingham Forest success over Chelsea",
-     "url": "https://sports.yahoo.com/soccer/articles/morgan-gibbs-white-double-seals-223329827.html"
+     "source": "GOAL",
+     "title": "Pochettino told to unleash Man Utd youngster as Ferdinand slams 4-0 rout",
+     "url": "https://www.goal.com/en-us/news/mauricio-pochettino-man-utd-shea-lacey-rio-ferdinand-brentford-rout/blta689c917f0899a67"
     },
     {
      "source": "GOAL",
-     "title": "Chelsea player ratings vs Nottm Forest: Emmanuel Emegha brace not enough to stop the rot in defeat",
-     "url": "https://www.goal.com/en-om/news/-chelsea-player-ratings-nottm-forest-emmanuel-emegha-brace-defeat-/blt60fe8519d67652c0"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "Füllkrug’s injury-time strike saves Werder Bremen in wild draw with Gladbach",
-     "url": "https://sports.yahoo.com/soccer/articles/f-llkrug-injury-time-strike-225713341.html"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "Middlesbrough won't forget Finn Azaz celebration & can use painful loss as motivation",
-     "url": "https://uk.sports.yahoo.com/news/middlesbrough-wont-forget-finn-azaz-215714027.html"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "Paris FC out of luck in bid to go top of Ligue 1",
-     "url": "https://sports.yahoo.com/soccer/articles/paris-fc-luck-bid-top-220809940.html"
+     "title": "Farke tells Leeds fans to 'dream big' as Longstaff seals top-six win",
+     "url": "https://www.goal.com/en-us/news/daniel-farke-leeds-fans-dream-big-sean-longstaff-brace-coventry-premier-league-top-six/bltc4f2f41ea9915acb"
     },
     {
      "source": "GOAL",
-     "title": "'That's his problem!' - Vini Jr handed blunt reality check by Mourinho",
-     "url": "https://www.goal.com/en-us/news/vinicius-jr-jose-mourinho-real-madrid-alaves/bltb86bc56396933e5e"
+     "title": "Emery defends Villa signings as winless run continues at Ipswich",
+     "url": "https://www.goal.com/en-us/news/unai-emery-defends-aston-villa-signings-alysson-joao-gomes-ipswich-draw/blt42aae45e67811d33"
     },
     {
      "source": "GOAL",
-     "title": "Neville tips Haaland for Madrid move",
-     "url": "https://www.goal.com/en-us/news/gary-neville-erling-haaland-real-madrid-transfer-vinicius-junior/blt2d293419caec5451"
+     "title": "Alvarez finds smile as Atleti beat Elche",
+     "url": "https://www.goal.com/en-us/news/julian-alvarez-atletico-madrid-elche/blt3f6e0f9590568a0f"
     },
     {
      "source": "GOAL",
-     "title": "Pep opens up on secret meeting to hijack ex-Barcelona superstar for Bayern",
-     "url": "https://www.goal.com/en-us/news/pep-guardiola-barcelona-neymar-bayern-munich/bltbf9641a6604cb141"
+     "title": "Dembele shifts to right wing as PSG beat Lorient",
+     "url": "https://www.goal.com/en-us/news/ousmane-dembele-psg-lorient-ligue-1-luis-enrique/blteb4bc2d29bf769fa"
     },
     {
      "source": "GOAL",
-     "title": "Leeds, Brentford and Palace battle for uncontracted Leicester winger",
-     "url": "https://www.goal.com/en-us/news/leeds-united-brentford-crystal-palace-battle-european-clubs-leicester-city-winger-bismark-owusu/bltbf0e19319a510227"
+     "title": "'A total disaster!' - Muslic blasts Schalke squad after 8-1 Paderborn debacle",
+     "url": "https://www.goal.com/en-us/news/miron-muslic-blasts-schalke-squad-paderborn-debacle-loris-karius/bltaa179d1130492c92"
+    },
+    {
+     "source": "GOAL",
+     "title": "Schlotterbeck targets spring title push with unbeaten Dortmund",
+     "url": "https://www.goal.com/en-us/news/nico-schlotterbeck-borussia-dortmund-bundesliga-title-race/blt7b9798c12566240e"
+    },
+    {
+     "source": "GOAL",
+     "title": "Williams brushes off PSG links after Athletic win",
+     "url": "https://www.goal.com/en-us/news/nico-williams-psg-transfer-athletic-bilbao-malaga/blt699e505c6ef49a90"
+    },
+    {
+     "source": "GOAL",
+     "title": "Enrique jokes Zaire-Emery should buy 'presents' after 200th PSG game",
+     "url": "https://www.goal.com/en-us/news/luis-enrique-jokes-warren-zaire-emery-200th-psg-appearance-lorient-win/bltbcaaf4ba44d8e9de"
     },
     {
      "source": "CBS Sports",
      "title": "Champions League power rankings: Real Madrid claim top spot as Man City, Arsenal, PSG stumble",
      "url": "https://www.cbssports.com/soccer/news/champions-league-power-rankings-real-madrid-man-city-arsenal-psg/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Depleted PSG attack shows vulnerability in 2-2 Champions League draw with Roma",
-     "url": "https://www.cbssports.com/soccer/news/psg-attack-injury-2-2-champions-league-draw-roma/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Why are Arsenal throwing away leads? Itchy trigger fingers cost Mikel Arteta's side against Dortmund",
-     "url": "https://www.cbssports.com/soccer/news/why-arsenal-throwing-away-leads-champions-league-dortmund/"
     }
    ],
-   "updatedAt": "2026-11-28T12:40:00Z"
+   "updatedAt": "2026-11-29T11:43:30Z"
   }
  },
  "articles": [
+  {
+   "id": "pbs-22abc32ea3c4",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T22:57:54Z",
+   "source": "pbs",
+   "summary": "The Supreme Court will hear whether state assault weapons bans violate the Second Amendment, a case PBS frames through a Connecticut parent who lost a child to an AR-15-style rifle.",
+   "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+   "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment"
+  },
+  {
+   "id": "pbs-3b44ad71ce1e",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T22:29:03Z",
+   "source": "pbs",
+   "summary": "An analysis finds Trump has not pivoted after voters' midterm rebuke, keeping his focus on tariffs and related priorities rather than affordability concerns.",
+   "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+   "url": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda"
+  },
+  {
+   "id": "pbs-597ffc58249b",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T21:41:52Z",
+   "source": "pbs",
+   "summary": "Heavy rains linked to a strong El Niño have caused rivers to overflow in Peru and Ecuador, with at least 34 deaths reported in Ecuador since late August.",
+   "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+   "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region"
+  },
+  {
+   "id": "pbs-7ccb580767a0",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T21:27:08Z",
+   "source": "pbs",
+   "summary": "An explainer traces AI chips to graphics processing units, which began as support hardware for CPUs and became central to modern AI computing.",
+   "title": "What are AI chips, and what's so special about Nvidia's?",
+   "url": "https://www.pbs.org/newshour/science/what-are-ai-chips-and-whats-so-special-about-nvidias"
+  },
+  {
+   "id": "pbs-4cbecb6e09fa",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T20:25:52Z",
+   "source": "pbs",
+   "summary": "Citizen scientists in South Africa are monitoring hard-to-find solitary bees, which make up most bee species, using nesting structures placed in urban areas.",
+   "title": "South African citizen scientists uncover hidden urban world with hotels for solitary bees",
+   "url": "https://www.pbs.org/newshour/science/south-african-citizen-scientists-uncover-hidden-urban-world-with-hotels-for-solitary-bees"
+  },
+  {
+   "id": "pbs-885b1688d2d4",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T18:47:18Z",
+   "source": "pbs",
+   "summary": "The opposition Nationalist Party, or KMT, held its traditional stronghold of Taipei in local elections that China followed closely.",
+   "title": "Taiwan's opposition keeps control of Taipei in local elections closely watched by China",
+   "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china"
+  },
+  {
+   "id": "pbs-6aa750170dee",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T16:07:23Z",
+   "source": "pbs",
+   "summary": "The EPA reports no increase in contamination after the Army detonated a lead azide stockpile in Iowa, based on more than 1,500 samples before the blast and hundreds afterward.",
+   "title": "EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa",
+   "url": "https://www.pbs.org/newshour/nation/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa"
+  },
+  {
+   "id": "pbs-2dd362947f15",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T15:53:36Z",
+   "source": "pbs",
+   "summary": "Doctors Without Borders condemned an Israeli strike that killed two of its Gaza staff; the roundup also covers an airstrike in Sanaa, Yemen, and a Red Sea power plant fire.",
+   "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Middle East news",
+   "url": "https://www.pbs.org/newshour/world/doctors-without-borders-condemns-israeli-strike-that-killed-2-gaza-staff-and-other-middle-east-news"
+  },
+  {
+   "id": "pbs-027bd25bf39e",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T15:38:03Z",
+   "source": "pbs",
+   "summary": "An ACLU-backed class action asks a federal court to block the Justice Department and DHS from identifying anonymous social media critics of ICE, citing free speech rights.",
+   "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+   "url": "https://www.pbs.org/newshour/nation/aclu-seeks-court-order-blocking-trump-administrations-efforts-to-unmask-ice-critics-on-social-media"
+  },
+  {
+   "id": "pbs-5a141668c8e3",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T15:26:26Z",
+   "source": "pbs",
+   "summary": "A joint FAO and WFP Hunger Hotspots report projects worsening hunger from December through May, with Sudan, Yemen, South Sudan, Somalia and northern Nigeria of highest concern.",
+   "title": "UN warns hunger will deepen in the Middle East as war, fuel costs and aid cuts collide",
+   "url": "https://www.pbs.org/newshour/world/un-warns-hunger-will-deepen-in-the-middle-east-as-war-fuel-costs-and-aid-cuts-collide"
+  },
+  {
+   "id": "npr-fb398fd43b21",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T14:28:45Z",
+   "source": "npr",
+   "summary": "U.N. climate talks collapsed over whether to mention fossil fuels, with several countries and the EU refusing a final proposal without such language.",
+   "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart"
+  },
+  {
+   "id": "time-85955963fd09",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T12:00:00Z",
+   "source": "time",
+   "summary": "TIME examines Elon Musk's promise of SpaceX stock to every child in America and who would qualify for it.",
+   "title": "Elon Musk Promised SpaceX Stock to Every Kid in America. Who Qualifies?",
+   "url": "https://time.com/article/2026/11/28/elon-musk-promised-spacex-stock-to-every-kid-in-america-who-qualifies-/"
+  },
+  {
+   "id": "npr-3842ecb85184",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T11:32:37Z",
+   "source": "npr",
+   "summary": "A blast at a school in eastern Afghanistan killed seven people and wounded more than 90; local officials said it appeared to start at a nearby explosives depot.",
+   "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+  },
+  {
+   "id": "npr-4218c2a9f720",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-28T10:00:00Z",
+   "source": "npr",
+   "summary": "Democratic election wins could affect which alleged crimes get investigated, which lawsuits are filed and which court cases are heard nationwide.",
+   "title": "New wave of Democratic attorneys general may reshape the justice system",
+   "url": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
+  },
+  {
+   "id": "npr-99b4359d2ec6",
+   "added": "2026-11-29T11:40:02Z",
+   "published": "2026-11-27T22:54:53Z",
+   "source": "npr",
+   "summary": "Three years of war in Sudan have displaced and left hungry millions of children and pushed them out of classrooms.",
+   "title": "Sudan's lost generation: War is stealing the childhood of millions",
+   "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood"
+  },
   {
    "id": "pbs-320220794f06",
    "added": "2026-11-28T12:05:00Z",
@@ -3611,204 +3710,6 @@
    "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump"
   },
   {
-   "id": "time-42e4488afaf6",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-26T12:00:00Z",
-   "source": "time",
-   "summary": "A federal judge blocked the Trump administration's moves against ABC's broadcast licenses, calling it 'not a close case.'",
-   "title": "‘Not a Close Case’: Judge Strikes Down Trump Administration’s Targeting of ABC",
-   "url": "https://time.com/article/2026/11/26/fcc-abc-disney-broadcast-license-early-review-judge-injunction/"
-  },
-  {
-   "id": "time-8c05e6ca1b8f",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-26T12:00:00Z",
-   "source": "time",
-   "summary": "Musicians and fans paid tribute to Duran Duran guitarist Andy Taylor after his death at 65.",
-   "title": "Artists and Fans Pay Tribute to Duran Duran Guitarist Andy Taylor",
-   "url": "https://time.com/article/2026/11/26/andy-taylor-death-duran-duran-music-tributes-obituary/"
-  },
-  {
-   "id": "time-ce200982c019",
-   "added": "2026-11-27T11:43:27Z",
-   "published": "2026-11-26T12:00:00Z",
-   "source": "time",
-   "summary": "Governments including China and Brazil are opposing new U.S. tariff threats, with the European Union also responding critically.",
-   "title": "China and Brazil Lead Pushback Against Trump's 'Unacceptable' Tariff Threats",
-   "url": "https://time.com/article/2026/11/26/china-brazil-eu-push-back-against-trump-tariffs/"
-  },
-  {
-   "id": "npr-2dc66a39f53a",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-26T10:00:00Z",
-   "source": "npr",
-   "summary": "New Orleans chef Alon Shaya's new cookbook shares World War II stories of resilience centered on food.",
-   "title": "'Memories of a Good Meal': How food made a difference during WWII",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6028781/memories-of-a-good-meal-cookbook-chef-alon-shaya"
-  },
-  {
-   "id": "npr-eefc3e346b90",
-   "added": "2026-11-27T11:43:27Z",
-   "published": "2026-11-26T09:44:20Z",
-   "source": "npr",
-   "summary": "A court allowed Puerto Rico's governor to end LUMA Energy's grid contract, giving the government a year to find a new operator.",
-   "title": "Court lets Puerto Rico governor fire firm that runs the island's troubled power grid",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6054139/court-rules-puerto-ricos-governor-can-fire-company-that-runs-troubled-power-grid"
-  },
-  {
-   "id": "npr-ed6f106e29d2",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-26T09:43:27Z",
-   "source": "npr",
-   "summary": "Severe weather with strong winds, high tides, heavy rain, and floods is expected to affect travel plans for an estimated 81.5 million people.",
-   "title": "Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6054079/storms-expected-on-both-coasts-as-millions-travel-for-thanksgiving"
-  },
-  {
-   "id": "npr-936733cfe648",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-26T06:53:09Z",
-   "source": "npr",
-   "summary": "The Trump administration approved SpaceX's plan to deploy 1 million satellites for space-based data centers, which has drawn scientific skepticism.",
-   "title": "FCC says SpaceX can deploy 1 million satellites for data centers in space. Scientists are skeptical",
-   "url": "https://www.npr.org/2026/11/26/g-s1-155940/fcc-spacex-satellites-data-centers-in-space"
-  },
-  {
-   "id": "npr-c61e50e95f5e",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-26T06:34:20Z",
-   "source": "npr",
-   "summary": "Andy Taylor, guitarist of the 1980s English band Duran Duran, has died; he had disclosed a stage 4 prostate cancer diagnosis in 2022.",
-   "title": "Andy Taylor, guitarist of new wave icons Duran Duran, dies at 65",
-   "url": "https://www.npr.org/2026/11/26/g-s1-155934/andy-taylor-duran-duran-obit"
-  },
-  {
-   "id": "npr-8258ff6effe3",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-26T06:26:03Z",
-   "source": "npr",
-   "summary": "The Steelers released Aaron Rodgers after a chaotic period in which the team benched him and he publicly criticized coach Mike McCarthy.",
-   "title": "Steelers cut Aaron Rodgers after the QB rips coach Mike McCarthy on TV",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6054760/steelers-cut-aaron-rodgers"
-  },
-  {
-   "id": "npr-e972052d7bfc",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-26T05:23:18Z",
-   "source": "npr",
-   "summary": "A federal judge blocked the Trump administration from reviewing all local broadcast licenses held by ABC, whose stations air in six major U.S. markets.",
-   "title": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
-   "url": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr"
-  },
-  {
-   "id": "pbs-2fd7466eccb9",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T23:50:40Z",
-   "source": "pbs",
-   "summary": "The administration announced new tariffs on China, the European Union, and 12 other trading partners, with China facing the highest rate, and a reporter discusses the likely effects.",
-   "title": "How Trump's newest tariffs could impact Americans and the economy",
-   "url": "https://www.pbs.org/newshour/show/how-trumps-newest-tariffs-could-impact-americans-and-the-economy"
-  },
-  {
-   "id": "pbs-49f8c3d2f0ed",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T23:49:33Z",
-   "source": "pbs",
-   "summary": "The Army detonated a highly volatile lead chemical compound in Iowa after a federal court approved it, while nearby communities remain on alert and three states monitor effects.",
-   "title": "What the Army's Iowa detonation means for nearby communities",
-   "url": "https://www.pbs.org/newshour/show/what-the-armys-iowa-detonation-means-for-nearby-communities"
-  },
-  {
-   "id": "pbs-8eed362459ce",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T23:40:39Z",
-   "source": "pbs",
-   "summary": "As Palestinians in the West Bank conclude an olive harvest the UN calls the most violent on record, this report examines rising settler attacks and a debate within Israel.",
-   "title": "Former Israeli generals protect Palestinians from settler attacks during olive harvest",
-   "url": "https://www.pbs.org/newshour/show/former-israeli-generals-protect-palestinians-from-settler-attacks-during-olive-harvest"
-  },
-  {
-   "id": "pbs-edccf790344d",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T23:25:46Z",
-   "source": "pbs",
-   "summary": "Climate change is shifting the narrow growing conditions cranberries need, and scientists and growers are working to protect the seasonal crop, which the U.S. mostly supplies worldwide.",
-   "title": "Cranberry farmers forced to adapt as climate change threatens harvest",
-   "url": "https://www.pbs.org/newshour/show/cranberry-farmers-forced-to-adapt-as-climate-change-threatens-harvest"
-  },
-  {
-   "id": "pbs-065d1627cdcc",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T22:53:33Z",
-   "source": "pbs",
-   "summary": "Alaska's Republican elections official ended an agreement that shared state voter registration data with the Justice Department, which could flag voters for possible removal.",
-   "title": "Alaska ends voter data agreement with Justice Department, which had been searching for noncitizens",
-   "url": "https://www.pbs.org/newshour/politics/alaska-ends-voter-data-agreement-with-justice-department-which-had-been-searching-for-noncitizens"
-  },
-  {
-   "id": "pbs-6a64f422c107",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T22:48:11Z",
-   "source": "pbs",
-   "summary": "A judge ordered Fulton County to provide the State Election Board with a digital copy of 2020 ballots and records that the FBI seized earlier this year.",
-   "title": "Georgia's Fulton County ordered to give copy of 2020 election records seized by FBI to state board",
-   "url": "https://www.pbs.org/newshour/politics/georgias-fulton-county-ordered-to-give-copy-of-2020-election-records-seized-by-fbi-to-state-board"
-  },
-  {
-   "id": "pbs-8df17eb663d1",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T22:30:20Z",
-   "source": "pbs",
-   "summary": "Kilmar Ábrego García arrived in Spain for what his lawyer called a temporary departure, hoping to return to his Maryland family's home after President Trump leaves office.",
-   "title": "Ábrego García, a Salvadoran mistakenly deported by U.S., goes to Spain but hopes to return after Trump",
-   "url": "https://www.pbs.org/newshour/politics/abrego-garcia-a-salvadoran-mistakenly-deported-by-u-s-goes-to-spain-but-hopes-to-return-after-trump"
-  },
-  {
-   "id": "pbs-73cc56823312",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T21:28:32Z",
-   "source": "pbs",
-   "summary": "NBC said the Macy's Thanksgiving Day Parade was postponed because powerful winds were expected to hit New York during the event.",
-   "title": "Macy's Thanksgiving Day Parade postponed to Saturday due to expected bad weather",
-   "url": "https://www.pbs.org/newshour/nation/macys-thanksgiving-day-parade-postponed-to-saturday-due-to-expected-bad-weather"
-  },
-  {
-   "id": "pbs-0e64e554f2df",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T21:08:56Z",
-   "source": "pbs",
-   "summary": "The White House announced that First Lady Melania Trump helped return a seventh group of wartime children to their families, bringing the total reunified to 43.",
-   "title": "Melania Trump reunites her seventh group of Ukrainian and Russian children with their families",
-   "url": "https://www.pbs.org/newshour/world/melania-trump-reunites-her-seventh-group-of-ukrainian-and-russian-children-with-their-families"
-  },
-  {
-   "id": "pbs-a4e095697f8d",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T18:07:48Z",
-   "source": "pbs",
-   "summary": "The article argues that State Department reports use selective data and careful phrasing to understate violence, government corruption, and police inaction in countries asylum seekers flee.",
-   "title": "State Department reports downplay violence and corruption in countries that asylum seekers are fleeing",
-   "url": "https://www.pbs.org/newshour/nation/state-department-reports-downplay-violence-and-corruption-in-countries-that-asylum-seekers-are-fleeing"
-  },
-  {
-   "id": "npr-38f98bf868f6",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T17:30:47Z",
-   "source": "npr",
-   "summary": "Several Democratic senators are pushing to add an incoming freshman senator to party leadership, citing the diverse incoming class.",
-   "title": "Group of Senate Democrats push to add freshman to leadership",
-   "url": "https://www.npr.org/2026/11/25/g-s1-155518/senate-democrats-freshman-leadership-schumer-van-hollen"
-  },
-  {
-   "id": "npr-de478ea7a63a",
-   "added": "2026-11-26T11:45:00Z",
-   "published": "2026-11-25T13:51:56Z",
-   "source": "npr",
-   "summary": "According to the National Retail Federation, 59% of U.S. shoppers plan to use AI for holiday shopping this weekend.",
-   "title": "What to know before using AI agents for Black Friday shopping",
-   "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping"
-  },
-  {
    "id": "e360-8537f5c1070a",
    "added": "2026-11-25T11:35:49Z",
    "published": "2026-11-24T08:16:00Z",
@@ -3837,41 +3738,41 @@
   }
  ],
  "edition": {
-  "no": 49,
-  "date": "2026-11-28"
+  "no": 50,
+  "date": "2026-11-29"
  },
  "extras": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "fact": {
-   "answer": "Lightning heats the air in its path to as much as 50,000°F, so the air in the channel expands supersonically as a shock wave, then cools and contracts just as quickly. That sudden push is the sound we call thunder.\n\nThe rumble comes from the lightning's long, crooked path. Sound from the nearest part of the channel reaches you first, while sound from farther portions arrives later, stretching one flash into a rolling growl. A sharp crack or click means the lightning passed nearby; a rumble means it was at least several miles away.\n\nTo estimate distance, count the seconds between flash and thunder and divide by 5: five seconds is about a mile. Thunder carries only about 10 miles.",
-   "question": "Why does thunder rumble?",
+   "answer": "Salt doesn't attack ice directly. It dissolves into the thin film of water on an icy road, and its sodium and chloride ions make it harder for water molecules to lock into ice crystals. This \"freezing point depression\" keeps the salty water liquid below 32°F, so it keeps wearing away the ice.\n\nDry salt on bare ice must wait for sunlight or tire friction to make slush. Salt solutions stop helping at around 15°F, and calcium chloride, which splits into three ions instead of two, is more effective.\n\nSo many cities spray brine before a storm, and switch to sand, which only adds grip, in deep cold. More than 20 million tons of salt are used each year; chloride runoff can harm plants and aquatic life, so use it sparingly.",
+   "question": "Why does salt melt ice on the roads?",
    "sources": [
     {
-     "name": "National Weather Service",
-     "url": "https://www.weather.gov/safety/lightning-science-thunder"
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/"
     },
     {
      "name": "Britannica",
-     "url": "https://www.britannica.com/science/thunder"
+     "url": "https://www.britannica.com/story/why-does-salt-melt-ice"
     }
    ]
   },
-  "updatedAt": "2026-11-28T12:45:00Z",
+  "updatedAt": "2026-11-29T11:41:04Z",
   "word": {
-   "definition": "To support or strengthen something, or to give it a boost, such as confidence, an argument, or a weak position.",
-   "example": "Sharing a few early wins with the client helped bolster their confidence in the new project timeline.",
-   "pos": "verb",
-   "pron": "BOHL-ster",
+   "definition": "Careful and efficient with money or other resources, avoiding waste and unnecessary luxury.",
+   "example": "We kept the team offsite frugal, booking a library meeting room and ordering sandwiches instead of renting a hotel ballroom.",
+   "pos": "adjective",
+   "pron": "FROO-gul",
    "source": {
     "name": "Merriam-Webster",
-    "url": "https://www.merriam-webster.com/dictionary/bolster"
+    "url": "https://www.merriam-webster.com/dictionary/frugal"
    },
    "synonyms": [
-    "reinforce",
-    "support",
-    "boost"
+    "thrifty",
+    "economical",
+    "sparing"
    ],
-   "word": "bolster"
+   "word": "frugal"
   }
  }
 }
