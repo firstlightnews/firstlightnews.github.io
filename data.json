@@ -2,159 +2,155 @@
  "weather": {
   "cities": [
    {
-    "cond": "Partly sunny",
-    "hi": 59,
-    "lo": 42,
+    "cond": "Mostly cloudy",
+    "hi": 58,
+    "lo": 52,
     "name": "Baltimore",
-    "rain": 0
+    "rain": 20
    }
   ],
-  "date": "2026-12-03",
-  "updatedAt": "2026-12-03T11:50:00Z"
+  "date": "2026-12-04",
+  "updatedAt": "2026-12-04T12:00:00Z"
  },
  "digest": {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T12:00:00Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T12:00:00Z",
   "items": [
    {
-    "headline": "Supreme Court appears split on AR-15 bans",
+    "headline": "Huang tells senators he now believes Nvidia-chip computers are being smuggled",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans"
-     },
-     {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/"
-     }
-    ],
-    "summary": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style semiautomatic rifles. The justices appeared divided on how far governments can go in restricting the weapons."
-   },
-   {
-    "headline": "Huang faces Senate after lawmakers allege 'willful blindness'",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously"
-     },
-     {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/"
-     }
-    ],
-    "summary": "Lawmakers accused Nvidia CEO Jensen Huang of not taking national security seriously as investigators examine whether the company exposed the U.S. to Chinese espionage. Huang is scheduled to testify at a televised Senate hearing on Thursday."
-   },
-   {
-    "headline": "Hormuz fighting more intense than U.S. disclosed, reports say",
-    "sources": [
-     {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
-     }
-    ],
-    "summary": "Reports suggest fighting in the Strait of Hormuz has been more intense than the U.S. government has publicly acknowledged. The clashes are tied to the U.S. blockade in the war with Iran."
-   },
-   {
-    "headline": "Russian strikes kill 14 in Kyiv and Kharkiv as Rubio warns NATO",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
+      "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
      },
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
+      "url": "https://www.pbs.org/newshour/show/nvidia-ceo-grilled-over-chip-smuggling-alleged-spy-ties-and-national-security"
      }
     ],
-    "summary": "Russian attacks on Kyiv and Kharkiv killed 14 people, Ukrainian officials said, as Moscow widens strikes on cities, energy sites and transport. At NATO, Secretary of State Marco Rubio warned against letting the war spread while Poland asked allies to consider shooting down threatening missiles and drones."
+    "summary": "At a Senate Banking Committee hearing, Nvidia CEO Jensen Huang said he now believes computers containing the company's chips are being smuggled, while maintaining that Megaspeed did not divert chips to China. He said he fell short of the company's standards and took full responsibility, as senators from both parties pressed him on national security."
    },
    {
-    "headline": "Xi and Kim agree to deepen China-North Korea cooperation",
+    "headline": "AI firms back NSA push to upgrade encryption; bitcoin slides",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea"
+      "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
+     },
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
      }
     ],
-    "summary": "Chinese leader Xi Jinping and North Korea's Kim Jong Un agreed to expand cooperation during Kim's state visit to Beijing. Relations have warmed after Pyongyang had focused more on its ties with Russia."
+    "summary": "The National Security Agency said leading AI companies disclosed discoveries affecting some cryptographic systems, and OpenAI, Anthropic, Google and other tech firms endorsed a move to post-quantum standards. Bitcoin fell to nearly $51,000 after the warning before recovering above $54,000."
    },
    {
-    "headline": "November sets global heat record",
+    "headline": "Jobless claims fall to lowest level since 1969",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s"
+      "url": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce"
      }
     ],
-    "summary": "Global average temperatures set a record for November. The warmth reached levels that climate models had not projected until the 2030s."
+    "summary": "Weekly applications for U.S. unemployment benefits dropped to 181,000, the fewest since 1969. Layoffs remain scarce."
    },
    {
-    "headline": "Watchdog says ICE cut training during hiring spree",
+    "headline": "Trump signs permitting overhaul for energy and infrastructure",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds"
+      "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
      }
     ],
-    "summary": "An internal Homeland Security watchdog found the department rushed to hire deportation officers and dropped longstanding training safeguards. The report says the cuts weakened officer readiness."
+    "summary": "President Trump signed a bipartisan bill at the Interior Department to speed federal approvals for energy and infrastructure projects. The law also requires new data centers to plan for covering their added electricity demand, while critics say it weakens environmental protections."
    },
    {
-    "headline": "Officials propose federal definition of ultraprocessed food",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules"
-     }
-    ],
-    "summary": "Agriculture Secretary Brooke Rollins and Health Secretary Robert F. Kennedy Jr. unveiled a definition of ultraprocessed food and proposed school lunch rules. Officials cast the steps as part of an effort to address obesity and chronic disease."
-   },
-   {
-    "headline": "India weighs bigger Parliament and redrawn districts",
-    "sources": [
-     {
-      "name": "NPR",
-      "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
-     }
-    ],
-    "summary": "Prime Minister Narendra Modi's government plans to expand Parliament and redraw electoral districts. The change could shift political influence toward India's populous northern states."
-   },
-   {
-    "headline": "Macron defends his legacy",
+    "headline": "Trump denies seeking a replacement for Hegseth",
     "sources": [
      {
       "name": "TIME",
-      "url": "https://time.com/article/2026/12/02/emmanuel-macron-interview/"
+      "url": "https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/"
      }
     ],
-    "summary": "French President Emmanuel Macron defended his record in an interview with TIME. The conversation looks back on his years leading France."
+    "summary": "President Trump called a Washington Post report that he asked allies about possible successors to Defense Secretary Pete Hegseth false. Hegseth has drawn criticism from both parties over the Iran conflict, and a House impeachment resolution against him narrowly failed last month."
+   },
+   {
+    "headline": "DHS says it retrained most ICE officers hit by training cuts",
+    "sources": [
+     {
+      "name": "TIME",
+      "url": "https://time.com/article/2026/12/04/ice-training-homeland-security-report/"
+     }
+    ],
+    "summary": "Homeland Security said it retrained about 60% of field ICE officers who missed training hours and paired the rest with experienced colleagues. The response follows an inspector general report that basic deportation officer training was cut by about 45% during a hiring push."
+   },
+   {
+    "headline": "Norway drops Nobel committee chair; Trump cheers",
+    "sources": [
+     {
+      "name": "TIME",
+      "url": "https://time.com/article/2026/12/04/trump-nobel-peace-prize-committee-chair-norway-joergen-watne-frydnes/"
+     }
+    ],
+    "summary": "Norway's governing Labor Party declined to renominate Jørgen Watne Frydnes as chair of the Nobel Peace Prize Committee and nominated Sturla Staalsett instead. President Trump said the move showed the committee is politically controlled."
+   },
+   {
+    "headline": "Gaza force could deploy 500 troops within 60 days, U.S. general says",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+     }
+    ],
+    "summary": "Maj. Gen. Jasper Jeffers said agreements with Morocco, Kosovo and Albania could put about 500 troops of Gaza's international stabilization force on the ground within two months. Separately, Saudi officials said debris from an intercepted Houthi missile wounded four people at a Riyadh office tower."
+   },
+   {
+    "headline": "Judge blocks Washington ban on transgender girls in girls' sports",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports"
+     }
+    ],
+    "summary": "A Washington judge halted a voter-approved measure that would bar transgender girls and women from some school sports competitions. The ruling puts the new ban on hold."
+   },
+   {
+    "headline": "Interior plan to sell off public lands draws warnings",
+    "sources": [
+     {
+      "name": "Yale E360",
+      "url": "https://e360.yale.edu/features/public-lands-sale-interior-department"
+     }
+    ],
+    "summary": "The Interior Department's strategic plan would shrink the federal estate by offering lands to states, localities and tribes, and calls for exchanges and transfers that could support drilling and mining. A former Bureau of Land Management director warns it could mean more development, less recreation and weaker wildlife protection."
    }
   ],
-  "overview": "The Supreme Court appeared closely divided after more than two hours of arguments over state bans on AR-15-style rifles. The Senate passed without dissent a bill letting lawmakers, state prosecutors and victims sue the Justice Department over withheld Epstein records, sending it to President Trump. Lawmakers said Nvidia's chief lawyer contradicted CEO Jensen Huang's closed-door testimony, ahead of Huang's Senate hearing Thursday. A Homeland Security watchdog found ICE weakened officer readiness by sharply cutting training during its hiring spree. Officials proposed the first federal definition of ultraprocessed foods alongside new school lunch rules. An appeals court cleared the way for Fort Hood gunman Nidal Hasan's execution by firing squad. Baseball's union vowed to resist a salary cap as the owners' lockout began.\n\nAbroad, Russian attacks killed at least 25 people across Ukraine and damaged the German embassy in Kyiv, as Secretary of State Marco Rubio warned NATO the war could spread. Reports suggest fighting in the Strait of Hormuz is more intense than Washington has disclosed. Kim Jong Un ended his state visit to China with Xi Jinping pledging deeper ties. South Korea's National Assembly passed a record 825 trillion won budget for 2027. The Pentagon confirmed China tested a space-based weapon in orbit in October. The UAE quit the U.S.-led group seeking to end Sudan's war. More than 100 migrants are feared dead after a boat capsized off Mauritania. Global temperatures set a November record, at levels models had not expected until the 2030s."
+  "overview": "Nvidia CEO Jensen Huang told senators he now believes computers containing Nvidia chips are being smuggled, while denying that Megaspeed diverted chips to China. The NSA said AI companies disclosed discoveries affecting some encryption systems, and bitcoin briefly fell near $51,000. Weekly jobless claims dropped to 181,000, the lowest since 1969. President Trump signed a bipartisan permitting overhaul to speed energy and infrastructure approvals. Trump called false a report that he sought replacements for Defense Secretary Pete Hegseth. Homeland Security said it has retrained most ICE officers who missed training hours. A Washington judge blocked a voter-approved ban on transgender girls in girls' school sports. A Gallup poll found about one in three Americans recently skipped medical care because of cost.\n\nAbroad, Iran's Revolutionary Guard said a tanker struck a mine in the Strait of Hormuz, and debris from an intercepted Houthi missile wounded four people in Riyadh. The U.S. general leading Gaza's stabilization force said about 500 troops could deploy within 60 days. Russia struck power substations near Kyiv and in Dnipro, and the Kremlin said Europeans who want to continue the war need not join peace talks. Russian officials reported five deaths in a fire at the Sarov nuclear research center. Japan's Prime Minister Takaichi is expected to outline future defense spending. India's central bank raised its key rate to 6%, and the OECD lifted its 2026 global growth forecast to 3.2%. Norway's Labor Party dropped its Nobel committee chair, a move Trump welcomed."
  },
  "status": {
-  "lastRun": "2026-12-03T11:50:00Z",
+  "lastRun": "2026-12-04T12:00:00Z",
   "sources": {
    "e360": {
-    "newCount": 0,
-    "newest": "2026-12-02T12:59:00Z",
+    "newCount": 1,
+    "newest": "2026-12-03T11:03:00Z",
     "ok": true,
     "stale": false
    },
    "npr": {
-    "newCount": 10,
-    "newest": "2026-12-02T12:59:13Z",
+    "newCount": 9,
+    "newest": "2026-12-03T14:26:00Z",
     "ok": true,
     "stale": true
    },
    "pbs": {
     "newCount": 10,
-    "newest": "2026-12-03T00:54:45Z",
+    "newest": "2026-12-04T00:27:56Z",
     "ok": true,
     "stale": false
    },
    "time": {
-    "newCount": 5,
-    "newest": "2026-12-03T12:00:00Z",
+    "newCount": 3,
+    "newest": "2026-12-04T12:00:00Z",
     "ok": true,
     "stale": false
    }
@@ -167,7 +163,7 @@
    "name": "Bundesliga",
    "note": "Leverkusen won 2–1 at leaders Dortmund, whose lead is now one point over Bayern and Freiburg after Freiburg drew 2–2 with RB Leipzig, and Augsburg won 4–0 at Hoffenheim.",
    "order": 1,
-   "phase": "Matchday 12 next weekend",
+   "phase": "Matchday 12 this weekend",
    "results": [
     {
      "as": 2,
@@ -321,7 +317,7 @@
      "t": "2026-12-06T14:30:00Z"
     }
    ],
-   "updatedAt": "2026-11-30T12:05:00Z"
+   "updatedAt": "2026-12-04T11:36:00Z"
   },
   "championship": {
    "country": "eng",
@@ -588,10 +584,17 @@
    "country": "eng",
    "group": "soccer",
    "name": "Premier League",
-   "note": "Dango Ouattara's 88th-minute equalizer held leaders Arsenal to a 1–1 draw at Brentford, cutting their lead to four points after wins for Man City and Liverpool, and Spurs host Arsenal in Sunday's North London derby.",
+   "note": "Lucas Bergvall's equalizer earned Tottenham a 1–1 draw with Fulham on Thursday, and Spurs host leaders Arsenal, four points clear of Man City, in Sunday's North London derby.",
    "order": 1,
    "phase": "Matchday 14 this weekend",
    "results": [
+    {
+     "as": 1,
+     "away": "Fulham",
+     "home": "Tottenham",
+     "hs": 1,
+     "t": "2026-12-03T20:00:00Z"
+    },
     {
      "as": 1,
      "away": "Man United",
@@ -639,13 +642,6 @@
      "away": "Crystal Palace",
      "home": "Chelsea",
      "hs": 2,
-     "t": "2026-12-02T19:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Nottingham Forest",
-     "home": "Hull City",
-     "hs": 1,
      "t": "2026-12-02T19:30:00Z"
     }
    ],
@@ -713,11 +709,6 @@
    ],
    "upcoming": [
     {
-     "away": "Fulham",
-     "home": "Tottenham",
-     "t": "2026-12-03T20:00:00Z"
-    },
-    {
      "away": "Liverpool",
      "home": "Chelsea",
      "t": "2026-12-05T12:30:00Z"
@@ -745,7 +736,7 @@
      "t": "2026-12-06T16:30:00Z"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:36:00Z"
   },
   "facup": {
    "country": "eng",
@@ -820,41 +811,35 @@
     {
      "away": "Bradford City",
      "home": "Wimborne Town",
-     "label": "Second round",
      "t": "2026-12-04T19:30:00Z"
-    },
-    {
-     "away": "Stockport",
-     "home": "Reading",
-     "label": "Second round",
-     "t": "2026-12-05T15:00:00Z"
     },
     {
      "away": "Leicester",
      "home": "Dover",
-     "label": "Second round",
      "t": "2026-12-05T17:15:00Z"
     },
     {
      "away": "Kidderminster",
      "home": "Barrow",
-     "label": "Second round",
      "t": "2026-12-05T20:00:00Z"
     },
     {
      "away": "Blackpool",
      "home": "Salisbury",
-     "label": "Second round",
      "t": "2026-12-06T12:15:00Z"
     },
     {
      "away": "Luton",
      "home": "AFC Fylde",
-     "label": "Second round",
      "t": "2026-12-06T14:30:00Z"
+    },
+    {
+     "away": "Notts County",
+     "home": "Guiseley",
+     "t": "2026-12-07T19:30:00Z"
     }
    ],
-   "updatedAt": "2026-11-30T12:05:00Z"
+   "updatedAt": "2026-12-04T11:36:00Z"
   },
   "intl": {
    "country": "intl",
@@ -963,7 +948,7 @@
   "kbo": {
    "group": "kbo",
    "name": "KBO",
-   "note": "Samsung are the 2026 champions, Korean Series MVP Koo Ja-wook has left the Lions for SSG on a record eight-year deal worth up to 30.8 billion won, and the 2027 season starts in late March.",
+   "note": "Samsung are the 2026 champions, Koo Ja-wook has left the Lions for SSG on a record deal, and KT has re-signed RBI leader Sam Hilliard; the 2027 season starts in late March.",
    "order": 1,
    "phase": "Offseason · Free agency",
    "results": [
@@ -1083,7 +1068,7 @@
    ],
    "tableTitle": "Standings",
    "upcoming": [],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:33:00Z"
   },
   "kleague1": {
    "country": "kor",
@@ -1378,13 +1363,12 @@
    "upcoming": [
     {
      "away": "Daegu",
-     "dateOnly": true,
      "home": "Seoul E-Land",
      "label": "Promotion playoff",
-     "t": "2026-12-05T12:00:00Z"
+     "t": "2026-12-05T07:30:00Z"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:36:00Z"
   },
   "laliga": {
    "country": "esp",
@@ -1516,9 +1500,13 @@
    "upcoming": [
     {
      "away": "Espanyol",
-     "dateOnly": true,
      "home": "Alavés",
-     "t": "2026-12-04T12:00:00Z"
+     "t": "2026-12-04T20:00:00Z"
+    },
+    {
+     "away": "Real Sociedad",
+     "home": "Villarreal",
+     "t": "2026-12-05T17:30:00Z"
     },
     {
      "away": "Celta Vigo",
@@ -1526,12 +1514,22 @@
      "t": "2026-12-05T20:00:00Z"
     },
     {
+     "away": "Real Madrid",
+     "home": "Athletic Club",
+     "t": "2026-12-06T15:15:00Z"
+    },
+    {
      "away": "Real Betis",
      "home": "Atlético",
      "t": "2026-12-06T20:00:00Z"
+    },
+    {
+     "away": "Málaga",
+     "home": "Sevilla",
+     "t": "2026-12-07T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:36:00Z"
   },
   "ligue1": {
    "country": "fra",
@@ -1539,7 +1537,7 @@
    "name": "Ligue 1",
    "note": "Monaco won 3–1 at Lyon, Marseille climbed to third with a 2–0 win at Auxerre, and Toulouse beat Rennes 3–2.",
    "order": 1,
-   "phase": "Matchday 13 next weekend",
+   "phase": "Matchday 13 this weekend",
    "results": [
     {
      "as": 3,
@@ -1692,7 +1690,7 @@
      "t": "2026-12-06T19:45:00Z"
     }
    ],
-   "updatedAt": "2026-11-30T12:05:00Z"
+   "updatedAt": "2026-12-04T11:36:00Z"
   },
   "mlb": {
    "group": "mlb",
@@ -1788,7 +1786,7 @@
     }
    ],
    "upcoming": [],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:33:00Z"
   },
   "mls": {
    "country": "usa",
@@ -1956,10 +1954,31 @@
   "nba": {
    "group": "nba",
    "name": "NBA",
-   "note": "Minnesota erased a 24-point deficit to win 124–122 on Bones Hyland's jumper with 0.6 seconds left, and Luka Dončić had 45 points as the Lakers won in New Orleans; the NBA Cup quarterfinals start Friday.",
+   "note": "Miami rallied from 16 down to beat Washington for its 11th win in 12 games as Klay Thompson passed Ray Allen for third on the career 3-pointers list, Sacramento fired Doug Christie, and the NBA Cup quarterfinals start tonight.",
    "order": 1,
    "phase": "NBA Cup quarterfinals Dec. 4–5",
    "results": [
+    {
+     "as": 109,
+     "away": "Jazz",
+     "home": "Trail Blazers",
+     "hs": 118,
+     "t": "2026-12-04T03:00:00Z"
+    },
+    {
+     "as": 116,
+     "away": "Cavaliers",
+     "home": "Bulls",
+     "hs": 104,
+     "t": "2026-12-04T01:00:00Z"
+    },
+    {
+     "as": 121,
+     "away": "Wizards",
+     "home": "Heat",
+     "hs": 125,
+     "t": "2026-12-04T00:30:00Z"
+    },
     {
      "as": 124,
      "away": "Timberwolves",
@@ -2036,62 +2055,6 @@
      "home": "Pistons",
      "hs": 97,
      "t": "2026-12-03T00:00:00Z"
-    },
-    {
-     "as": 113,
-     "away": "Timberwolves",
-     "home": "Trail Blazers",
-     "hs": 104,
-     "t": "2026-12-02T04:00:00Z"
-    },
-    {
-     "as": 114,
-     "away": "Jazz",
-     "home": "Warriors",
-     "hs": 110,
-     "t": "2026-12-02T03:00:00Z"
-    },
-    {
-     "as": 104,
-     "away": "Clippers",
-     "home": "Suns",
-     "hs": 94,
-     "t": "2026-12-02T02:00:00Z"
-    },
-    {
-     "as": 114,
-     "away": "Raptors",
-     "home": "Rockets",
-     "hs": 119,
-     "t": "2026-12-02T01:30:00Z"
-    },
-    {
-     "as": 117,
-     "away": "Knicks",
-     "home": "Bulls",
-     "hs": 123,
-     "t": "2026-12-02T01:00:00Z"
-    },
-    {
-     "as": 100,
-     "away": "Hawks",
-     "home": "Heat",
-     "hs": 105,
-     "t": "2026-12-02T00:30:00Z"
-    },
-    {
-     "as": 124,
-     "away": "Pacers",
-     "home": "Cavaliers",
-     "hs": 107,
-     "t": "2026-12-02T00:00:00Z"
-    },
-    {
-     "as": 97,
-     "away": "Grizzlies",
-     "home": "76ers",
-     "hs": 103,
-     "t": "2026-12-02T00:00:00Z"
     }
    ],
    "table": [
@@ -2107,7 +2070,7 @@
     },
     {
      "note": "East",
-     "rec": "13-7",
+     "rec": "14-7",
      "team": "Heat"
     },
     {
@@ -2138,54 +2101,47 @@
    ],
    "upcoming": [
     {
-     "away": "Wizards",
-     "home": "Heat",
-     "t": "2026-12-04T00:30:00Z"
-    },
-    {
-     "away": "Cavaliers",
-     "home": "Bulls",
-     "t": "2026-12-04T01:00:00Z"
-    },
-    {
-     "away": "Jazz",
-     "home": "Trail Blazers",
-     "t": "2026-12-04T03:00:00Z"
-    },
-    {
      "away": "76ers",
      "home": "Hawks",
-     "label": "NBA Cup QF",
+     "label": "In-Season Tournament",
      "t": "2026-12-05T00:00:00Z"
     },
     {
      "away": "Spurs",
      "home": "Mavericks",
-     "label": "NBA Cup QF",
+     "label": "In-Season Tournament",
      "t": "2026-12-05T02:30:00Z"
     },
     {
      "away": "Celtics",
      "home": "Pistons",
-     "label": "NBA Cup QF",
+     "label": "In-Season Tournament",
      "t": "2026-12-06T00:30:00Z"
     },
     {
      "away": "Grizzlies",
      "home": "Trail Blazers",
-     "label": "NBA Cup QF",
+     "label": "In-Season Tournament",
      "t": "2026-12-06T03:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:33:00Z"
   },
   "nfl": {
    "group": "nfl",
    "name": "NFL",
-   "note": "Week 13 opens Thursday night with the Chiefs at the Rams; the Giants claimed Von Miller off waivers, and Detroit is signing Bobby Wagner.",
+   "note": "Kansas City won 17–10 at the Rams on Thursday night to take over first place in the AFC West, and the rest of Week 13 is played Sunday and Monday.",
    "order": 1,
-   "phase": "Week 13 · TNF Thursday",
+   "phase": "Week 13 · Sunday",
    "results": [
+    {
+     "as": 17,
+     "away": "Chiefs",
+     "home": "Rams",
+     "hs": 10,
+     "label": "TNF",
+     "t": "2026-12-04T01:15:00Z"
+    },
     {
      "as": 38,
      "away": "Panthers",
@@ -2323,8 +2279,8 @@
     },
     {
      "note": "AFC West",
-     "rec": "8-3",
-     "team": "Broncos"
+     "rec": "9-3",
+     "team": "Chiefs"
     },
     {
      "note": "NFC East",
@@ -2348,12 +2304,6 @@
     }
    ],
    "upcoming": [
-    {
-     "away": "Chiefs",
-     "home": "Rams",
-     "label": "TNF",
-     "t": "2026-12-04T01:15:00Z"
-    },
     {
      "away": "49ers",
      "home": "Giants",
@@ -2422,7 +2372,7 @@
      "t": "2026-12-08T01:15:00Z"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:33:00Z"
   },
   "ucl": {
    "country": "eur",
@@ -2910,269 +2860,450 @@
  },
  "sportsnews": {
   "home": {
-   "overview": "Baseball's lockout rolled into its second day with free agency frozen and the union vowing to resist a salary cap. In the NBA, Luka Dončić posted 45 points, 12 rebounds and 11 assists as the Lakers came back to win 129–123 in New Orleans, Minnesota erased a 24-point hole to beat the Clippers 124–122 on Bones Hyland's buzzer-beater, and Victor Wembanyama's 34 lifted San Antonio to 18-5, level with Philadelphia. The NBA Cup quarterfinals begin Friday with 76ers–Hawks and Spurs–Mavericks. In the NFL, the Giants claimed Von Miller and Detroit is adding Bobby Wagner before Week 13 opens tonight with the Chiefs at the Rams.\n\nArsenal's Premier League lead shrank to four points after Dango Ouattara's late equalizer at Brentford, as Man City beat Leeds 2–0, Bradley Barcola won it late for Liverpool and Newcastle beat Manchester United 2–1. Barcelona edged Atlético 2–1 to go six clear in Spain, with Real Madrid second after a 4–0 rout at Real Sociedad. Sunday brings the North London derby. New England, St. Louis and San Jose reached the MLS conference semifinals, and Seoul E-Land and Daegu meet Saturday for promotion to K League 1. In the KBO, Korean Series MVP Koo Ja-wook left Samsung for SSG on a record eight-year deal.",
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "overview": "Kansas City won 17–10 at the Rams on Thursday night to move to 9-3 and into first place in the AFC West, ending the Rams' five-game winning streak, though Rams pass rusher Myles Garrett expects to play next week despite a hamstring injury; the rest of Week 13 is Sunday and Monday. In the NBA, Miami rallied from 16 down to beat Washington 125–121 for its 11th win in 12 games behind Giannis Antetokounmpo's 29 points and 13 rebounds, Klay Thompson passed Ray Allen for third on the career 3-pointers list, and Sacramento fired Doug Christie at 2-19. The NBA Cup quarterfinals open tonight with 76ers–Hawks and Spurs–Mavericks. Baseball's lockout reached its third day with no new talks reported.\n\nLucas Bergvall's equalizer earned Tottenham a 1–1 draw with Fulham before Sunday's North London derby against leaders Arsenal, and Chelsea–Liverpool opens Saturday's Premier League round. Barcelona will be without Lamine Yamal for five games, including Celta and Manchester City. In the DFB Cup, Frankfurt beat Dortmund 5–2 and RB Leipzig won 5–4 at Leverkusen after extra time. Toulouse host PSG and Bayern host Paderborn tonight, and the FA Cup second round starts. Seoul E-Land host Daegu for promotion to K League 1 on Saturday, and the MLS conference semifinals begin. In the KBO, KT re-signed RBI leader Sam Hilliard.",
+   "updatedAt": "2026-12-04T12:00:00Z"
   },
   "kbo": {
    "brief": [
-    "Korean Series MVP Koo Ja-wook left Samsung for the SSG Landers on an eight-year deal worth up to 30.8 billion won, the largest contract in KBO history.",
-    "Koo won his first batting title at .371 this season and batted .500 to lead the Lions to their first Korean Series title in 12 years.",
-    "Doosan ace Gwak Been, who led qualified starters with a 2.24 ERA and the league with 197 strikeouts, says he has a long way to go before MLB.",
-    "Samsung are the defending champions, and the 2027 season opens in late March."
+    "KT Wiz re-signed outfielder Sam Hilliard for up to $1.5 million after he led the KBO with 139 RBIs and hit 44 home runs.",
+    "The Wiz also brought back starter Davis Daniel for up to $1.2 million after he went 5-2 with a 2.13 ERA in 10 starts.",
+    "MVP Kim Do-yeong of Kia, who led the league with 45 home runs, plans to move from third base to shortstop next season.",
+    "Kiwoom's No. 1 draft pick Ha Hyun-seung, who got a record 1.6 billion won signing bonus, is set to be developed as a two-way player."
    ],
    "headlines": [
+    {
+     "source": "Korea Herald",
+     "title": "Wiz re-sign outfielder Hilliard, pitcher Daniel",
+     "url": "https://www.koreaherald.com/article/10959162"
+    },
+    {
+     "source": "Korea Herald",
+     "title": "Top KBO slugger says curious to see how move to shortstop will affect hitting",
+     "url": "https://www.koreaherald.com/article/10957624"
+    },
+    {
+     "source": "Korea Herald",
+     "title": "Highly touted KBO rookie looks forward to becoming 2-way force",
+     "url": "https://www.koreaherald.com/article/10957625"
+    },
     {
      "source": "Korea Times",
      "title": "Korean Series MVP Koo Ja-wook signs record-breaking contract with Landers",
      "url": "https://www.koreatimes.co.kr/sports/20261203/korean-series-mvp-koo-ja-wook-signs-record-breaking-contract-with-landers"
-    },
-    {
-     "source": "Korea Times",
-     "title": "KBO's top starter for 2026 says he has 'long ways to go' before reaching MLB",
-     "url": "https://www.koreatimes.co.kr/sports/20261202/kbos-top-starter-for-2026-says-he-has-long-ways-to-go-before-reaching-mlb"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:33:00Z"
   },
   "mlb": {
    "brief": [
-    "Baseball's lockout is in its second day, with free agency and trades frozen until owners and players reach a new labor deal.",
-    "The players' union says its members will not be bullied into accepting the salary cap the owners are seeking.",
-    "Before the deadline, the Yankees signed Luis Arraez to a three-year, $45 million deal that could shift Anthony Volpe or George Lombard Jr. to another infield spot.",
-    "San Diego reportedly added Seiya Suzuki, Michael King, Shane Bieber, Ty France and Bryan Abreu in a flurry of signings before the lockout.",
-    "Toronto signed reliever Adrian Morejon to a five-year, $115 million deal and also landed Jazz Chisholm Jr. on a one-year deal before the deadline."
+    "The lockout is in its third day, and no new bargaining sessions between MLB and the players' union have been reported.",
+    "Diamondbacks star Corbin Carroll criticized the owners, saying they spent months building a proposal around a system they knew players would oppose.",
+    "Opening Day 2027 is scheduled for March 25, with an Opening Night game on March 24, but the lockout has put those dates in jeopardy.",
+    "Teams spent about $3.05 billion before the lockout, led by the Mets at $741 million, while the Angels and Astros added no payroll.",
+    "Among the final pre-lockout moves, the Dodgers signed reliever Clay Holmes to a two-year, $34 million deal and the Padres acquired Jarren Duran from Boston."
    ],
    "headlines": [
     {
      "source": "CBS Sports",
-     "title": "MLB locks out players amid owners' push for salary cap: Inside the 10th work stoppage in league history",
-     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
+     "title": "When will MLB owners lift the lockout? Predicting the date of Opening Day 2027",
+     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-opening-day-2027-predictions/"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "Diamondbacks Star Corbin Carroll Rips MLB Owners Over Lockout Negotiations",
+     "url": "https://sports.yahoo.com/mlb/articles/diamondbacks-star-corbin-carroll-rips-194148404.html"
     },
     {
      "source": "CBS Sports",
-     "title": "MLB lockout begins; Iowa replaces Alabama in CFP bracket; NFL QB injuries pile up",
-     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-begins-iowa-replaces-alabama-in-cfp-bracket-nfl-qb-injuries-pile-up/"
+     "title": "Grading every MLB team's pre-lockout offseason: Mets get an easy A; Yankees, Cubs haven't done enough (yet)",
+     "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/"
     },
     {
      "source": "CBS Sports",
-     "title": "Yankees add Luis Arraez on three-year, $45 million deal: What that means for New York's infield alignment",
-     "url": "https://www.cbssports.com/mlb/news/yankees-luis-arraez-free-agency-contract/"
+     "title": "More than $3 billion spent during pre-lockout offseason: Who handed out the most and which teams were MIA",
+     "url": "https://www.cbssports.com/mlb/news/mlb-offseason-lockout-free-agency-spending-mets-angels-astros/"
     },
     {
      "source": "CBS Sports",
-     "title": "Padres revamp roster with Seiya Suzuki, Michael King, Ty France, Shane Bieber and Bryan Abreu, per reports",
-     "url": "https://www.cbssports.com/mlb/news/padres-seiya-suzuki-michael-king-bryan-abreu-free-agency-contract/"
+     "title": "Snyder's Soapbox: MLB says a salary cap is about the fans, but we can barely afford to get in the gate",
+     "url": "https://www.cbssports.com/mlb/news/snyders-soapbox-mlb-salary-cap-fans-ticket-prices/"
     },
     {
      "source": "CBS Sports",
-     "title": "Adrian Morejon signs with Blue Jays: Toronto adds top reliever on five-year, $115 million deal",
-     "url": "https://www.cbssports.com/mlb/news/adrian-morejon-blue-jays-free-agency-contract/"
+     "title": "MLB CBA negotiations timeline: League locks out players after failing to reach a deal",
+     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
     },
     {
      "source": "CBS Sports",
-     "title": "Jazz Chisholm Jr. signing with Blue Jays: Two-time All-Star staying in AL East on one-year deal",
-     "url": "https://www.cbssports.com/mlb/news/blue-jays-jazz-chisholm-free-agency-contract/"
+     "title": "MLB lockout: What can still happen with the league shut down",
+     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-what-can-still-happen/"
     },
     {
      "source": "CBS Sports",
-     "title": "Rangers signing LHP Shota Imanaga on three-year, $51M deal as AL West finally gets on the free agency board",
-     "url": "https://www.cbssports.com/mlb/news/rangers-shota-imanaga-free-agency-contract-al-west/"
+     "title": "MLB's biggest issues to be solved in the new CBA: Salary cap, regular season schedule, drafts and more",
+     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-salary-cap-regular-season-schedule-draft/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "2026-27 MLB free agent tracker: Who's left on the market as lockout shuts down offseason",
+     "url": "https://www.cbssports.com/mlb/news/mlb-free-agent-tracker-2026-27/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Jarren Duran trade grades: Padres make buy-low addition that could reap benefits; Red Sox finally move on",
+     "url": "https://www.cbssports.com/mlb/news/jarren-duran-trade-grades-padres-red-sox/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Dodgers add Clay Holmes on two-year, $34 million contract after sitting out race for top pitchers",
+     "url": "https://www.cbssports.com/mlb/news/dodgers-clay-holmes-free-agency-contract/"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:33:00Z"
   },
   "nba": {
    "brief": [
-    "Luka Dončić had 45 points, 12 rebounds and 11 assists as the Lakers rallied from 13 down to win 129–123 in New Orleans.",
-    "Bones Hyland scored 32 and hit the winner with 0.6 seconds left as Minnesota erased a 24-point deficit to beat the Clippers 124–122.",
-    "Victor Wembanyama scored 34 as San Antonio beat Toronto 120–109 to join Philadelphia at 18-5, the best record in the league.",
-    "Michael Porter Jr. scored a season-high 35 in Brooklyn's 119–111 win at Oklahoma City, which fell to 11-11.",
-    "Tyrese Maxey had 26 points, 11 rebounds and seven assists as the 76ers beat Denver 119–103, while the Knicks lost 114–103 in Milwaukee.",
-    "The NBA Cup quarterfinals open Friday with 76ers at Hawks and Spurs at Mavericks, followed by Celtics at Pistons and Grizzlies at Trail Blazers on Saturday."
+    "Sacramento fired coach Doug Christie with the Kings at an NBA-worst 2-19, and assistant Mike Woodson takes over on an interim basis.",
+    "Miami rallied from 16 points down to beat Washington 125–121 for its 11th win in 12 games, with Giannis Antetokounmpo scoring 29 points and grabbing 13 rebounds.",
+    "Klay Thompson passed Ray Allen for third on the NBA's career 3-pointers list with 2,975, behind only Stephen Curry and James Harden.",
+    "Cleveland ended a four-game skid with a 116–104 win in Chicago as Jarrett Allen and Donovan Mitchell scored 22 each and Harden passed 9,000 career assists, while Portland beat Utah 118–109.",
+    "New Orleans has agreed to trade Dejounte Murray and second-round considerations to Phoenix for Jalen Green, according to reports.",
+    "The NBA Cup quarterfinals start tonight with 76ers at Hawks (7 p.m. ET) and Spurs at Mavericks (9:30 p.m. ET), with Celtics at Pistons and Grizzlies at Trail Blazers on Saturday."
    ],
    "headlines": [
     {
      "source": "CBS Sports",
-     "title": "NBA Cup bracket, group stage winners and losers: West filled with surprises; Knicks, Lakers flame out",
-     "url": "https://www.cbssports.com/nba/news/2026-nba-cup-bracket-schedule-group-stage-winners-and-losers/"
+     "title": "Kings fire Doug Christie amid NBA-worst 2-19 start: Sacramento still searching for head coach stability",
+     "url": "https://www.cbssports.com/nba/news/kings-fire-doug-christie-stability-darius-acuff/"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "Heat rallies vs. Wizards for 11th win in 12 games on milestone night for Klay Thompson. Takeaways",
+     "url": "https://sports.yahoo.com/nba/articles/heat-rallies-vs-wizards-11th-031932642.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Stephen Curry injury update: Warriors close to getting their star back, and it can't come soon enough",
-     "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-update-timeline-warriors/"
+     "title": "Dejounte Murray-Jalen Green trade grades: Pelicans, Suns swap problems as two guards get fresh starts",
+     "url": "https://www.cbssports.com/nba/news/dejounte-murray-jalen-green-trade-grades-pelicans-suns/"
     },
     {
      "source": "CBS Sports",
-     "title": "Wizards fire Brian Keefe: Washington moves on from coach amid stretch of 10 losses in 13 games",
-     "url": "https://www.cbssports.com/nba/news/wizards-fire-coach-brian-keefe-trae-young-anthony-davis-aj-dybantsa/"
+     "title": "How did the Kings get here? Inside the NBA's most dysfunctional franchise after firing of coach Doug Christie",
+     "url": "https://www.cbssports.com/nba/news/how-did-kings-get-here-inside-most-dysfunctional-franchise-in-nba/"
     },
     {
      "source": "CBS Sports",
-     "title": "Wizards coaching candidates: Where Washington could turn next after firing Brian Keefe",
-     "url": "https://www.cbssports.com/nba/news/wizards-coaching-candidates-brian-keefe-fired/"
+     "title": "Kings coaching candidates: Tom Thibodeau among options for Sacramento after firing of Doug Christie",
+     "url": "https://www.cbssports.com/nba/news/sacramento-kings-coaching-candidates-tom-thibodeau-doug-christie/"
     },
     {
      "source": "CBS Sports",
-     "title": "NBA Bracketology: Projecting the full 20-team postseason field as the Thunder, Cavaliers look lost",
-     "url": "https://www.cbssports.com/nba/news/nba-bracketology-projecting-full-20-team-postseason-field-dec-1/"
+     "title": "What's gotten into the Bucks? How Milwaukee knocked off three NBA title favorites after miserable 2-18 start",
+     "url": "https://www.cbssports.com/nba/news/bucks-winning-streak-spurs-knicks-thunder-kelel-ware-tyler-herro/"
     },
     {
      "source": "CBS Sports",
-     "title": "What's wrong with the Celtics? Inside Boston's ugly skid and why things might be getting better soon",
-     "url": "https://www.cbssports.com/nba/news/celtics-whats-wrong-tatum-white-pritchard/"
+     "title": "NBA quarter-mark grades for every East team: Celtics out the gate strong; reigning champ Knicks show weakness",
+     "url": "https://www.cbssports.com/nba/news/nba-quarter-mark-grades-eastern-conference/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Raptors' Darko Rajaković fined $25K for criticizing refs after loss to Rockets: 'I think this is complete BS'",
+     "url": "https://www.cbssports.com/nba/news/raptors-coach-darko-rajakovic-officials-rockets/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "NBA Power Rankings: LeBron James heating up as 76ers stay perfect in clutch games; Rockets, Heat on the rise",
+     "url": "https://www.cbssports.com/nba/news/nba-power-rankings-76ers-lebron-james-spurs-rockets-heat-lakers/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Tyrese Haliburton's return offers hope for Pacers in loaded East: 'The game is different when he's out there'",
+     "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-return-pacers-slow-start/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Ranking the five biggest mistakes of the 2026 offseason: Celtics missed out, Cavaliers went crazy",
+     "url": "https://www.cbssports.com/nba/news/ranking-biggest-mistakes-2026-offseason-celtics-giannis-cavaliers-harden-mitchell-mavericks-suns-wizards/"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:33:00Z"
   },
   "nfl": {
    "brief": [
-    "The Giants claimed Von Miller off waivers a day after Dallas released him, adding pass-rush help for the NFC East leaders.",
-    "Detroit is signing 10-time Pro Bowler Bobby Wagner, who will start on the practice squad for the NFC North stretch run.",
-    "Deshaun Watson's season-ending knee injury leaves Cleveland relying on a backup in the AFC wild-card race.",
-    "Arizona's Kedon Slovis is preparing to be the Cardinals' fifth starting quarterback in six weeks, and the Saints turn to Spencer Rattler with Tyler Shough reportedly out indefinitely.",
-    "Jerry Jones says Brian Schottenheimer will finish the season as Cowboys coach but would not guarantee his return in 2027.",
-    "Week 13 opens tonight with the Chiefs at the Rams, and the 49ers are the only team that can clinch a playoff spot this week."
+    "Kansas City won 17–10 at the Rams on Thursday night to improve to 9-3 and move into first place in the AFC West, ending the Rams' five-game winning streak at 7-5.",
+    "Kenneth Walker III scored the decisive touchdown in his return, and Patrick Mahomes threw for 315 yards but was intercepted twice.",
+    "Chris Jones had two sacks, including a fourth-down sack of Matthew Stafford that helped seal it, and the Chiefs have held five straight opponents to 13 or fewer points.",
+    "Rams pass rusher Myles Garrett left in the third quarter with hamstring injuries but said he does not expect to miss next week's game against the 49ers.",
+    "Saints owner Gayle Benson said there will be no leadership changes during the season and she will decide general manager Mickey Loomis's future afterward.",
+    "Denver signed cornerback Ja'Quan McMillian to a four-year, $52 million extension."
    ],
    "headlines": [
     {
-     "source": "CBS Sports",
-     "title": "Giants claim Von Miller off waivers; Future Hall of Famer joins NFC East leader to bolster pass rush",
-     "url": "https://www.cbssports.com/nfl/news/giants-claim-von-miller-off-waivers/"
+     "source": "Yahoo Sports",
+     "title": "Rams' loss to Chiefs is first of its kind in franchise history",
+     "url": "https://sports.yahoo.com/nfl/articles/rams-loss-chiefs-first-kind-083038566.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Lions signing Bobby Wagner: Detroit adds 10-time Pro Bowler for NFC North stretch run",
-     "url": "https://www.cbssports.com/nfl/news/lions-sign-bobby-wagner-detroit-2026-nfl-playoffs/"
+     "title": "Myles Garrett injury: Rams star pass rusher exits loss vs. Chiefs early with hamstring injuries",
+     "url": "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/"
     },
     {
      "source": "CBS Sports",
-     "title": "AFC playoff picture: Ranking six wild-card contenders after Deshaun Watson's season-ending injury",
-     "url": "https://www.cbssports.com/nfl/news/nfl-afc-playoff-picture-ranking-deshaun-watson-injury/"
+     "title": "Saints' Gayle Benson gives update on GM's job security: Why Mickey Loomis is under immense scrutiny",
+     "url": "https://www.cbssports.com/nfl/news/saints-gayle-benson-provides-update-gm-mickey-loomis-job-security/"
     },
     {
      "source": "CBS Sports",
-     "title": "NFL playoff clinching scenarios: How the 49ers can secure a postseason berth this week",
-     "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-49ers-postseason-week-13/"
+     "title": "Broncos extend cornerback Ja'Quan McMillian on 4-year, $52 million deal, locking in top three CBs through 2029",
+     "url": "https://www.cbssports.com/nfl/news/broncos-extend-cornerback-jaquan-mcmillian-4-year-52-million-top-three-cbs-through-2029/"
     },
     {
      "source": "CBS Sports",
-     "title": "Cardinals could make NFL history at QB: Kedon Slovis preparing to be Arizona's fifth starter in six weeks",
-     "url": "https://www.cbssports.com/nfl/news/cardinals-could-join-nfl-history-kedon-slovis-arizona-fifth-starting-qb-six-weeks/"
+     "title": "These four NFL teams can be eliminated from the playoff race in Week 13: Ranking who will be knocked out first",
+     "url": "https://www.cbssports.com/nfl/news/four-nfl-teams-can-be-eliminated-from-playoff-race-week-13/"
     },
     {
      "source": "CBS Sports",
-     "title": "Cowboys' Jerry Jones says Brian Schottenheimer will finish season, won't guarantee 2027 return",
-     "url": "https://www.cbssports.com/nfl/news/cowboys-jerry-jones-brian-schottenheimer-hot-seat-2026/"
+     "title": "Most important Week 13 NFL matchups for playoff picture: Texans face another must-win, Rams in big spot",
+     "url": "https://www.cbssports.com/nfl/news/important-week-13-nfl-matchups-playoff-picture-texans-rams/"
     },
     {
      "source": "CBS Sports",
-     "title": "Tyler Shough injury update: Saints QB reportedly out indefinitely, Spencer Rattler to start",
-     "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/"
+     "title": "Giants' Kayvon Thibodeaux says 49ers' Kyle Juszczyk put target on his back by complaining about trash talk",
+     "url": "https://www.cbssports.com/nfl/news/giants-kayvon-thibodeaux-49ers-kyle-juszczyk-target-on-back-complaining-trash-talk-nick-emmanwori/"
     },
     {
      "source": "CBS Sports",
-     "title": "Drew Lock placed on IR with elbow injury after pushing Sam Darnold for Seahawks QB1 job",
-     "url": "https://www.cbssports.com/nfl/news/drew-lock-injury-sam-darnold-seahawks-starting-qb/"
+     "title": "Mike Tomlin warns Steelers' issues will linger after Aaron Rodgers-Mike McCarthy split",
+     "url": "https://www.cbssports.com/nfl/news/mike-tomlin-steelers-aaron-rodgers-mike-mccarthy-split/"
     },
     {
      "source": "CBS Sports",
-     "title": "An Agent's Take: Deshaun Watson's expensive exit from his Cleveland Browns contract",
-     "url": "https://www.cbssports.com/nfl/news/an-agents-take-deshaun-watson-expensive-exit-cleveland-browns-contract/"
+     "title": "Five impressive coordinators who could become first-time coaches: Brad Idzik leading Panthers' offensive leap",
+     "url": "https://www.cbssports.com/nfl/news/five-impressive-coordinators-first-time-coaches-brad-idzik-panthers-offensive-leap/"
     },
     {
      "source": "CBS Sports",
-     "title": "NFL Week 13 QB Power Rankings: Why Joe Burrow reclaims No. 1 spot",
-     "url": "https://www.cbssports.com/nfl/news/nfl-week-13-qb-power-rankings-joe-burrow-2026/"
+     "title": "2026 NFL MVP chase: Jahmyr Gibbs looking to make history in more ways than one",
+     "url": "https://www.cbssports.com/nfl/news/2026-nfl-mvp-chase-jahmyr-gibbs-looking-to-make-history-in-more-ways-than-one/"
     },
     {
      "source": "CBS Sports",
-     "title": "Predicting full 14-team NFL playoff field heading into Week 13: Patriots sneak in, Seahawks out",
-     "url": "https://www.cbssports.com/nfl/news/predicting-nfl-playoff-field-bracket-week-13-2026/"
+     "title": "Week 13 Super Bowl stock report: Rams run game fuels win streak, Seahawks endure QB turmoil",
+     "url": "https://www.cbssports.com/nfl/news/week-13-super-bowl-stock-report-rams-run-game-fuels-win-streak-seahawks-endure-qb-turmoil/"
     },
     {
      "source": "CBS Sports",
-     "title": "Warren Sapp arrested after confrontation with Florida officers, bodycam video released",
-     "url": "https://www.cbssports.com/nfl/news/warren-sapp-arrested-video-florida-police/"
+     "title": "Will Joey Porter Jr. have to shadow Jaxon Smith-Njigba to keep Cowboys' playoff hopes alive?",
+     "url": "https://www.cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes/"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:33:00Z"
   },
   "soccer": {
    "brief": [
-    "Dango Ouattara's 88th-minute equalizer held Arsenal to 1–1 at Brentford, cutting the leaders' gap to four points over Manchester City, who beat Leeds 2–0 behind Erling Haaland.",
-    "Bradley Barcola's stoppage-time winner gave Liverpool a 2–1 win over Sunderland, Chelsea struck twice late to beat Crystal Palace 2–1, and Newcastle beat Manchester United 2–1.",
-    "In Spain, Raphinha and Lamine Yamal scored as Barcelona beat Atlético 2–1 to go six points clear, though Yamal limped off, and Real Madrid won 4–0 at Real Sociedad.",
-    "Spurs host Fulham tonight before Sunday's North London derby against Arsenal, with Chelsea–Liverpool opening Saturday's round.",
-    "MLS set its conference semifinals as New England, St. Louis and San Jose won Game 3s, and New England hosts Columbus on Saturday.",
-    "K League 2's semi-playoffs both ended 1–1, sending Seoul E-Land and Daegu to Saturday's promotion playoff, while K League 1 finishes on Dec. 5–6.",
-    "The FA Cup second round runs Dec. 4–7, and the European cups return Dec. 8–10."
+    "Lucas Bergvall came off the bench to equalize as Tottenham drew 1–1 with Fulham, who led through Rodrigo Muniz, leaving Spurs eighth before Sunday's North London derby against leaders Arsenal.",
+    "Barcelona confirmed Lamine Yamal has a minor right hamstring (biceps femoris) injury that is expected to keep him out of five games, including Saturday's visit of Celta and Tuesday's Champions League match against Manchester City.",
+    "Manchester United remain winless under Mauricio Pochettino and in the relegation zone, three points from safety after Tuesday's 2–1 loss at Newcastle.",
+    "In the DFB Cup round of 16, Eintracht Frankfurt beat Dortmund 5–2, RB Leipzig won 5–4 at Leverkusen after extra time and Bayern routed Hertha 6–1.",
+    "Bayern host Paderborn and Toulouse host PSG tonight, Chelsea–Liverpool opens Saturday's Premier League round, and Schalke–Dortmund and Marseille–Nice headline Sunday, while the FA Cup second round starts tonight with Wimborne Town against Bradford City.",
+    "Seoul E-Land host Daegu in Saturday's K League 2 promotion playoff, where a draw sends E-Land up, and Ulsan visit Daejeon on Sunday with second place in K League 1 at stake.",
+    "MLS conference semifinals begin Saturday with New England hosting Columbus, followed Sunday by Charlotte–Cincinnati, FC Dallas–St. Louis and Vancouver–San Jose."
    ],
    "headlines": [
     {
      "source": "GOAL",
-     "title": "Blow for Barca? Flick provides Yamal injury update after star limps out of Atleti win",
-     "url": "https://www.goal.com/en-us/news/hansi-flick-lamine-yamal-injury-update-barcelona-atletico-madrid/blt0bd4de2a7952995e"
+     "title": "Contrary to Flick's comments: Barcelona reveal nature of Yamal injury and length of absence",
+     "url": "https://www.goal.com/en/news/contrary-to-flick-s-comments-barcelona-reveal-nature-of-yamal-injury-and-length-of-absence/blte6ef5801ee75178f"
     },
     {
      "source": "GOAL",
-     "title": "'Bellingham is in jail!' - Mourinho launches stunning attack on officials",
-     "url": "https://www.goal.com/en-us/news/jose-mourinho-jude-bellingham-in-jail-real-madrid-real-sociedad/blt06793e444e15eaa6"
-    },
-    {
-     "source": "GOAL",
-     "title": "'Emegha was a ghost!' - Leboeuf slams Chelsea stars after Palace comeback escape",
-     "url": "https://www.goal.com/en-us/news/frank-leboeuf-emmanuel-emegha-xabi-alonso-chelsea-crystal-palace-comeback/bltd5229ff72ef732f1"
-    },
-    {
-     "source": "GOAL",
-     "title": "'I don't believe they have more quality' - Pochettino on Cunha & Mbeumo benching",
-     "url": "https://www.goal.com/en-us/news/mauricio-pochettino-man-utd-matheus-cunha-bryan-mbeumo-newcastle/blt7e78c98a32d12bb2"
-    },
-    {
-     "source": "GOAL",
-     "title": "Neville warns Man Utd as Bruno reverts to 'really poor' habits in Newcastle loss",
-     "url": "https://www.goal.com/en-us/news/gary-neville-man-utd-bruno-fernandes-newcastle/bltd7e2491a034a7dd7"
+     "title": "Tottenham Hotspur player ratings vs Fulham: Lucas Bergvall saves a point for Roberto De Zerbi in tactical stalemate",
+     "url": "https://goal.com/en-us/news/tottenham-hotspur-player-ratings-vs-fulham-lucas-bergvall-saves-point/blt84b374c8e377c803"
     },
     {
      "source": "CBS Sports",
-     "title": "Mauricio Pochettino confronts discipline crisis at Manchester United as Red Devils pile up red cards",
-     "url": "https://www.cbssports.com/soccer/news/mauricio-pochettino-discipline-manchester-united-red-cards/"
+     "title": "Arsenal's elite defense is showing cracks, and it's costing them while the attack misfires",
+     "url": "https://www.cbssports.com/soccer/news/arsenals-elite-defense-is-showing-cracks-brentford/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Mauricio Pochettino remains winless as Manchester United sink deeper into relegation trouble",
+     "url": "https://www.cbssports.com/soccer/news/mauricio-pochettino-winless-manchester-united-deeper-into-relegation-trouble/"
     },
     {
      "source": "GOAL",
-     "title": "Madjo 'speechless' after breaking Barry's record in Villa win",
-     "url": "https://www.goal.com/en-us/news/brian-madjo-speechless-breaking-gareth-barry-record-aston-villa-comeback-win-everton/blt469a741c18e1ff4c"
+     "title": "Neville suspects training ground rift as Pochettino drops Cunha and Mbeumo again",
+     "url": "https://www.goal.com/en-us/news/man-utd-gary-neville-mauricio-pochettino-matheus-cunha-bryan-mbeumo-benched-newcastle/blt23031ff5d83ee9a2"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "FC Barcelona News: 4 December 2026",
+     "url": "https://sports.yahoo.com/soccer/articles/fc-barcelona-news-4-december-100000997.html"
     },
     {
      "source": "GOAL",
-     "title": "'Noise never goes away' - Goal boost for £123m Barcola",
-     "url": "https://www.goal.com/en-us/news/goal-boost-123m-bradley-barcola-liverpool-winger-skill-set-frighten-people/blt47d287a622fc8ae5"
+     "title": "Relegation battle to Champions League!? Spurs turnaround target",
+     "url": "https://www.goal.com/en-us/news/relegation-battle-champions-league-tottenham-turnaround-target-spurs-transfer/blt1421e1df4bde8a4e"
     },
     {
      "source": "GOAL",
-     "title": "Pro Ref admit Gyokeres VAR error",
-     "url": "https://www.goal.com/en-us/news/pro-ref-admits-var-error-viktor-gyokeres-handball-arsenal-man-city/bltc45c0c6e31303413"
+     "title": "Arsenal tipped to sign superstar but Kane & Mbappe ruled out",
+     "url": "https://www.goal.com/en-us/news/arsenal-spend-big-superstar-left-winger-striker-questions-harry-kane-erling-haaland-kylian-mbappe/blt8e94ca2226301fd0"
     },
     {
      "source": "GOAL",
-     "title": "Mourinho admits fear over Real Madrid streak and snubs rivals' clash",
-     "url": "https://www.goal.com/en-us/news/jose-mourinho-real-madrid-barcelona-atletico-madrid-la-liga/blt7d9dba208c2dfba7"
+     "title": "Mourinho hails Camavinga adaptation after Real Madrid beat Sociedad",
+     "url": "https://www.goal.com/en-us/news/jose-mourinho-eduardo-camavinga-real-madrid-real-sociedad-tactics/blt876a5defc8dedb21"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Coppa Italia shock: Second-tier Cremonese stun Como with 2-0 victory",
+     "url": "https://www.cbssports.com/soccer/news/coppa-italia-shock-second-tier-cremonese-stun-como-with-2-0-victory/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Serie A hot takes: Luciano Spalletti doesn't have much time left at Juventus",
+     "url": "https://www.cbssports.com/soccer/news/serie-a-hot-takes-luciano-spalletti-doesnt-have-much-time-left-at-juventus/"
     },
     {
      "source": "GOAL",
-     "title": "Milan enlist Kaka to lure Real Madrid's Endrick",
-     "url": "https://www.goal.com/en-us/news/ac-milan-kaka-convince-real-madrid-endrick-transfer/blt3c2adc9761ae785c"
-    },
-    {
-     "source": "GOAL",
-     "title": "Wolverine heads to Carrow Road! Jackman set to invest in Norwich",
-     "url": "https://www.goal.com/en-us/news/hugh-jackman-verge-investing-championship-side-norwich-city-carrow-road/blt7fef7de6dc3e9a09"
+     "title": "Fabregas shrugs off Pecchia clash after loanee's 60-metre lob",
+     "url": "https://www.goal.com/en-us/news/cesc-fabregas-fabio-pecchia-fellipe-jack-como-cremonese/bltd3d5ff98016aeea7"
     }
    ],
-   "updatedAt": "2026-12-03T12:15:00Z"
+   "updatedAt": "2026-12-04T11:36:00Z"
   }
  },
  "articles": [
+  {
+   "id": "time-11a90dcb46e9",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-04T12:00:00Z",
+   "source": "time",
+   "summary": "DHS says it retrained most ICE officers who missed training hours after an inspector general found basic training was cut by about 45%.",
+   "title": "Homeland Security Responds to Internal Report on ICE's 'Weakened Officer Readiness'",
+   "url": "https://time.com/article/2026/12/04/ice-training-homeland-security-report/"
+  },
+  {
+   "id": "time-b31850fbb5b0",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-04T12:00:00Z",
+   "source": "time",
+   "summary": "Norway's Labor Party declined to renominate Nobel committee chair Jørgen Watne Frydnes, and President Trump called the committee politically controlled.",
+   "title": "Trump Cheers Ouster of Nobel Peace Prize Committee Chair",
+   "url": "https://time.com/article/2026/12/04/trump-nobel-peace-prize-committee-chair-norway-joergen-watne-frydnes/"
+  },
+  {
+   "id": "pbs-5c62799a479a",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-04T00:27:56Z",
+   "source": "pbs",
+   "summary": "A judge blocked a voter-approved Washington measure that would bar transgender girls and women from some school sports competitions.",
+   "title": "Washington judge halts new ban on transgender girls from girls school sports",
+   "url": "https://www.pbs.org/newshour/politics/washington-judge-halts-new-ban-on-transgender-girls-from-girls-school-sports"
+  },
+  {
+   "id": "pbs-08ca9178a6f2",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T23:35:17Z",
+   "source": "pbs",
+   "summary": "After a Houthi missile struck an office building in Riyadh, Yemen's ambassador to the U.S. discusses the widening conflict and humanitarian crisis.",
+   "title": "Yemen's ambassador to U.S. discusses region's widening war and civilian crisis",
+   "url": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis"
+  },
+  {
+   "id": "pbs-19b985af17a1",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T23:28:51Z",
+   "source": "pbs",
+   "summary": "Senators from both parties pressed Jensen Huang on possible chip diversion to China, national security risks and his relationship with President Trump.",
+   "title": "3 takeaways from Nvidia CEO Jensen Huang's Senate testimony",
+   "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
+  },
+  {
+   "id": "pbs-d78a6469510f",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T20:55:17Z",
+   "source": "pbs",
+   "summary": "The U.S. general leading Gaza's international stabilization force says about 500 troops could deploy within two months.",
+   "title": "U.S. general says 500 troops could deploy to Gaza within 60 days, and other Middle East news",
+   "url": "https://www.pbs.org/newshour/world/u-s-general-says-500-troops-could-deploy-to-gaza-within-60-days-and-other-middle-east-news"
+  },
+  {
+   "id": "pbs-e7f06b4281d6",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T20:36:48Z",
+   "source": "pbs",
+   "summary": "President Trump signed a bipartisan bill to speed federal approvals for energy and infrastructure projects and address power demand from AI data centers.",
+   "title": "WATCH: Trump signs energy and infrastructure permitting reform bill at Interior Department",
+   "url": "https://www.pbs.org/newshour/politics/watch-trump-signs-energy-and-infrastructure-permitting-reform-bill-at-interior-department"
+  },
+  {
+   "id": "pbs-5ace36ac614b",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T17:51:07Z",
+   "source": "pbs",
+   "summary": "A Vatican abuse-prevention commission found religious orders carry high abuse risks because of vows of obedience and financial dependence.",
+   "title": "Vatican finds that many nuns and friars in religious orders have been abused by superiors",
+   "url": "https://www.pbs.org/newshour/world/vatican-finds-that-many-nuns-and-friars-in-religious-orders-have-been-abused-by-superiors"
+  },
+  {
+   "id": "pbs-fdb914d89705",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T17:37:19Z",
+   "source": "pbs",
+   "summary": "A Gallup poll found about one in three Americans recently skipped medical care because of cost, and about half made sacrifices to pay for it.",
+   "title": "About 1 in 3 Americans skipped medical care in recent months because of costs, Gallup poll finds",
+   "url": "https://www.pbs.org/newshour/health/about-1-in-3-americans-skipped-medical-care-in-recent-months-because-of-costs-gallup-poll-finds"
+  },
+  {
+   "id": "pbs-7ede9d105b74",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T17:26:50Z",
+   "source": "pbs",
+   "summary": "Leading AI companies disclosed discoveries affecting some cryptographic systems, and the NSA called for upgrades to post-quantum encryption standards.",
+   "title": "Tech companies back U.S. call to upgrade encryption systems as cybersecurity fears mount",
+   "url": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
+  },
+  {
+   "id": "pbs-8711af62232e",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T17:18:02Z",
+   "source": "pbs",
+   "summary": "Weekly jobless claims fell to 181,000, the lowest level since 1969, as layoffs remain limited.",
+   "title": "U.S. unemployment claims tumble to 181,000, lowest since 1969 as layoffs remain scarce",
+   "url": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce"
+  },
+  {
+   "id": "pbs-5d279fa7d00a",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T17:04:53Z",
+   "source": "pbs",
+   "summary": "Bitcoin dropped sharply after the NSA warned AI advances combined with quantum computing could threaten cryptographic systems.",
+   "title": "Bitcoin falls sharply while U.S. stocks swing in the wake of Nvidia's moves",
+   "url": "https://www.pbs.org/newshour/economy/bitcoin-falls-sharply-while-u-s-stocks-swing-in-the-wake-of-nvidias-moves"
+  },
+  {
+   "id": "npr-9a477b28c644",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T14:26:00Z",
+   "source": "npr",
+   "summary": "India's parliament is set to grow, with more seats reserved for women, while critics question whether the linked redistricting favors certain regions and parties.",
+   "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+   "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+  },
+  {
+   "id": "time-0c35a7e3f535",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T12:00:00Z",
+   "source": "time",
+   "summary": "President Trump called false a Washington Post report that he asked allies about possible successors to Defense Secretary Pete Hegseth.",
+   "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
+   "url": "https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/"
+  },
   {
    "id": "time-17f3b86117d0",
    "added": "2026-12-03T11:30:42Z",
@@ -3190,6 +3321,69 @@
    "summary": "Reports indicate fighting in the Strait of Hormuz has been more intense than the U.S. government has publicly disclosed.",
    "title": "Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed",
    "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
+  },
+  {
+   "id": "npr-86dab7a8b5fe",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T11:44:42Z",
+   "source": "npr",
+   "summary": "Secretary of State Marco Rubio warned the war in Ukraine could extend beyond its borders as drone attacks escalate and raise concerns within NATO.",
+   "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
+  },
+  {
+   "id": "e360-69292545efd8",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T11:03:00Z",
+   "source": "e360",
+   "summary": "The Interior Department's strategic plan would offer federal lands to states, localities and tribes, which a former BLM director warns could bring more development.",
+   "title": "A Plan to Sell Off U.S. Public Lands Comes with Steep Risks",
+   "url": "https://e360.yale.edu/features/public-lands-sale-interior-department"
+  },
+  {
+   "id": "npr-69264ea461fc",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T10:00:00Z",
+   "source": "npr",
+   "summary": "Nvidia CEO Jensen Huang faced Senate questions about how advanced AI chips reach China and about his ties to a former Megaspeed executive officials link to Chinese intelligence.",
+   "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+  },
+  {
+   "id": "npr-d2fdc7aa22c5",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T10:00:00Z",
+   "source": "npr",
+   "summary": "People harmed by the immigration crackdown are invoking a 1940s federal law as a possible route to suing the federal government.",
+   "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
+   "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration"
+  },
+  {
+   "id": "npr-c5359d5fe501",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T06:55:46Z",
+   "source": "npr",
+   "summary": "Earth's average November temperature hit a record that many climate models had not projected until the 2030s, alarming scientists.",
+   "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+   "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+  },
+  {
+   "id": "npr-d5aaf1c11fd9",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T06:42:51Z",
+   "source": "npr",
+   "summary": "Cubans facing an economic crisis are collecting goods from the Halima container ship, which sank near a Cuban port.",
+   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
+   "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship"
+  },
+  {
+   "id": "npr-828dc93562f6",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-03T04:32:36Z",
+   "source": "npr",
+   "summary": "The administration proposed school meal rules that would lower sugar and raise protein, along with a federal definition of ultraprocessed food.",
+   "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
   },
   {
    "id": "pbs-f39e77b33fc3",
@@ -3217,6 +3411,15 @@
    "summary": "Lawmakers criticized Nvidia CEO Jensen Huang's testimony as investigators examine whether the company exposed the U.S. to Chinese espionage.",
    "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
    "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously"
+  },
+  {
+   "id": "npr-00d5e5861757",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-02T23:53:57Z",
+   "source": "npr",
+   "summary": "The Supreme Court heard arguments on whether states can ban AR-15-style weapons, and neither side appeared to hold a clear advantage.",
+   "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
   },
   {
    "id": "pbs-92375be3b35e",
@@ -3262,6 +3465,15 @@
    "summary": "Federal officials announced a definition of ultraprocessed food and proposed school lunch rules aimed at obesity and chronic disease.",
    "title": "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules",
    "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules"
+  },
+  {
+   "id": "npr-ba798d1f7d52",
+   "added": "2026-12-04T12:00:00Z",
+   "published": "2026-12-02T22:04:13Z",
+   "source": "npr",
+   "summary": "Scientists say El Niño-driven storms pounding California preview a warmer future, while residents of hard-hit coastal towns worry about current damage.",
+   "title": "The El Niño storms battering California's coast are a window into its climate future",
+   "url": "https://www.npr.org/2026/12/02/nx-s1-6043186/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future"
   },
   {
    "id": "pbs-c4cc949e9866",
@@ -3498,240 +3710,6 @@
    "url": "https://e360.yale.edu/digest/indonesia-deforestation-continues-despite-pledge"
   },
   {
-   "id": "time-26cd354f5e25",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T12:00:00Z",
-   "source": "time",
-   "summary": "NATO's secretary general warned Russia's president as tensions between Moscow and Western countries escalate.",
-   "title": "NATO Chief Issues Warning to Putin Amid Mounting Tensions",
-   "url": "https://time.com/article/2026/12/01/nato-chief-issues-warning-to-putin-russia-europe-aggression/"
-  },
-  {
-   "id": "time-38c90bcf3b7a",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-12-01T12:00:00Z",
-   "source": "time",
-   "summary": "A House task force has issued a report on the JFK assassination files; TIME summarizes three key takeaways.",
-   "title": "3 Takeaways From the House Panel Report on the JFK Assassination Files",
-   "url": "https://time.com/article/2026/12/01/cia-house-task-force-report-jfk-assassination-files/"
-  },
-  {
-   "id": "time-8c65e5114188",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T12:00:00Z",
-   "source": "time",
-   "summary": "A look at which Senate Democrats backed Chris Van Hollen over Chuck Schumer in the caucus leadership vote.",
-   "title": "The Senators Who Voted for Van Hollen Over Schumer",
-   "url": "https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/"
-  },
-  {
-   "id": "time-bb61a0888bb7",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T12:00:00Z",
-   "source": "time",
-   "summary": "An explainer on how climate change and a strong El Niño are contributing to flooding in Southern California.",
-   "title": "Climate Change and El Niño Are Intensifying the Southern California Floods",
-   "url": "https://time.com/article/2026/12/01/climate-el-nino-southern-california-flooding/"
-  },
-  {
-   "id": "time-c44e2c3eb2ec",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T12:00:00Z",
-   "source": "time",
-   "summary": "Projections show the U.S. population set for a historic decline, driven by the administration's immigration crackdown.",
-   "title": "U.S. Population Set for Historic Decline",
-   "url": "https://time.com/article/2026/12/01/u-s-population-set-for-historic-decline-due-to-trump-s-immigration-crackdown/"
-  },
-  {
-   "id": "time-ca0641383c3d",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-12-01T12:00:00Z",
-   "source": "time",
-   "summary": "Six people have been killed in Bangladesh amid unrest over an exiled leader's planned return.",
-   "title": "Six Killed in Bangladesh Amid Unrest Over Exiled Leader's Planned Return",
-   "url": "https://time.com/article/2026/12/01/bangladesh-protests-unrest-political-violence-sheikh-hasina-awami-league-rahman/"
-  },
-  {
-   "id": "npr-5037e1622cc7",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T11:30:00Z",
-   "source": "npr",
-   "summary": "A business selling live phone calls with Santa faces the prospect of AI doing the work more cheaply, raising questions about the value of human labor.",
-   "title": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
-   "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth"
-  },
-  {
-   "id": "npr-639ca606b864",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T10:38:36Z",
-   "source": "npr",
-   "summary": "The U.N. human rights office says it found reasonable grounds to believe Israel committed war crimes and crimes against humanity in Lebanon since March.",
-   "title": "U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-   "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
-  },
-  {
-   "id": "npr-1b58a84dea21",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T10:00:00Z",
-   "source": "npr",
-   "summary": "Economists are measuring the economic toll of the administration's immigration crackdown, including effects on consumer spending, jobs and small businesses.",
-   "title": "Fewer customers, fewer jobs: the economic price of Trump's mass deportations",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs"
-  },
-  {
-   "id": "npr-61895f1f57ac",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T10:00:00Z",
-   "source": "npr",
-   "summary": "Nvidia CEO Jensen Huang is testifying before House and Senate committees this week as lawmakers probe how the company's advanced AI chips reached China.",
-   "title": "Nvidia CEO Jensen Huang's week on Capitol Hill kicks off with closed-door hearing",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
-  },
-  {
-   "id": "npr-777651ed3ff9",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T10:00:00Z",
-   "source": "npr",
-   "summary": "Twenty-five years after 9/11, reporting finds growing evidence that U.S. counterterrorism methods are increasingly being applied domestically.",
-   "title": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool"
-  },
-  {
-   "id": "npr-9ed6e8a6b15e",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T10:00:00Z",
-   "source": "npr",
-   "summary": "Maryland Sen. Chris Van Hollen challenged Sen. Chuck Schumer for the Senate Democratic leadership post in a vote scheduled for Tuesday.",
-   "title": "Senate Democrats to pick between Schumer and Van Hollen for their majority leader",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6058069/democrats-majority-leader-vote-chuck-schumer-chris-van-hollen"
-  },
-  {
-   "id": "npr-ba53ef642d5d",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T06:26:56Z",
-   "source": "npr",
-   "summary": "Former Ravens defensive tackle Haloti Ngata, a two-time All-Pro and 2012 Super Bowl champion, has died at 42; no cause of death was disclosed.",
-   "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
-   "url": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies"
-  },
-  {
-   "id": "npr-36887d770b95",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T06:21:51Z",
-   "source": "npr",
-   "summary": "Canada's government reported unauthorized network activity that appears to involve AI tools and warned some public websites and services may go offline.",
-   "title": "Canadian government detects suspected AI-assisted cyberattack",
-   "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
-  },
-  {
-   "id": "npr-c0d79241115b",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-12-01T01:47:24Z",
-   "source": "npr",
-   "summary": "Kim Jong Un arrived in Beijing for his first state visit to China, amid questions about ties that weakened as he focused on Russia.",
-   "title": "North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China",
-   "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
-  },
-  {
-   "id": "pbs-cd7711bdce32",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-12-01T00:31:49Z",
-   "source": "pbs",
-   "summary": "Dr. Sara Brenner becomes acting FDA commissioner about two weeks after President Trump withdrew Dr. Heidi Overton's nomination amid wavering Senate Republican support.",
-   "title": "RFK Jr. names ally and MAHA supporter Dr. Sara Brenner as temporary head of FDA",
-   "url": "https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda"
-  },
-  {
-   "id": "pbs-c8669fb41efc",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T23:52:43Z",
-   "source": "pbs",
-   "summary": "Anthropic CEO Dario Amodei said the company is delaying training of its latest AI model by at least six weeks to ensure it meets safety standards.",
-   "title": "Anthropic delays the training of its latest AI model over safety concerns",
-   "url": "https://www.pbs.org/newshour/nation/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns"
-  },
-  {
-   "id": "npr-391e3216fbed",
-   "added": "2026-12-02T11:40:00Z",
-   "published": "2026-11-30T23:47:20Z",
-   "source": "npr",
-   "summary": "A judge approved a last-minute request to halt the scheduled military firing-squad execution of Nidal Hasan, convicted in the 2009 Fort Hood shooting.",
-   "title": "Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution",
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution"
-  },
-  {
-   "id": "pbs-ef43a4542bb6",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T23:45:45Z",
-   "source": "pbs",
-   "summary": "Nvidia CEO Jensen Huang is scheduled to testify before several congressional committees as lawmakers face a government shutdown deadline.",
-   "title": "Nvidia CEO testimony and shutdown fight highlight busy week for Congress",
-   "url": "https://www.pbs.org/newshour/show/nvidia-ceo-testimony-and-shutdown-fight-highlight-busy-week-for-congress"
-  },
-  {
-   "id": "pbs-9c8e166f9764",
-   "added": "2026-12-01T11:50:00Z",
-   "published": "2026-11-30T23:40:42Z",
-   "source": "pbs",
-   "summary": "Senate Democrats choose their leaders Tuesday, and Sen. Chris Van Hollen discusses his bid to unseat Chuck Schumer and Jensen Huang's expected testimony.",
-   "title": "Van Hollen on Huang, economic risks from AI, his case to lead Democrats",
-   "url": "https://www.pbs.org/newshour/show/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats"
-  },
-  {
-   "id": "pbs-37807c49fd0b",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T23:30:52Z",
-   "source": "pbs",
-   "summary": "The World Food Programme's new executive director discusses conflict-driven hunger affecting 266 million people and his recent trip to Sudan.",
-   "title": "New WFP chief describes challenges as conflict fuels hunger and disrupts aid",
-   "url": "https://www.pbs.org/newshour/show/new-wfp-chief-describes-challenges-as-conflict-fuels-hunger-and-disrupts-aid"
-  },
-  {
-   "id": "pbs-2ca2a076673e",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T22:30:24Z",
-   "source": "pbs",
-   "summary": "Prime Minister Mark Carney defended Canada's refusal to let Russian athletes compete under their flag after World Aquatics moved to strip the country of events.",
-   "title": "Carney blasts 'shameful' World Aquatics move to strip Canada of events over Russian athlete ban",
-   "url": "https://www.pbs.org/newshour/world/carney-blasts-shameful-world-aquatics-move-to-strip-canada-of-events-over-russian-athlete-ban"
-  },
-  {
-   "id": "pbs-0256e9b2bf1a",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T22:15:28Z",
-   "source": "pbs",
-   "summary": "The scandal involving Nvidia CEO Jensen Huang is fueling debate over whether the U.S. is doing enough to keep advanced chips from reaching China.",
-   "title": "How the Nvidia scandal heightens scrutiny of Chinese access to American chip technology",
-   "url": "https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology"
-  },
-  {
-   "id": "pbs-4c05073e2110",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T21:24:31Z",
-   "source": "pbs",
-   "summary": "Far-right leaders across Europe welcomed Vox's strong showing in Spain's election, which brought the party close to power more than 50 years after Franco's death.",
-   "title": "Far-right leaders across Europe cheer results of Spain's election and look ahead to 2027 elections",
-   "url": "https://www.pbs.org/newshour/world/far-right-leaders-across-europe-cheer-results-of-spains-election-and-look-ahead-to-2027-elections"
-  },
-  {
-   "id": "pbs-1eafb03798ae",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T21:07:46Z",
-   "source": "pbs",
-   "summary": "The U.S. government says Beijing's recent moves have worsened the business environment, making it riskier for companies to comply with American laws in China.",
-   "title": "Trump administration issues new warning to U.S. companies about risks in China",
-   "url": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china"
-  },
-  {
-   "id": "pbs-02fa5ee7b573",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T20:47:25Z",
-   "source": "pbs",
-   "summary": "Congo's Ebola death toll has passed 6,000 as rebel violence and attacks on health teams disrupt the response in some areas.",
-   "title": "Ebola death toll in Congo exceeds 6,000 as attacks disrupt health response",
-   "url": "https://www.pbs.org/newshour/world/ebola-death-toll-in-congo-exceeds-6000-as-attacks-disrupt-health-response"
-  },
-  {
    "id": "e360-73672142b653",
    "added": "2026-12-01T11:45:00Z",
    "published": "2026-11-30T19:12:00Z",
@@ -3739,71 +3717,44 @@
    "summary": "Mosquitoes moving upslope on Kauai are spreading avian malaria to endemic honeycreepers, and researchers warn the last wild birds could be lost by Christmas.",
    "title": "Disease-Carrying Mosquitos Push Hawaii's Honeycreepers to the Brink",
    "url": "https://e360.yale.edu/digest/mosquitoes-climb-chase-hawaiian-honeycreepers-toward-extinction"
-  },
-  {
-   "id": "npr-0463cac4db06",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T13:38:52Z",
-   "source": "npr",
-   "summary": "The Supreme Court hears arguments this week on what power, if any, states have to make their own judgments about semi-automatic weapons.",
-   "title": "The Supreme Court case that could change America's gun laws",
-   "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws"
-  },
-  {
-   "id": "npr-8c274b46d37b",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T12:29:59Z",
-   "source": "npr",
-   "summary": "The Senate passed the sweeping BAAJA permitting bill with little debate, and environmental, preservation, health and tribal groups are urging the House to change or kill it.",
-   "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
-   "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
-  },
-  {
-   "id": "e360-8537f5c1070a",
-   "added": "2026-11-25T11:35:49Z",
-   "published": "2026-11-24T08:16:00Z",
-   "source": "e360",
-   "summary": "The Iran war has disrupted Persian Gulf refineries and sulfur output, a key fertilizer input, raising concerns about food prices and the fossil fuel phaseout.",
-   "title": "War Reveals a Global Food System Tethered to Fossil Fuels",
-   "url": "https://e360.yale.edu/features/oil-gas-sulfur-fertilizer-energy-transition"
   }
  ],
  "edition": {
-  "no": 54,
-  "date": "2026-12-03"
+  "no": 55,
+  "date": "2026-12-04"
  },
  "extras": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "fact": {
-   "answer": "Hair gets its color from melanin, a pigment made by cells called melanocytes at the base of each hair follicle. As follicles age they make less pigment, so new strands grow in with less melanin, which looks gray, or with none at all, which looks white.\n\nStrictly speaking, hair doesn't \"turn\" gray: once a follicle produces a strand, its color is set. Stress can't recolor hair that is already growing, though it can trigger heavy shedding, and the strands that grow back in middle age may come in gray.\n\nGenes matter most, so family history is a better guide to when you'll go gray than stress is, and graying usually begins after about age 35. Graying at an unusually young age, or alongside other symptoms, is worth mentioning to a doctor.",
-   "question": "Why does hair turn gray?",
+   "answer": "The earthy scent after rain, called petrichor, comes mostly from the ground. Raindrops hitting soil release geosmin, a compound made by soil bacteria called actinomycetes, along with plant oils such as stearic and palmitic acid that build up in dry soil. Light drizzle releases them best.\n\nThe sharp, clean smell just before a thunderstorm is different: it's ozone. Lightning splits oxygen and nitrogen molecules, chemical reactions form ozone, and storm downdrafts carry it down to nose level. The term petrichor dates to a 1964 description by two Australian mineralogists.\n\nThat musty geosmin note is pleasant after a shower but unwelcome in drinking water or wine. And if you catch a whiff of ozone on the wind, a storm may be on its way.",
+   "question": "Why does rain have a smell?",
    "sources": [
     {
-     "name": "Harvard Health",
-     "url": "https://www.health.harvard.edu/blog/hair-turn-gray-2017091812226"
+     "name": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/storm-scents-smell-rain/"
     },
     {
-     "name": "Scientific American",
-     "url": "https://www.scientificamerican.com/article/why-does-hair-turn-gray/"
+     "name": "University of Florida IFAS",
+     "url": "https://blogs.ifas.ufl.edu/escambiaco/2023/08/02/weekly-what-is-it-petrichor/"
     }
    ]
   },
-  "updatedAt": "2026-12-03T12:25:00Z",
+  "updatedAt": "2026-12-04T12:00:00Z",
   "word": {
-   "definition": "Showing good sense and sound judgment, especially when deciding how to use something or when to act.",
-   "example": "A judicious use of the remaining budget let the team finish the project without asking for more money.",
-   "pos": "adjective",
-   "pron": "joo-DISH-us",
+   "definition": "To make a problem, a bad situation or an unpleasant feeling worse.",
+   "example": "Skipping the kickoff meeting only exacerbated the confusion about who was handling the client's account.",
+   "pos": "verb",
+   "pron": "ig-ZAS-er-bayt",
    "source": {
     "name": "Merriam-Webster",
-    "url": "https://www.merriam-webster.com/dictionary/judicious"
+    "url": "https://www.merriam-webster.com/dictionary/exacerbate"
    },
    "synonyms": [
-    "prudent",
-    "sensible",
-    "wise"
+    "worsen",
+    "aggravate",
+    "intensify"
    ],
-   "word": "judicious"
+   "word": "exacerbate"
   }
  }
 }
