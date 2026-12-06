@@ -2,149 +2,153 @@
  "weather": {
   "cities": [
    {
-    "cond": "Partly sunny",
-    "hi": 70,
-    "lo": 48,
+    "cond": "Cloudy, rain tonight",
+    "hi": 57,
+    "lo": 54,
     "name": "Baltimore",
-    "rain": 0
+    "rain": 100
    }
   ],
-  "date": "2026-12-05",
-  "updatedAt": "2026-12-05T12:00:00Z"
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T11:35:00Z"
  },
  "digest": {
-  "date": "2026-12-05",
-  "generatedAt": "2026-12-05T12:00:00Z",
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T12:00:00Z",
   "items": [
    {
-    "headline": "U.S. economy unexpectedly sheds 6,000 jobs in November",
+    "headline": "Iran calls war with U.S. still dangerous as Doha mediation stalls",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns"
+      "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
      }
     ],
-    "summary": "Employers cut 6,000 jobs in November, far short of the roughly 90,000 gain economists expected, and hiring over the past three months totaled just under 50,000. The unemployment rate fell to 4%, partly because more Americans left the labor force."
+    "summary": "At the Doha Forum, Iran's foreign minister Abbas Araghchi said the situation with Washington remains dangerous until trust is built and that Iran's proposal to end the war still stands. Qatar said mediation faces many challenges, and Qatari and Emirati officials met Vice President JD Vance to try to revive negotiations."
    },
    {
-    "headline": "Nvidia misses SEC filing deadline amid probe of CEO",
+    "headline": "Fort Hood shooter Nidal Hasan executed by firing squad",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs"
+      "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
      }
     ],
-    "summary": "Nvidia said it missed the deadline for its quarterly report after identifying weaknesses in its internal controls over financial reporting. The company is investigating whether CEO Jensen Huang's relationship with a businesswoman reportedly linked to Chinese intelligence broke laws or company policy, and whether its chips were illegally diverted to China."
+    "summary": "Former Army Maj. Nidal Hasan was executed by firing squad at Fort Hood, Texas, on Saturday, where he killed 13 people in 2009. It was the first execution carried out by the U.S. military since 1961."
    },
    {
-    "headline": "U.S. F-16 goes down over Strait of Hormuz; pilot rescued",
+    "headline": "Trump names Mike Waltz White House press secretary",
     "sources": [
      {
       "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/world/f-16-goes-down-over-strait-of-hormuz-and-drone-boat-helps-rescue-pilot-u-s-says"
-     }
-    ],
-    "summary": "A U.S. F-16 went down over the Strait of Hormuz, and a U.S. official said a drone boat helped rescue the pilot, whom President Trump called \"fine.\" Trump said it was not yet clear whether the jet was hit or had a mechanical problem."
-   },
-   {
-    "headline": "Record turnover: 110 House members, 19 senators won't return",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term"
-     }
-    ],
-    "summary": "About one in four lawmakers will not be back in their current seats when the new Congress convenes in January, the highest share since at least 2013. The departures include 37 House Republicans who lost general elections and Sens. John Cornyn and Bill Cassidy, who lost primaries."
-   },
-   {
-    "headline": "Supreme Court lets Fort Hood shooter's execution proceed",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter"
-     }
-    ],
-    "summary": "The Supreme Court declined without noted dissent to halt the firing-squad execution of former Army Maj. Nidal Hasan, set for Saturday at Fort Hood, Texas. Hasan killed 13 people in a 2009 attack there, and his would be the first U.S. military execution since 1961."
-   },
-   {
-    "headline": "Heavy rains flood Gaza tent camps",
-    "sources": [
-     {
-      "name": "PBS NewsHour",
-      "url": "https://www.pbs.org/newshour/show/gazas-suffering-deepens-as-heavy-rains-flood-tent-camps"
-     }
-    ],
-    "summary": "Storms have flooded tent camps across Gaza, leaving hundreds of thousands of displaced Palestinians in cold, waterlogged shelters. Israel's military says it has let in more than 110,000 tents, while the International Organization for Migration says some families have been displaced as many as nine times."
-   },
-   {
-    "headline": "Ukraine's NATO bid back in focus as allies weigh guarantees",
-    "sources": [
+      "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+     },
      {
       "name": "TIME",
-      "url": "https://time.com/article/2026/12/04/ukraine-bid-for-nato-membership-russia-war/"
+      "url": "https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/"
      }
     ],
-    "summary": "As security guarantees for Kyiv are negotiated, NATO Secretary General Mark Rutte said Ukraine is on an \"irreversible path\" to membership but acknowledged there is no consensus among allies. Estonia, which backs Ukraine's bid, has closed its border with Russia for at least six months."
+    "summary": "President Trump picked UN Ambassador Mike Waltz to be White House press secretary, starting Jan. 1. The post has been largely unfilled since Karoline Leavitt left in late August."
    },
    {
-    "headline": "Federal school-choice tax credit set to start in 2027",
+    "headline": "Judge strikes down policy to detain lawfully admitted refugees",
     "sources": [
      {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/04/education-freedom-tax-credit-school-choice-states/"
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally"
      }
     ],
-    "summary": "A new dollar-for-dollar federal credit for donations to scholarship organizations, capped at $1,700 per donor, takes effect Jan. 1, 2027, in states that opt in. Treasury says 31 governors have joined, while Illinois, Arizona, Wisconsin and Oregon have declined."
+    "summary": "U.S. District Judge Richard Stearns in Boston ruled that a policy requiring refugees awaiting permanent residency to return to government custody after a year is contrary to law and must be vacated. He also certified a class, and the policy could have affected tens of thousands of refugees."
    },
    {
-    "headline": "Gun sales rise as gun deaths fall",
+    "headline": "House panels: Nvidia's Huang said 'I do not recall' 138 times",
     "sources": [
      {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/05/americans-are-buying-more-guns-gun-violence-is-falling-what-s-going-on-/"
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview"
      }
     ],
-    "summary": "Gun-sale estimates rose year over year for seven straight months through August, while provisional CDC data show gun deaths fell 5% in 2025 to at least 42,348. Firearm suicides, however, topped 28,000 and rose for a sixth straight year."
+    "summary": "Two House committees released a summary of Nvidia CEO Jensen Huang's closed-door interview, saying he answered \"I do not recall\" 138 times and \"I don't know\" 122 times. The committee chairs urged Congress to pass export-control legislation before the end of the year."
    },
    {
-    "headline": "Vance and Rubio lead early 2028 Republican polls",
+    "headline": "Chef dies after New York subway beating; 12-year-old among charged",
     "sources": [
      {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/04/2028-presidential-election-republican-contenders/"
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged"
      }
     ],
-    "summary": "After sweeping Democratic midterm gains, early polling for the 2028 Republican nomination is led by Vice President J.D. Vance and Secretary of State Marco Rubio, with Ron DeSantis and Donald Trump Jr. trailing. An Economist/YouGov poll had Vance at 40% and Rubio at 33%."
+    "summary": "Liang Jie Cai, a 42-year-old Chinese immigrant chef, died Friday of head injuries from an attack on a New York City subway train and platform the night before Thanksgiving. Three suspects, including a 12-year-old boy and a 15-year-old girl, have been charged, and prosecutors may upgrade a 17-year-old's attempted murder charge."
+   },
+   {
+    "headline": "Mangione apologizes, says he is 'not a hero'",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo"
+     }
+    ],
+    "summary": "Luigi Mangione apologized for killing UnitedHealthcare CEO Brian Thompson and rejected public admiration for him. He faces federal sentencing later this month, with prosecutors seeking life and his lawyers asking for 25 years."
+   },
+   {
+    "headline": "Draft federal reviews say glyphosate 'may be' a carcinogen",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/health/does-this-weed-killer-cause-cancer-answering-questions-on-glyphosate-after-new-scientific-reports"
+     }
+    ],
+    "summary": "Unpublished draft papers by NIH-affiliated scientists conclude the weedkiller glyphosate \"may be a human carcinogen,\" though the effects found were generally small and not consistently replicated. The EPA has said it is unlikely to cause cancer, while the WHO's cancer agency has called it probably carcinogenic since 2015."
+   },
+   {
+    "headline": "Zimbabwean prize winner cleared of AI allegations",
+    "sources": [
+     {
+      "name": "NPR",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+     }
+    ],
+    "summary": "A Zimbabwean writer who won a prestigious literary award faced claims that the work was AI-generated and was later cleared. The case has fueled debate over racial bias, AI detection tools and what counts as human writing."
+   },
+   {
+    "headline": "Trump renames California national forest after John Wayne",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal"
+     }
+    ],
+    "summary": "President Trump renamed a California national forest after actor John Wayne. The move came days after Orange County removed Wayne's name from its airport over his past racist remarks."
    }
   ],
-  "overview": "The economy unexpectedly lost 6,000 jobs in November, though unemployment dipped to 4% as more people left the labor force. Nvidia missed an SEC deadline for its quarterly report, citing internal-control weaknesses, as senators subpoenaed its board. Former national security adviser John Bolton was sentenced to six months in prison for mishandling classified information. The Supreme Court declined to stop Saturday's firing-squad execution of Fort Hood shooter Nidal Hasan, the first U.S. military execution since 1961. President Trump posthumously pardoned Billie Holiday among 63 pardons and commutations. The CDC said 30 states now report high or very high flu activity. A record 110 House members and 19 senators will not return in January. House Republicans plan a final push to bar stock trading by lawmakers, justices and the president. A person shot by an ICE officer in San Antonio is in critical condition.\n\nAbroad, a U.S. F-16 went down over the Strait of Hormuz and a drone boat helped rescue the pilot, while fears of a wider Iran war grew after Syrian officers were killed in Saudi Arabia. Heavy rains flooded Gaza's tent camps. Ukraine, the U.S., the EU, NATO and five European powers said they are ready for peace talks and urged Moscow to set a date. Russia protested to Britain and France over an alleged transcript of their leaders that Western officials call fake. Estonia closed its border with Russia for at least six months. South Korea and the U.S. will hold nuclear deterrence talks in Washington next week after Kim Jong-un's state visit to Beijing. In Cuba, a small plane dropped leaflets over Havana calling for free elections."
+  "overview": "The military executed former Army Maj. Nidal Hasan by firing squad at Fort Hood on Saturday, the first U.S. military execution since 1961, for the 2009 shooting that killed 13 people. President Trump named UN Ambassador Mike Waltz White House press secretary, starting Jan. 1. A federal judge in Boston struck down a policy requiring lawfully admitted refugees awaiting green cards to return to custody. House committees said Nvidia CEO Jensen Huang answered \"I do not recall\" 138 times and \"I don't know\" 122 times in a closed-door interview. Luigi Mangione apologized for killing UnitedHealthcare CEO Brian Thompson ahead of federal sentencing later this month. A Chinese immigrant chef died after a New York subway beating; three teens, including a 12-year-old, are charged. Trump renamed a California national forest after John Wayne days after Orange County dropped the actor's name from its airport.\n\nAbroad, Iran's foreign minister told the Doha Forum the war with the U.S. remains dangerous, while Qatar said mediation faces many challenges and Qatari and Emirati officials met Vice President JD Vance to revive talks. Gunmen killed five people at a mining camp in Pakistan's Balochistan province and are holding about two dozen people, including foreigners. Hezbollah vowed to keep protesting against Lebanon's government indefinitely. The EU said recent Russian strikes in Ukraine could amount to war crimes, and a munitions blast at a Russian nuclear research center killed five. South Korea's military intelligence agency said North Korea's first nuclear-powered submarine is in the final stage of visible construction. A tunnel fire in China killed 26 people. Christine Lagarde was elected head of the World Economic Forum."
  },
  "status": {
-  "lastRun": "2026-12-05T12:00:00Z",
+  "lastRun": "2026-12-06T12:00:00Z",
   "sources": {
    "e360": {
-    "newCount": 0,
-    "newest": "2026-12-03T11:03:00Z",
+    "newCount": 1,
+    "newest": "2026-12-04T16:14:00Z",
     "ok": true,
     "stale": false
    },
    "npr": {
-    "newCount": 7,
-    "newest": "2026-12-04T14:25:02Z",
+    "newCount": 9,
+    "newest": "2026-12-05T14:22:41Z",
     "ok": true,
     "stale": true
    },
    "pbs": {
     "newCount": 10,
-    "newest": "2026-12-05T00:19:56Z",
+    "newest": "2026-12-05T20:46:34Z",
     "ok": true,
     "stale": false
    },
    "time": {
-    "newCount": 4,
+    "newCount": 1,
     "newest": "2026-12-05T12:00:00Z",
     "ok": true,
-    "stale": false
+    "stale": true
    }
   }
  },
@@ -153,65 +157,58 @@
    "country": "ger",
    "group": "soccer",
    "name": "Bundesliga",
-   "note": "Bayern beat Paderborn 1–0 on Friday to go top, two points ahead of Dortmund, who visit Schalke in Sunday's Revierderby.",
+   "note": "Patrik Schick's hat-trick gave Leverkusen a 3–1 win over Gladbach and second place, a point behind Bayern, while Mainz won 3–1 at Leipzig before Dortmund visit Schalke on Sunday.",
    "order": 1,
    "phase": "Matchday 12 this weekend",
    "results": [
+    {
+     "as": 1,
+     "away": "Werder Bremen",
+     "home": "Eintracht Frankfurt",
+     "hs": 2,
+     "t": "2026-12-05T17:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Gladbach",
+     "home": "Leverkusen",
+     "hs": 3,
+     "t": "2026-12-05T14:30:00Z"
+    },
+    {
+     "as": 3,
+     "away": "Mainz",
+     "home": "RB Leipzig",
+     "hs": 1,
+     "t": "2026-12-05T14:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Hoffenheim",
+     "home": "Freiburg",
+     "hs": 1,
+     "t": "2026-12-05T14:30:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Köln",
+     "home": "Augsburg",
+     "hs": 2,
+     "t": "2026-12-05T14:30:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Hamburg",
+     "home": "Union Berlin",
+     "hs": 1,
+     "t": "2026-12-05T14:30:00Z"
+    },
     {
      "as": 0,
      "away": "Paderborn",
      "home": "Bayern",
      "hs": 1,
      "t": "2026-12-04T19:30:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Leverkusen",
-     "home": "Dortmund",
-     "hs": 1,
-     "t": "2026-11-29T18:30:00Z"
-    },
-    {
-     "as": 4,
-     "away": "Augsburg",
-     "home": "Hoffenheim",
-     "hs": 0,
-     "t": "2026-11-29T16:30:00Z"
-    },
-    {
-     "as": 2,
-     "away": "RB Leipzig",
-     "home": "Freiburg",
-     "hs": 2,
-     "t": "2026-11-29T14:30:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Eintracht Frankfurt",
-     "home": "Stuttgart",
-     "hs": 2,
-     "t": "2026-11-28T17:30:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Bayern",
-     "home": "Hamburg",
-     "hs": 0,
-     "t": "2026-11-28T14:30:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Elversberg",
-     "home": "Köln",
-     "hs": 5,
-     "t": "2026-11-28T14:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Union Berlin",
-     "home": "Mainz",
-     "hs": 2,
-     "t": "2026-11-28T14:30:00Z"
     }
    ],
    "table": [
@@ -226,50 +223,50 @@
      "w": 7
     },
     {
+     "d": 1,
+     "gd": 10,
+     "gp": 12,
+     "l": 3,
+     "pos": 2,
+     "pts": 25,
+     "team": "Leverkusen",
+     "w": 8
+    },
+    {
+     "d": 3,
+     "gd": 11,
+     "gp": 12,
+     "l": 2,
+     "pos": 3,
+     "pts": 24,
+     "team": "Freiburg",
+     "w": 7
+    },
+    {
      "d": 3,
      "gd": 9,
      "gp": 11,
      "l": 1,
-     "pos": 2,
+     "pos": 4,
      "pts": 24,
      "team": "Dortmund",
      "w": 7
     },
     {
-     "d": 2,
-     "gd": 11,
-     "gp": 11,
-     "l": 2,
-     "pos": 3,
-     "pts": 23,
-     "team": "Freiburg",
-     "w": 7
-    },
-    {
      "d": 1,
-     "gd": 18,
-     "gp": 11,
-     "l": 3,
-     "pos": 4,
+     "gd": 16,
+     "gp": 12,
+     "l": 4,
+     "pos": 5,
      "pts": 22,
      "team": "RB Leipzig",
      "w": 7
     },
     {
-     "d": 1,
-     "gd": 8,
-     "gp": 11,
-     "l": 3,
-     "pos": 5,
-     "pts": 22,
-     "team": "Leverkusen",
-     "w": 7
-    },
-    {
      "d": 4,
-     "gd": 6,
-     "gp": 11,
-     "l": 2,
+     "gd": 5,
+     "gp": 12,
+     "l": 3,
      "pos": 6,
      "pts": 19,
      "team": "Werder Bremen",
@@ -277,26 +274,6 @@
     }
    ],
    "upcoming": [
-    {
-     "away": "Gladbach",
-     "home": "Leverkusen",
-     "t": "2026-12-05T14:30:00Z"
-    },
-    {
-     "away": "Hoffenheim",
-     "home": "Freiburg",
-     "t": "2026-12-05T14:30:00Z"
-    },
-    {
-     "away": "Mainz",
-     "home": "RB Leipzig",
-     "t": "2026-12-05T14:30:00Z"
-    },
-    {
-     "away": "Werder Bremen",
-     "home": "Eintracht Frankfurt",
-     "t": "2026-12-05T17:30:00Z"
-    },
     {
      "away": "Dortmund",
      "home": "Schalke",
@@ -307,174 +284,192 @@
      "away": "Stuttgart",
      "home": "Elversberg",
      "t": "2026-12-06T16:30:00Z"
+    },
+    {
+     "away": "Schalke",
+     "home": "Hamburg",
+     "t": "2026-12-11T19:30:00Z"
+    },
+    {
+     "away": "Augsburg",
+     "home": "Dortmund",
+     "t": "2026-12-12T14:30:00Z"
+    },
+    {
+     "away": "RB Leipzig",
+     "home": "Köln",
+     "t": "2026-12-12T14:30:00Z"
+    },
+    {
+     "away": "Eintracht Frankfurt",
+     "home": "Gladbach",
+     "t": "2026-12-12T17:30:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "championship": {
    "country": "eng",
    "group": "soccer",
    "name": "Championship",
-   "note": "Ten-man Sheffield United held West Ham 1–1 on Friday, with Middlesbrough, Wolves, West Brom and Stoke level on 35 points at the top before Saturday's games.",
+   "note": "Wolves beat Southampton 4–1 to go top on goal difference, level on 38 points with West Brom and Stoke, while Middlesbrough were held 1–1 by Derby.",
    "order": 2,
-   "phase": "Matchday 19 · Dec. 4–6",
+   "phase": "Matchday 19 ends Sunday · Matchday 20 Dec. 8–9",
    "results": [
+    {
+     "as": 1,
+     "away": "Southampton",
+     "home": "Wolves",
+     "hs": 4,
+     "t": "2026-12-05T15:00:00Z"
+    },
+    {
+     "as": 2,
+     "away": "West Brom",
+     "home": "Portsmouth",
+     "hs": 0,
+     "t": "2026-12-05T15:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "QPR",
+     "home": "Stoke",
+     "hs": 1,
+     "t": "2026-12-05T15:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Derby",
+     "home": "Middlesbrough",
+     "hs": 1,
+     "t": "2026-12-05T12:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Blackburn",
+     "home": "Bolton",
+     "hs": 3,
+     "t": "2026-12-05T12:30:00Z"
+    },
+    {
+     "as": 4,
+     "away": "Swansea",
+     "dateOnly": true,
+     "home": "Bristol City",
+     "hs": 2,
+     "t": "2026-12-05T12:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Birmingham",
+     "dateOnly": true,
+     "home": "Charlton",
+     "hs": 2,
+     "t": "2026-12-05T12:00:00Z"
+    },
     {
      "as": 1,
      "away": "West Ham",
      "home": "Sheffield United",
      "hs": 1,
      "t": "2026-12-04T20:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Cardiff",
-     "home": "Swansea",
-     "hs": 3,
-     "label": "South Wales derby",
-     "t": "2026-11-29T12:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Charlton",
-     "home": "Blackburn",
-     "hs": 1,
-     "t": "2026-11-28T12:30:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Wolves",
-     "home": "Lincoln City",
-     "hs": 0,
-     "t": "2026-11-28T12:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Norwich",
-     "home": "Preston",
-     "hs": 1,
-     "t": "2026-11-28T12:30:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Bristol City",
-     "dateOnly": true,
-     "home": "West Brom",
-     "hs": 1,
-     "t": "2026-11-28T12:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Stoke",
-     "dateOnly": true,
-     "home": "West Ham",
-     "hs": 1,
-     "t": "2026-11-28T12:00:00Z"
-    },
-    {
-     "as": 4,
-     "away": "Bolton",
-     "dateOnly": true,
-     "home": "Birmingham",
-     "hs": 2,
-     "t": "2026-11-28T12:00:00Z"
     }
    ],
    "table": [
     {
      "d": 5,
-     "gd": 12,
-     "gp": 18,
+     "gd": 15,
+     "gp": 19,
      "l": 3,
      "pos": 1,
-     "pts": 35,
-     "team": "Middlesbrough",
-     "w": 10
-    },
-    {
-     "d": 5,
-     "gd": 12,
-     "gp": 18,
-     "l": 3,
-     "pos": 2,
-     "pts": 35,
+     "pts": 38,
      "team": "Wolves",
-     "w": 10
-    },
-    {
-     "d": 5,
-     "gd": 11,
-     "gp": 18,
-     "l": 3,
-     "pos": 3,
-     "pts": 35,
-     "team": "West Brom",
-     "w": 10
-    },
-    {
-     "d": 2,
-     "gd": 7,
-     "gp": 18,
-     "l": 5,
-     "pos": 4,
-     "pts": 35,
-     "team": "Stoke",
      "w": 11
     },
     {
      "d": 5,
      "gd": 13,
-     "gp": 18,
-     "l": 4,
+     "gp": 19,
+     "l": 3,
+     "pos": 2,
+     "pts": 38,
+     "team": "West Brom",
+     "w": 11
+    },
+    {
+     "d": 2,
+     "gd": 8,
+     "gp": 19,
+     "l": 5,
+     "pos": 3,
+     "pts": 38,
+     "team": "Stoke",
+     "w": 12
+    },
+    {
+     "d": 6,
+     "gd": 12,
+     "gp": 19,
+     "l": 3,
+     "pos": 4,
+     "pts": 36,
+     "team": "Middlesbrough",
+     "w": 10
+    },
+    {
+     "d": 3,
+     "gd": 8,
+     "gp": 19,
+     "l": 6,
      "pos": 5,
-     "pts": 32,
-     "team": "Birmingham",
-     "w": 9
+     "pts": 33,
+     "team": "Swansea",
+     "w": 10
     },
     {
      "d": 5,
-     "gd": 18,
-     "gp": 18,
-     "l": 3,
+     "gd": 12,
+     "gp": 19,
+     "l": 5,
      "pos": 6,
-     "pts": 31,
-     "team": "Southampton",
-     "w": 10
+     "pts": 32,
+     "team": "Birmingham",
+     "w": 9
     }
    ],
    "upcoming": [
     {
-     "away": "Derby",
-     "home": "Middlesbrough",
-     "t": "2026-12-05T12:30:00Z"
-    },
-    {
-     "away": "Blackburn",
-     "home": "Bolton",
-     "t": "2026-12-05T12:30:00Z"
-    },
-    {
-     "away": "Southampton",
-     "home": "Wolves",
-     "t": "2026-12-05T15:00:00Z"
-    },
-    {
-     "away": "West Brom",
-     "home": "Portsmouth",
-     "t": "2026-12-05T15:00:00Z"
-    },
-    {
-     "away": "QPR",
-     "home": "Stoke",
-     "t": "2026-12-05T15:00:00Z"
-    },
-    {
      "away": "Preston",
      "home": "Burnley",
      "t": "2026-12-06T12:00:00Z"
+    },
+    {
+     "away": "Wolves",
+     "home": "QPR",
+     "t": "2026-12-08T19:45:00Z"
+    },
+    {
+     "away": "Cardiff",
+     "home": "West Brom",
+     "t": "2026-12-08T19:45:00Z"
+    },
+    {
+     "away": "Bolton",
+     "home": "Swansea",
+     "t": "2026-12-08T19:45:00Z"
+    },
+    {
+     "away": "Middlesbrough",
+     "home": "West Ham",
+     "t": "2026-12-08T20:00:00Z"
+    },
+    {
+     "away": "Stoke",
+     "home": "Lincoln City",
+     "t": "2026-12-09T19:45:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "eflcup": {
    "country": "eng",
@@ -548,93 +543,92 @@
     {
      "away": "Bradford",
      "home": "Man City",
-     "label": "Quarterfinal",
      "t": "2026-12-15T20:00:00Z"
     },
     {
      "away": "Sunderland",
      "home": "Crystal Palace",
-     "label": "Quarterfinal",
      "t": "2026-12-16T19:30:00Z"
     },
     {
      "away": "Bournemouth",
      "home": "Liverpool",
-     "label": "Quarterfinal",
      "t": "2026-12-16T20:00:00Z"
     },
     {
      "away": "Everton",
      "home": "Fleetwood",
-     "label": "Quarterfinal",
      "t": "2026-12-17T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "epl": {
    "country": "eng",
    "group": "soccer",
    "name": "Premier League",
-   "note": "Leaders Arsenal, four points clear of Man City, visit Tottenham in Sunday's North London derby after City play at Brentford on Saturday night.",
+   "note": "Chelsea beat ten-man Liverpool 3–0 and Man City were held 1–1 at Brentford, so leaders Arsenal can go six points clear by winning Sunday's North London derby at Tottenham.",
    "order": 1,
    "phase": "Matchday 14 this weekend",
    "results": [
+    {
+     "as": 1,
+     "away": "Man City",
+     "home": "Brentford",
+     "hs": 1,
+     "t": "2026-12-05T20:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Brighton",
+     "home": "Nottingham Forest",
+     "hs": 0,
+     "t": "2026-12-05T17:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Coventry",
+     "home": "Man United",
+     "hs": 3,
+     "t": "2026-12-05T15:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Liverpool",
+     "home": "Chelsea",
+     "hs": 3,
+     "t": "2026-12-05T12:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Ipswich",
+     "dateOnly": true,
+     "home": "Leeds",
+     "hs": 2,
+     "t": "2026-12-05T12:00:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Hull City",
+     "dateOnly": true,
+     "home": "Bournemouth",
+     "hs": 0,
+     "t": "2026-12-05T12:00:00Z"
+    },
+    {
+     "as": 3,
+     "away": "Crystal Palace",
+     "dateOnly": true,
+     "home": "Aston Villa",
+     "hs": 3,
+     "t": "2026-12-05T12:00:00Z"
+    },
     {
      "as": 1,
      "away": "Fulham",
      "home": "Tottenham",
      "hs": 1,
      "t": "2026-12-03T20:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Man United",
-     "home": "Newcastle",
-     "hs": 2,
-     "t": "2026-12-02T20:15:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Arsenal",
-     "home": "Brentford",
-     "hs": 1,
-     "t": "2026-12-02T20:15:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Everton",
-     "home": "Aston Villa",
-     "hs": 2,
-     "t": "2026-12-02T20:15:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Brighton",
-     "home": "Bournemouth",
-     "hs": 0,
-     "t": "2026-12-02T20:15:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Sunderland",
-     "home": "Liverpool",
-     "hs": 2,
-     "t": "2026-12-02T19:30:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Leeds",
-     "home": "Man City",
-     "hs": 2,
-     "t": "2026-12-02T19:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Crystal Palace",
-     "home": "Chelsea",
-     "hs": 2,
-     "t": "2026-12-02T19:30:00Z"
     }
    ],
    "table": [
@@ -649,76 +643,61 @@
      "w": 9
     },
     {
-     "d": 2,
+     "d": 3,
      "gd": 10,
-     "gp": 13,
+     "gp": 14,
      "l": 3,
      "pos": 2,
-     "pts": 26,
+     "pts": 27,
      "team": "Man City",
      "w": 8
     },
     {
      "d": 4,
-     "gd": 9,
-     "gp": 13,
-     "l": 2,
+     "gd": 6,
+     "gp": 14,
+     "l": 3,
      "pos": 3,
      "pts": 25,
      "team": "Liverpool",
      "w": 7
     },
     {
-     "d": 2,
+     "d": 3,
      "gd": 16,
-     "gp": 13,
+     "gp": 14,
      "l": 4,
      "pos": 4,
-     "pts": 23,
+     "pts": 24,
      "team": "Brighton",
      "w": 7
     },
     {
-     "d": 4,
-     "gd": 5,
-     "gp": 13,
+     "d": 5,
+     "gd": 7,
+     "gp": 14,
      "l": 3,
      "pos": 5,
-     "pts": 22,
-     "team": "Bournemouth",
+     "pts": 23,
+     "team": "Leeds",
      "w": 6
     },
     {
-     "d": 6,
+     "d": 7,
      "gd": 13,
-     "gp": 13,
+     "gp": 14,
      "l": 2,
      "pos": 6,
-     "pts": 21,
+     "pts": 22,
      "team": "Brentford",
      "w": 5
     }
    ],
    "upcoming": [
     {
-     "away": "Liverpool",
-     "home": "Chelsea",
-     "t": "2026-12-05T12:30:00Z"
-    },
-    {
-     "away": "Coventry",
-     "home": "Man United",
-     "t": "2026-12-05T15:00:00Z"
-    },
-    {
-     "away": "Brighton",
-     "home": "Nottingham Forest",
-     "t": "2026-12-05T17:30:00Z"
-    },
-    {
-     "away": "Man City",
-     "home": "Brentford",
-     "t": "2026-12-05T20:00:00Z"
+     "away": "Fulham",
+     "home": "Everton",
+     "t": "2026-12-06T14:00:00Z"
     },
     {
      "away": "Sunderland",
@@ -731,89 +710,104 @@
      "home": "Tottenham",
      "label": "North London derby",
      "t": "2026-12-06T16:30:00Z"
+    },
+    {
+     "away": "Brentford",
+     "home": "Fulham",
+     "t": "2026-12-12T15:00:00Z"
+    },
+    {
+     "away": "Leeds",
+     "home": "Liverpool",
+     "t": "2026-12-12T15:00:00Z"
+    },
+    {
+     "away": "Chelsea",
+     "home": "Man City",
+     "t": "2026-12-12T17:30:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "facup": {
    "country": "eng",
    "group": "soccer",
    "name": "FA Cup",
-   "note": "Bradford City ended seventh-tier Wimborne Town's run with a 2–0 win on Friday, with Nick Powell scoring late, to open the second round.",
+   "note": "Leicester won 5–0 at Dover, Barrow beat Kidderminster on penalties after a 3–3 draw and York thrashed Carlisle 6–2 as the second round continued on Saturday.",
    "order": 4,
    "phase": "Second round · Dec. 4–7",
    "results": [
+    {
+     "as": 3,
+     "away": "Kidderminster",
+     "home": "Barrow",
+     "hs": 3,
+     "label": "Barrow win 5–3 on pens",
+     "t": "2026-12-05T20:00:00Z"
+    },
+    {
+     "as": 5,
+     "away": "Leicester",
+     "home": "Dover",
+     "hs": 0,
+     "t": "2026-12-05T17:15:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Carlisle",
+     "dateOnly": true,
+     "home": "York",
+     "hs": 6,
+     "t": "2026-12-05T12:00:00Z"
+    },
+    {
+     "as": 3,
+     "away": "Newport",
+     "dateOnly": true,
+     "home": "Rochdale",
+     "hs": 2,
+     "label": "AET",
+     "t": "2026-12-05T12:00:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Leyton Orient",
+     "dateOnly": true,
+     "home": "Port Vale",
+     "hs": 2,
+     "label": "Orient win 5–3 on pens",
+     "t": "2026-12-05T12:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Stevenage",
+     "dateOnly": true,
+     "home": "Exeter",
+     "hs": 3,
+     "t": "2026-12-05T12:00:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Oldham",
+     "dateOnly": true,
+     "home": "Grimsby",
+     "hs": 3,
+     "t": "2026-12-05T12:00:00Z"
+    },
     {
      "as": 2,
      "away": "Bradford City",
      "home": "Wimborne Town",
      "hs": 0,
      "t": "2026-12-04T19:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Berkhamsted",
-     "home": "Plymouth Parkway",
-     "hs": 2,
-     "label": "AET",
-     "t": "2026-11-09T19:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Sheffield Wednesday",
-     "home": "Oldham",
-     "hs": 2,
-     "label": "AET",
-     "t": "2026-11-08T17:15:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Crawley",
-     "home": "Wimborne Town",
-     "hs": 2,
-     "t": "2026-11-08T15:00:00Z"
-    },
-    {
-     "as": 3,
-     "away": "Stockport",
-     "home": "Cray Wanderers",
-     "hs": 2,
-     "label": "AET",
-     "t": "2026-11-08T14:15:00Z"
-    },
-    {
-     "as": 3,
-     "away": "Grimsby",
-     "home": "Stafford Rangers",
-     "hs": 3,
-     "label": "Grimsby win 3–2 on pens",
-     "t": "2026-11-08T12:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Doncaster",
-     "home": "Kidderminster",
-     "hs": 3,
-     "t": "2026-11-07T15:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Exeter",
-     "home": "Huddersfield",
-     "hs": 1,
-     "t": "2026-11-07T15:00:00Z"
     }
    ],
    "upcoming": [
     {
-     "away": "Leicester",
-     "home": "Dover",
-     "t": "2026-12-05T17:15:00Z"
-    },
-    {
-     "away": "Kidderminster",
-     "home": "Barrow",
-     "t": "2026-12-05T20:00:00Z"
+     "away": "Plymouth",
+     "dateOnly": true,
+     "home": "Crewe",
+     "t": "2026-12-06T12:00:00Z"
     },
     {
      "away": "Blackpool",
@@ -836,7 +830,7 @@
      "t": "2026-12-07T19:30:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "intl": {
    "country": "intl",
@@ -940,12 +934,12 @@
      "label": "Nations League QF · March 2027"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "kbo": {
    "group": "kbo",
    "name": "KBO",
-   "note": "Champions Samsung have lost captain Koo Ja-wook to SSG on a record deal and postseason ace Chris Paddack to Japan's Chiba Lotte Marines; the 2027 season starts in late March.",
+   "note": "Champions Samsung kept ace Won Tae-in on a record four-year deal after losing Koo Ja-wook to SSG and Chris Paddack to Japan's Chiba Lotte Marines; the 2027 season starts in late March.",
    "order": 1,
    "phase": "Offseason · Free agency",
    "results": [
@@ -1065,16 +1059,37 @@
    ],
    "tableTitle": "Standings",
    "upcoming": [],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "kleague1": {
    "country": "kor",
    "group": "soccer",
    "name": "K League 1",
-   "note": "Jeju beat Bucheon 3–0 to finish top of the bottom six, last-placed Gwangju lost 1–0 at Anyang before a promotion-relegation playoff against Seoul E-Land, and Ulsan visit Daejeon on Sunday a point ahead in the race for second.",
+   "note": "Champions FC Seoul drew 1–1 at Gangwon on the final day, Daejeon beat Ulsan 3–1 to finish second, Gangwon edged Jeonbuk for fourth on goals scored, and last-placed Gwangju now face Seoul E-Land in the promotion-relegation playoff.",
    "order": 1,
-   "phase": "Final A/B split · Final round ends Dec. 6",
+   "phase": "Season over · Promotion-relegation playoff Dec. 9 & 12",
    "results": [
+    {
+     "as": 1,
+     "away": "Ulsan HD",
+     "home": "Daejeon",
+     "hs": 3,
+     "t": "2026-12-06T05:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "FC Seoul",
+     "home": "Gangwon",
+     "hs": 1,
+     "t": "2026-12-06T05:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Incheon",
+     "home": "Jeonbuk",
+     "hs": 2,
+     "t": "2026-12-06T05:00:00Z"
+    },
     {
      "as": 0,
      "away": "Bucheon",
@@ -1109,85 +1124,64 @@
      "home": "Ulsan HD",
      "hs": 1,
      "t": "2026-11-29T05:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Gimcheon",
-     "home": "Bucheon",
-     "hs": 1,
-     "t": "2026-11-28T07:30:00Z"
-    },
-    {
-     "as": 4,
-     "away": "Gwangju",
-     "home": "Pohang",
-     "hs": 2,
-     "t": "2026-11-28T07:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Daejeon",
-     "home": "FC Seoul",
-     "hs": 4,
-     "t": "2026-11-28T05:00:00Z"
     }
    ],
    "table": [
     {
-     "d": 7,
+     "d": 8,
      "gd": 34,
-     "gp": 37,
+     "gp": 38,
      "l": 8,
      "pos": 1,
-     "pts": 73,
+     "pts": 74,
      "team": "FC Seoul",
      "w": 22
     },
     {
-     "d": 6,
-     "gd": 5,
-     "gp": 37,
-     "l": 14,
+     "d": 11,
+     "gd": 15,
+     "gp": 38,
+     "l": 11,
      "pos": 2,
+     "pts": 59,
+     "team": "Daejeon",
+     "w": 16
+    },
+    {
+     "d": 6,
+     "gd": 3,
+     "gp": 38,
+     "l": 15,
+     "pos": 3,
      "pts": 57,
      "team": "Ulsan HD",
      "w": 17
     },
     {
-     "d": 11,
-     "gd": 13,
-     "gp": 37,
-     "l": 11,
-     "pos": 3,
-     "pts": 56,
-     "team": "Daejeon",
-     "w": 15
-    },
-    {
-     "d": 15,
+     "d": 16,
      "gd": 11,
-     "gp": 37,
+     "gp": 38,
      "l": 9,
      "pos": 4,
-     "pts": 54,
+     "pts": 55,
      "team": "Gangwon",
      "w": 13
     },
     {
      "d": 13,
-     "gd": 9,
-     "gp": 37,
+     "gd": 10,
+     "gp": 38,
      "l": 11,
      "pos": 5,
-     "pts": 52,
+     "pts": 55,
      "team": "Jeonbuk",
-     "w": 13
+     "w": 14
     },
     {
      "d": 10,
-     "gd": 5,
-     "gp": 37,
-     "l": 13,
+     "gd": 4,
+     "gp": 38,
+     "l": 14,
      "pos": 6,
      "pts": 52,
      "team": "Incheon",
@@ -1195,21 +1189,6 @@
     }
    ],
    "upcoming": [
-    {
-     "away": "Ulsan HD",
-     "home": "Daejeon",
-     "t": "2026-12-06T05:00:00Z"
-    },
-    {
-     "away": "FC Seoul",
-     "home": "Gangwon",
-     "t": "2026-12-06T05:00:00Z"
-    },
-    {
-     "away": "Incheon",
-     "home": "Jeonbuk",
-     "t": "2026-12-06T05:00:00Z"
-    },
     {
      "away": "Gwangju",
      "home": "Seoul E-Land",
@@ -1223,7 +1202,7 @@
      "t": "2026-12-12T05:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "kleague2": {
    "country": "kor",
@@ -1369,16 +1348,44 @@
      "t": "2026-12-12T05:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "laliga": {
    "country": "esp",
    "group": "soccer",
    "name": "La Liga",
-   "note": "Alavés and Espanyol drew 2–2 on Friday, and leaders Barcelona, six points clear of Real Madrid, host Celta Vigo on Saturday.",
+   "note": "Raphinha scored twice to reach 100 Barcelona goals in a 4–1 win over Celta that put the leaders nine points clear before Real Madrid visit Athletic Club on Sunday.",
    "order": 1,
-   "phase": "Matchday 15 this weekend",
+   "phase": "Weekend round through Monday",
    "results": [
+    {
+     "as": 1,
+     "away": "Celta Vigo",
+     "home": "Barcelona",
+     "hs": 4,
+     "t": "2026-12-05T20:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Real Sociedad",
+     "home": "Villarreal",
+     "hs": 3,
+     "t": "2026-12-05T17:30:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Levante",
+     "home": "Rayo Vallecano",
+     "hs": 2,
+     "t": "2026-12-05T15:15:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Deportivo",
+     "home": "Racing Santander",
+     "hs": 1,
+     "t": "2026-12-05T13:00:00Z"
+    },
     {
      "as": 2,
      "away": "Espanyol",
@@ -1399,53 +1406,18 @@
      "home": "Real Sociedad",
      "hs": 0,
      "t": "2026-12-02T18:00:00Z"
-    },
-    {
-     "as": 4,
-     "away": "Sevilla",
-     "home": "Real Sociedad",
-     "hs": 2,
-     "t": "2026-11-29T20:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Villarreal",
-     "home": "Celta Vigo",
-     "hs": 1,
-     "t": "2026-11-29T17:30:00Z"
-    },
-    {
-     "as": 5,
-     "away": "Barcelona",
-     "home": "Deportivo",
-     "hs": 1,
-     "t": "2026-11-29T15:15:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Osasuna",
-     "home": "Valencia",
-     "hs": 1,
-     "t": "2026-11-29T13:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Alavés",
-     "home": "Real Madrid",
-     "hs": 1,
-     "t": "2026-11-28T20:00:00Z"
     }
    ],
    "table": [
     {
      "d": 0,
-     "gd": 41,
-     "gp": 15,
+     "gd": 44,
+     "gp": 16,
      "l": 1,
      "pos": 1,
-     "pts": 42,
+     "pts": 45,
      "team": "Barcelona",
-     "w": 14
+     "w": 15
     },
     {
      "d": 0,
@@ -1489,9 +1461,9 @@
     },
     {
      "d": 1,
-     "gd": -6,
-     "gp": 15,
-     "l": 7,
+     "gd": -8,
+     "gp": 16,
+     "l": 8,
      "pos": 6,
      "pts": 22,
      "team": "Real Sociedad",
@@ -1500,24 +1472,19 @@
    ],
    "upcoming": [
     {
-     "away": "Deportivo",
-     "home": "Racing Santander",
-     "t": "2026-12-05T13:00:00Z"
-    },
-    {
-     "away": "Real Sociedad",
-     "home": "Villarreal",
-     "t": "2026-12-05T17:30:00Z"
-    },
-    {
-     "away": "Celta Vigo",
-     "home": "Barcelona",
-     "t": "2026-12-05T20:00:00Z"
+     "away": "Elche",
+     "home": "Osasuna",
+     "t": "2026-12-06T13:00:00Z"
     },
     {
      "away": "Real Madrid",
      "home": "Athletic Club",
      "t": "2026-12-06T15:15:00Z"
+    },
+    {
+     "away": "Valencia",
+     "home": "Getafe",
+     "t": "2026-12-06T17:30:00Z"
     },
     {
      "away": "Real Betis",
@@ -1530,16 +1497,44 @@
      "t": "2026-12-07T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "ligue1": {
    "country": "fra",
    "group": "soccer",
    "name": "Ligue 1",
-   "note": "Ten-man PSG won 2–0 at Toulouse through a Mark McKenzie own goal and Ferran Torres to go nine points clear, and Marseille host Nice on Sunday.",
+   "note": "Matthis Abline's 89th-minute winner gave Monaco a 2–1 win over Angers and third place, Paris FC were held 0–0 by Le Mans, and Marseille host Nice on Sunday.",
    "order": 1,
    "phase": "Matchday 13 this weekend",
    "results": [
+    {
+     "as": 1,
+     "away": "Angers",
+     "home": "Monaco",
+     "hs": 2,
+     "t": "2026-12-05T19:45:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Le Mans",
+     "home": "Paris FC",
+     "hs": 0,
+     "t": "2026-12-05T19:45:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Le Havre",
+     "home": "Lens",
+     "hs": 0,
+     "t": "2026-12-05T19:45:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Auxerre",
+     "home": "Lille",
+     "hs": 1,
+     "t": "2026-12-05T16:15:00Z"
+    },
     {
      "as": 2,
      "away": "PSG",
@@ -1553,48 +1548,6 @@
      "home": "Lyon",
      "hs": 1,
      "t": "2026-11-29T19:45:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Rennes",
-     "home": "Toulouse",
-     "hs": 3,
-     "t": "2026-11-29T16:15:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Marseille",
-     "home": "Auxerre",
-     "hs": 0,
-     "t": "2026-11-29T14:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "Lorient",
-     "home": "PSG",
-     "hs": 2,
-     "t": "2026-11-28T19:45:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Troyes",
-     "home": "Nice",
-     "hs": 4,
-     "t": "2026-11-28T19:45:00Z"
-    },
-    {
-     "as": 3,
-     "away": "Strasbourg",
-     "home": "Le Havre",
-     "hs": 1,
-     "t": "2026-11-28T19:45:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Lille",
-     "home": "Le Mans",
-     "hs": 2,
-     "t": "2026-11-28T19:45:00Z"
     }
    ],
    "table": [
@@ -1609,21 +1562,41 @@
      "w": 10
     },
     {
-     "d": 2,
+     "d": 3,
      "gd": 10,
-     "gp": 12,
+     "gp": 13,
      "l": 3,
      "pos": 2,
-     "pts": 23,
+     "pts": 24,
      "team": "Paris FC",
      "w": 7
+    },
+    {
+     "d": 5,
+     "gd": 5,
+     "gp": 13,
+     "l": 2,
+     "pos": 3,
+     "pts": 23,
+     "team": "Monaco",
+     "w": 6
+    },
+    {
+     "d": 4,
+     "gd": 5,
+     "gp": 13,
+     "l": 3,
+     "pos": 4,
+     "pts": 22,
+     "team": "Lille",
+     "w": 6
     },
     {
      "d": 0,
      "gd": 9,
      "gp": 12,
      "l": 5,
-     "pos": 3,
+     "pos": 5,
      "pts": 21,
      "team": "Marseille",
      "w": 7
@@ -1633,48 +1606,13 @@
      "gd": 8,
      "gp": 12,
      "l": 3,
-     "pos": 4,
+     "pos": 6,
      "pts": 21,
      "team": "Brest",
-     "w": 6
-    },
-    {
-     "d": 3,
-     "gd": 5,
-     "gp": 12,
-     "l": 3,
-     "pos": 5,
-     "pts": 21,
-     "team": "Lille",
-     "w": 6
-    },
-    {
-     "d": 2,
-     "gd": 5,
-     "gp": 12,
-     "l": 4,
-     "pos": 6,
-     "pts": 20,
-     "team": "Nice",
      "w": 6
     }
    ],
    "upcoming": [
-    {
-     "away": "Auxerre",
-     "home": "Lille",
-     "t": "2026-12-05T16:15:00Z"
-    },
-    {
-     "away": "Le Mans",
-     "home": "Paris FC",
-     "t": "2026-12-05T19:45:00Z"
-    },
-    {
-     "away": "Angers",
-     "home": "Monaco",
-     "t": "2026-12-05T19:45:00Z"
-    },
     {
      "away": "Lyon",
      "home": "Troyes",
@@ -1691,12 +1629,12 @@
      "t": "2026-12-06T19:45:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "mlb": {
    "group": "mlb",
    "name": "MLB",
-   "note": "The owners' lockout, in place since the labor deal expired at 11:59 p.m. ET on Dec. 1, has frozen free agency and trades and wiped out the Dec. 7–9 Winter Meetings, with no new bargaining sessions scheduled.",
+   "note": "The owners' lockout that began after the labor deal expired on Dec. 1 has frozen free agency and trades and wiped out this week's Winter Meetings, with no new bargaining sessions scheduled.",
    "order": 1,
    "phase": "Offseason · Lockout",
    "results": [
@@ -1787,16 +1725,24 @@
     }
    ],
    "upcoming": [],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "mls": {
    "country": "usa",
    "group": "soccer",
    "name": "MLS",
-   "note": "New England host Columbus on Saturday night to open the conference semifinals, while LAFC, beaten by St. Louis in round one, named Wilfried Nancy as head coach.",
+   "note": "Carles Gil's 89th-minute penalty gave New England a 2–1 win over Columbus and a place in the Eastern Conference final against the Charlotte–Cincinnati winner.",
    "order": 1,
-   "phase": "Playoffs: Conference semifinals Dec. 5–6",
+   "phase": "Playoffs: Conference semifinals",
    "results": [
+    {
+     "as": 1,
+     "away": "Columbus",
+     "home": "New England",
+     "hs": 2,
+     "label": "East semifinal",
+     "t": "2026-12-06T00:30:00Z"
+    },
     {
      "as": 1,
      "away": "Houston",
@@ -1852,14 +1798,6 @@
      "hs": 1,
      "label": "Round One G2",
      "t": "2026-11-28T21:30:00Z"
-    },
-    {
-     "as": 2,
-     "away": "San Jose",
-     "home": "Houston",
-     "hs": 3,
-     "label": "Round One G2",
-     "t": "2026-11-28T19:30:00Z"
     }
    ],
    "table": [
@@ -1926,12 +1864,6 @@
    ],
    "upcoming": [
     {
-     "away": "Columbus",
-     "home": "New England",
-     "label": "East semifinal",
-     "t": "2026-12-06T00:30:00Z"
-    },
-    {
      "away": "Cincinnati",
      "home": "Charlotte",
      "label": "East semifinal",
@@ -1950,15 +1882,31 @@
      "t": "2026-12-06T23:30:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "nba": {
    "group": "nba",
    "name": "NBA",
-   "note": "Atlanta and San Antonio reached the NBA Cup semifinals on Friday, and the last two quarterfinals are Celtics at Pistons and Grizzlies at Trail Blazers tonight.",
+   "note": "Boston and Memphis won Saturday's last two NBA Cup quarterfinals, setting up Tuesday's semifinals of Hawks vs. Celtics and Spurs at Grizzlies.",
    "order": 1,
-   "phase": "NBA Cup quarterfinals · Saturday",
+   "phase": "Regular season · NBA Cup semifinals Tuesday",
    "results": [
+    {
+     "as": 102,
+     "away": "Grizzlies",
+     "home": "Trail Blazers",
+     "hs": 88,
+     "label": "NBA Cup quarterfinal",
+     "t": "2026-12-06T03:00:00Z"
+    },
+    {
+     "as": 117,
+     "away": "Celtics",
+     "home": "Pistons",
+     "hs": 103,
+     "label": "NBA Cup quarterfinal",
+     "t": "2026-12-06T00:30:00Z"
+    },
     {
      "as": 129,
      "away": "Spurs",
@@ -1974,27 +1922,6 @@
      "hs": 107,
      "label": "NBA Cup quarterfinal",
      "t": "2026-12-05T00:00:00Z"
-    },
-    {
-     "as": 109,
-     "away": "Jazz",
-     "home": "Trail Blazers",
-     "hs": 118,
-     "t": "2026-12-04T03:00:00Z"
-    },
-    {
-     "as": 116,
-     "away": "Cavaliers",
-     "home": "Bulls",
-     "hs": 104,
-     "t": "2026-12-04T01:00:00Z"
-    },
-    {
-     "as": 121,
-     "away": "Wizards",
-     "home": "Heat",
-     "hs": 125,
-     "t": "2026-12-04T00:30:00Z"
     }
    ],
    "table": [
@@ -2010,13 +1937,13 @@
     },
     {
      "note": "East",
-     "rec": "14-7",
-     "team": "Pistons"
+     "rec": "15-8",
+     "team": "Celtics"
     },
     {
      "note": "East",
      "rec": "14-8",
-     "team": "Celtics"
+     "team": "Hawks"
     },
     {
      "note": "West",
@@ -2040,18 +1967,6 @@
     }
    ],
    "upcoming": [
-    {
-     "away": "Celtics",
-     "home": "Pistons",
-     "label": "NBA Cup quarterfinal",
-     "t": "2026-12-06T00:30:00Z"
-    },
-    {
-     "away": "Grizzlies",
-     "home": "Trail Blazers",
-     "label": "NBA Cup quarterfinal",
-     "t": "2026-12-06T03:00:00Z"
-    },
     {
      "away": "Suns",
      "home": "Rockets",
@@ -2086,14 +2001,34 @@
      "away": "Kings",
      "home": "Nuggets",
      "t": "2026-12-07T02:00:00Z"
+    },
+    {
+     "away": "Heat",
+     "home": "Pacers",
+     "t": "2026-12-08T00:00:00Z"
+    },
+    {
+     "away": "Hornets",
+     "home": "Raptors",
+     "t": "2026-12-08T00:30:00Z"
+    },
+    {
+     "away": "Warriors",
+     "home": "Pelicans",
+     "t": "2026-12-08T01:00:00Z"
+    },
+    {
+     "away": "Nets",
+     "home": "Bulls",
+     "t": "2026-12-08T01:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "nfl": {
    "group": "nfl",
    "name": "NFL",
-   "note": "Kansas City's 17–10 Thursday win at the Rams opened Week 13, and the other 13 games are Sunday and Monday, with Baltimore, Indianapolis, Las Vegas and the Jets on bye.",
+   "note": "Week 13 continues with 11 Sunday afternoon games, Texans at Steelers on Sunday night and Cowboys at Seahawks on Monday night, with Baltimore, Indianapolis, Las Vegas and the Jets on bye.",
    "order": 1,
    "phase": "Week 13 · Sunday",
    "results": [
@@ -2335,7 +2270,7 @@
      "t": "2026-12-08T01:15:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "ucl": {
    "country": "eur",
@@ -2496,7 +2431,7 @@
      "t": "2026-12-09T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "uecl": {
    "country": "eur",
@@ -2657,7 +2592,7 @@
      "t": "2026-12-10T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "uel": {
    "country": "eur",
@@ -2818,23 +2753,27 @@
      "t": "2026-12-10T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   }
  },
  "sportsnews": {
   "home": {
-   "overview": "Victor Wembanyama scored 40 as San Antonio beat Dallas 129–122 in the NBA Cup quarterfinals despite Cooper Flagg's 38, and Atlanta rallied past Philadelphia 107–98 behind Aaron Wiggins' 18 fourth-quarter points. Tonight Boston visits a Detroit team without Cade Cunningham and Jalen Duren, and Memphis visits Portland, with the semifinals Tuesday. In the NFL, Seattle lost Drew Lock for the season, so Sam Darnold starts Monday night against Dallas; Joe Burrow is questionable and Drake Maye is out as New England hosts 10-1 Buffalo. Sunday also brings 49ers–Giants and Texans–Steelers on Sunday night. Baseball's lockout has wiped out next week's Winter Meetings, with no bargaining date set.\n\nBayern beat Paderborn 1–0 to go top of the Bundesliga, and 10-man PSG won 2–0 at Toulouse to move nine points clear in Ligue 1. Chelsea host Liverpool today and Man City visit Brentford before leaders Arsenal head to Tottenham for Sunday's North London derby, while Barcelona face Celta without Lamine Yamal and Schalke host Dortmund. Bradford won 2–0 at Wimborne in the FA Cup, and Sheffield United drew 1–1 with West Ham. Daegu beat Seoul E-Land 2–0 to return to K League 1, and Ulsan visit Daejeon on Sunday with second place at stake. The MLS conference semifinals start tonight. In the KBO, champions Samsung lost Chris Paddack to Japan's Chiba Lotte Marines.",
-   "updatedAt": "2026-12-05T12:00:00Z"
+   "overview": "Boston beat Detroit 117–103 behind Jayson Tatum's 27 and Memphis topped Portland 102–88 with 24 from Cam Spencer, setting Tuesday's NBA Cup semifinals: Atlanta–Boston and San Antonio at Memphis. Stephen Curry is expected back Monday after Golden State went 3–7 without him. NFL Week 13 brings 11 afternoon games, Texans at Steelers tonight and Cowboys at Seahawks on Monday; Justin Herbert has cleared concussion protocol, while Seattle rookie Jadarian Price is out for the season. Baseball's lockout drags on, and the Hall of Fame's Contemporary Era results arrive tonight.\n\nChelsea beat Liverpool 3–0, Man City drew 1–1 at Brentford, and Man United won 3–1 over Coventry after protests delayed kickoff, before leaders Arsenal visit Tottenham today. Barcelona routed Celta 4–1 to go nine clear, Leverkusen's Patrik Schick hit a hat trick against Gladbach to sit a point behind Bayern, and PSG lead Ligue 1 by eight; Athletic–Real Madrid, Schalke–Dortmund and Marseille–Nice follow. Wolves top the Championship on goal difference, and New England reached the MLS East final. FC Seoul's K League 1 season ended 1–1 at Gangwon as Daejeon took second. In the KBO, champions Samsung re-signed ace Won Tae-in to a four-year, 19.5 billion won deal.",
+   "updatedAt": "2026-12-06T12:10:00Z"
   },
   "kbo": {
    "brief": [
-    "Samsung's postseason ace Chris Paddack is leaving for Japan's Chiba Lotte Marines, reportedly for about $2.5 million, after going 7-3 with a 2.95 ERA in 13 starts and closing out the Korean Series with four perfect innings in Game 5.",
-    "With Koo Ja-wook gone to SSG on an eight-year, 30.8 billion won deal that tops Roh Si-hwan's KBO record, attention turns to whether Samsung can keep free-agent ace Won Tae-in, who has drawn interest from NC.",
-    "Koo's deal includes a 15 billion won guaranteed signing bonus, and the free-agent market had been quiet for more than 10 days before he signed.",
-    "Lotte re-signed Japanese reliever Shota Iimura as their Asian quota player for $200,000 after he posted six saves, eight holds and a 6.11 ERA in his first KBO season.",
-    "KT signed Australian pitcher Lewis Thorpe as their Asian quota player, days after re-signing Sam Hilliard and Davis Daniel."
+    "Samsung re-signed free-agent ace Won Tae-in on Sunday to a four-year, 19.5 billion won (about $14.8 million) deal, the highest average annual value in KBO free-agency history.",
+    "The contract includes a 10 billion won signing bonus, salaries of 3 billion won in 2027, 2 billion won in each of 2028 and 2029 and 1 billion won in 2030, plus up to 1.5 billion won in incentives.",
+    "Won, 26, a Daegu native who has played only for Samsung, is 75-59 with a 3.86 ERA in 213 games and started the Lions' title-clinching Korean Series Game 5; NC had also pursued him.",
+    "The signing keeps a pillar of the champions' rotation after they lost Korean Series MVP Koo Ja-wook to SSG and Chris Paddack to Japan's Chiba Lotte Marines."
    ],
    "headlines": [
+    {
+     "source": "Korea Herald",
+     "title": "Lions retain free agent pitcher Won Tae-in on record-setting deal",
+     "url": "https://www.koreaherald.com/article/10960454"
+    },
     {
      "source": "Korea JoongAng Daily",
      "title": "Paddack leaves Lions to join Japanese club",
@@ -2851,301 +2790,386 @@
      "url": "https://www.koreajoongangdaily.com/sports/giants-bring-back-japanese-hurler-shota-iimura-as-asian-quota-player/13007644"
     },
     {
-     "source": "Korea JoongAng Daily",
-     "title": "KT Wiz sign Australian hurler Lewis Thorpe as Asian quota player",
-     "url": "https://www.koreajoongangdaily.com/sports/kt-wiz-sign-australian-hurler-lewis-thorpe-as-asian-quota-player/13004529"
-    },
-    {
-     "source": "Korea Times",
-     "title": "Korean Series MVP Koo Ja-wook signs record-breaking contract with Landers",
-     "url": "https://www.koreatimes.co.kr/sports/20261203/korean-series-mvp-koo-ja-wook-signs-record-breaking-contract-with-landers"
-    },
-    {
      "source": "Korea Herald",
      "title": "Wiz re-sign outfielder Hilliard, pitcher Daniel",
      "url": "https://www.koreaherald.com/article/10959162"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "mlb": {
    "brief": [
-    "The lockout has wiped out the major-league Winter Meetings, set for Dec. 7–9 in San Diego, and put the Rule 5 draft on hold indefinitely, while the minor-league meetings go ahead on a limited scale.",
-    "The Cubs canceled their 2027 Cubs Convention, set for Jan. 15–17, saying they could not hold it without current players.",
-    "President Trump said MLB has asked him to get involved and that he will at the right point if it helps, but that for a while the sides will have to fight it out.",
-    "No date has been set for the next bargaining session, and the union says it is financially prepared for a long stoppage as it opposes the owners' push for a salary cap.",
-    "The Hall of Fame still plans to announce the results of its Contemporary Baseball Era non-player ballot on Sunday."
+    "The Hall of Fame's Contemporary Baseball Era committee announces its vote tonight at 8 p.m. on MLB Network, with managers Bruce Bochy, Dusty Baker, Lou Piniella and Joe Maddon among eight candidates needing 12 of 16 votes.",
+    "The players' union board unanimously approved lockout stipends totaling $225,000 for players who opt in, with payments starting in January, according to ESPN.",
+    "The international signing period set to open Jan. 15 will be postponed until a new labor deal is reached, according to The Boston Globe.",
+    "Commissioner Rob Manfred said it would be a terrible miscalculation to think owners will drop their salary-cap demand over TV deals, while the union calls a cap a non-starter.",
+    "Both sides have built war chests, with the union reporting about $415 million in reserves and owners reportedly holding about $2.25 billion."
    ],
    "headlines": [
     {
      "source": "Yahoo Sports",
-     "title": "MLB Lockout Wipes Out Fanfests, Major-League Winter Meetings",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-wipes-fanfests-major-170158590.html"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "President Trump says he would get involved in MLB lockout talks if it helps: 'Sometimes you have to let people fight'",
-     "url": "https://sports.yahoo.com/mlb/article/president-trump-says-he-would-get-involved-in-mlb-lockout-talks-if-it-helps-sometimes-you-have-to-let-people-fight-163144235.html"
+     "title": "Baseball Hall of Fame: Dusty Baker and Bruce Bochy should be voted in today",
+     "url": "https://sports.yahoo.com/mlb/articles/baseball-hall-fame-dusty-baker-110616751.html"
     },
     {
      "source": "CBS Sports",
-     "title": "When will MLB owners lift the lockout? Predicting the date of Opening Day 2027",
-     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-opening-day-2027-predictions/"
+     "title": "Baseball Hall of Fame: Breaking down the cases for all eight candidates on the contemporary ballot",
+     "url": "https://www.cbssports.com/mlb/news/baseball-hall-of-fame-contemporary-ballot-prediction-bochy-baker-sabean-maddon-piniella-anderson-turner-white/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "MLB players are prepared to keep the lockout going for longer than you think",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-players-prepared-keep-lockout-174601112.html"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "Cubs Convention canceled due to MLB lockout",
-     "url": "https://sports.yahoo.com/mlb/articles/cubs-convention-canceled-due-mlb-174600411.html"
+     "title": "MLB players union preparing for possibility of no baseball through 2028",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-players-union-preparing-possibility-112011755.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Grading every MLB team's pre-lockout offseason: Mets get an easy A; Yankees, Cubs haven't done enough (yet)",
-     "url": "https://www.cbssports.com/mlb/news/mlb-2026-offseason-grades-lockout/"
+     "title": "Rob Manfred: 'Terrible miscalculation' to believe MLB owners will back off salary cap demand over TV deals",
+     "url": "https://www.cbssports.com/mlb/news/mlb-lockout-rob-manfred-salary-cap-tv-deals/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "MLB Lockout: Players to Get $225K if Games Are Canceled",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-players-225k-games-191448110.html"
+     "title": "MLB lockout notes: CBA negotiations soon(?), war chest planning",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-notes-cba-negotiations-130300477.html"
     },
     {
      "source": "Yahoo Sports",
-     "title": "MLBPA issues statement + Skubal's odd situation and outfit",
-     "url": "https://sports.yahoo.com/mlb/article/mlbpa-issues-statement--skubals-odd-situation-and-outfit-173357512.html"
+     "title": "Donald Trump threatens MLB lockout intervention",
+     "url": "https://sports.yahoo.com/mlb/articles/donald-trump-threatens-mlb-lockout-150300814.html"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "MLB CBA negotiations timeline: League locks out players after failing to reach a deal",
+     "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "As MLB lockout continues, effort to bring a team to Raleigh moves forward",
-     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-continues-effort-bring-012109779.html"
+     "title": "Without A Salary Cap, MLB Could Add Competitive Balance With Its Own Plan",
+     "url": "https://sports.yahoo.com/mlb/articles/without-salary-cap-mlb-could-010800268.html"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Strike or lockout? Explaining the language of MLB's labor stoppage and why it matters",
+     "url": "https://www.cbssports.com/mlb/news/mlb-strike-lockout-labor-stoppage/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Photos: Cubs and White Sox ballparks sit empty amid MLB lockout",
-     "url": "https://sports.yahoo.com/mlb/articles/photos-cubs-white-sox-ballparks-151500522.html"
+     "title": "What the MLB Lockout Means for Detroit Tigers Fans",
+     "url": "https://sports.yahoo.com/mlb/articles/mlb-lockout-means-detroit-tigers-040802581.html"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "nba": {
    "brief": [
-    "Atlanta rallied from 13 down to beat Philadelphia 107–98 in the NBA Cup quarterfinals, as Aaron Wiggins scored all 18 of his points in the fourth quarter and Jalen Johnson had 23, spoiling LeBron James' season-high 28.",
-    "Victor Wembanyama scored 40 points and Dylan Harper added 31 as San Antonio beat Dallas 129–122 to reach the semifinals, despite Cooper Flagg's 38 points and a career-high 32 from Daniel Gafford.",
-    "De'Aaron Fox had a triple-double for the Spurs with 19 points, 13 assists and 10 rebounds.",
-    "The quarterfinals finish tonight with Celtics at Pistons (7:30 p.m. ET), with Detroit listing Cade Cunningham and Jalen Duren as out, and Grizzlies at Trail Blazers (10 p.m. ET).",
-    "In Tuesday's semifinals, Atlanta faces the Celtics–Pistons winner and San Antonio faces the Grizzlies–Trail Blazers winner."
+    "Boston rallied from a 59–51 halftime deficit to beat Detroit 117–103 and reach its first NBA Cup semifinal, with Jayson Tatum scoring 27 and Payton Pritchard 23 off the bench.",
+    "Detroit played without Cade Cunningham and Jalen Duren, and Ausar Thompson had a triple-double of 18 points, 13 rebounds and 10 assists in the loss.",
+    "Cam Spencer hit five 3-pointers in a 24-point night as Memphis beat Portland 102–88, outrebounding the Blazers 59–48 despite 26 points from former Grizzly Ja Morant.",
+    "Tuesday's semifinals are set: Atlanta faces Boston, and Memphis hosts San Antonio, with the final on Dec. 11.",
+    "Stephen Curry, out since Nov. 11 with an oblique tear, is expected to return Monday at New Orleans after Golden State went 3–7 without him.",
+    "Sunday's seven-game slate includes Lakers at Thunder and Clippers at Timberwolves (7 p.m. ET), with the Knicks' Jordan Clarkson ruled out against Washington."
    ],
    "headlines": [
     {
      "source": "Yahoo Sports",
-     "title": "Hawks beat 76ers 107-98 to reach NBA Cup semis",
-     "url": "https://sports.yahoo.com/nba/articles/hawks-beat-76ers-107-98-061106506.html"
+     "title": "Celtics rally to knock Pistons out of NBA Cup",
+     "url": "https://sports.yahoo.com/nba/articles/celtics-rally-knock-pistons-nba-034104066.html"
     },
     {
      "source": "CBS Sports",
-     "title": "NBA Cup Winners and Losers: 76ers' perfect clutch record is dead; LeBron James' hot streak is alive and well",
-     "url": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/"
+     "title": "Grizzlies top Trail Blazers to reach NBA Cup semifinals",
+     "url": "https://www.cbssports.com/nba/news/grizzlies-top-trail-blazers-to-reach-nba-cup-semifinals/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Spurs advance to NBA Cup Semifinals with thrilling win over Mavericks",
-     "url": "https://sports.yahoo.com/nba/articles/spurs-advance-nba-cup-semifinals-063808853.html"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "76ers' Joel Embiid admits he 'didn't want to be around basketball' as he endured injuries in recent seasons",
-     "url": "https://www.cbssports.com/nba/news/76ers-joel-embiid-knee-injuries-lebron-james-tyrese-maxey/"
+     "title": "Grizzlies beat Trail Blazers 102-88 in NBA Cup to set up home semifinal against Spurs",
+     "url": "https://sports.yahoo.com/nba/articles/grizzlies-beat-trail-blazers-102-053122572.html"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Latest NBA intel after Dejounte Murray-Jalen Green trade, Doug Christie firing as crucial December 15 date approaches",
-     "url": "https://sports.yahoo.com/nba/articles/latest-nba-intel-dejounte-murray-190620972.html"
+     "title": "4 takeaways as Celtics beat Pistons, advance to NBA Cup semifinals for 1st time",
+     "url": "https://sports.yahoo.com/nba/articles/4-takeaways-celtics-beat-pistons-031102132.html"
     },
     {
      "source": "CBS Sports",
-     "title": "NBA quarter-mark grades for every West team: Spurs, Lakers cruising along; Thunder decimated by injuries",
-     "url": "https://www.cbssports.com/nba/news/nba-quarter-mark-grades-western-conference/"
+     "title": "Stephen Curry expected to return Monday: Warriors' struggles during his absence show how much they need him",
+     "url": "https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Celtics vs. Pistons Injury Report: 3 Players Ruled Out",
-     "url": "https://sports.yahoo.com/nba/articles/celtics-vs-pistons-injury-report-225650822.html"
+     "title": "Celtics star Jayson Tatum breaks historic tie with Paul Pierce, Bob Cousy in win over Pistons",
+     "url": "https://sports.yahoo.com/nba/articles/celtics-star-jayson-tatum-breaks-053156048.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Klay Thompson passes Ray Allen on NBA 3-point list, strengthening case as second greatest shooter in history",
-     "url": "https://www.cbssports.com/nba/news/klay-thompson-nba-3-point-list-second-greatest-shooter-ray-allen/"
+     "title": "Hawks rally past 76ers to reach NBA Cup semifinals",
+     "url": "https://www.cbssports.com/nba/news/hawks-rally-past-76ers-to-reach-nba-cup-semifinals/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Victor Wembanyama's 40 points lift Spurs into NBA Cup semifinals",
+     "url": "https://www.cbssports.com/nba/news/victor-wembanyamas-40-points-lift-spurs-into-nba-cup-semifinals/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "NBA Cup prize money: Which players have the most to gain?",
-     "url": "https://sports.yahoo.com/nba/articles/nba-cup-prize-money-players-182231123.html"
+     "title": "Jrue Holiday ruled out for NBA Cup quarterfinals",
+     "url": "https://sports.yahoo.com/nba/articles/jrue-holiday-ruled-nba-cup-214459825.html"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "Wizards vs. Knicks Injury Report: 4 Players Ruled Out",
+     "url": "https://sports.yahoo.com/nba/articles/wizards-vs-knicks-injury-report-221001914.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Kings coaching candidates: Tom Thibodeau among options for Sacramento after firing of Doug Christie",
-     "url": "https://www.cbssports.com/nba/news/sacramento-kings-coaching-candidates-tom-thibodeau-doug-christie/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "What's gotten into the Bucks? How Milwaukee knocked off three NBA title favorites after miserable 2-18 start",
-     "url": "https://www.cbssports.com/nba/news/bucks-winning-streak-spurs-knicks-thunder-kelel-ware-tyler-herro/"
+     "title": "NBA quarter-mark grades for every East team: Celtics out the gate strong; reigning champ Knicks show weakness",
+     "url": "https://www.cbssports.com/nba/news/nba-quarter-mark-grades-eastern-conference/"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "nfl": {
    "brief": [
-    "Seattle's Drew Lock is out for the season and will have elbow surgery, so Sam Darnold starts Monday night against the Cowboys.",
-    "49ers QB Brock Purdy is questionable for Sunday at the Giants for personal reasons, with his wife expecting their second child, and backup Mac Jones is questionable with an ankle injury, while Deebo Samuel is out.",
-    "Joe Burrow (ankle) is questionable for Cincinnati at Cleveland after leaving Friday's practice early, while New England's Drake Maye (fibula) is ruled out against Buffalo.",
-    "The NFL and NFLPA announced an independent medical review of how Eagles QB Jalen Hurts' blood clot was diagnosed and treated.",
-    "Illinois lawmakers passed a stadium bill that could keep the Bears in the state, and it now goes to Gov. J.B. Pritzker.",
-    "Sunday's Week 13 slate includes Bills at Patriots (4:25 p.m. ET) and Texans at Steelers on Sunday Night Football."
+    "49ers QB Brock Purdy reached New Jersey on a late flight after his wife's due date kept him home, and he is no longer questionable and expected to start at the Giants.",
+    "Chargers QB Justin Herbert reportedly cleared concussion protocol and will start at Tampa Bay, and Packers WR Christian Watson is also cleared to play at New Orleans.",
+    "Seahawks rookie RB Jadarian Price tore his ACL in practice and is out for the season, adding to Seattle's losses before Monday night's game against Dallas.",
+    "The NFL fined Saints QB Tyler Shough $50,000 for taking a knee to delay a game while injured, a fine NFLPA executive director JC Tretter objected to.",
+    "Cincinnati elevated QB Sean Clifford from the practice squad and downgraded LB Demetrius Knight Jr. to out ahead of its game at Cleveland.",
+    "Sunday's slate includes Jaguars at Bears, Bills at Patriots (4:25 p.m. ET) with Romeo Doubs expected back for New England, and Texans at Steelers on Sunday Night Football."
    ],
    "headlines": [
     {
      "source": "CBS Sports",
-     "title": "Drew Lock is out for the season, giving Sam Darnold a crucial Seahawks opportunity",
-     "url": "https://www.cbssports.com/nfl/news/drew-lock-injury-out-for-season-sam-darnold-seahawks-qb/"
+     "title": "Is Brock Purdy playing vs. Giants: 49ers QB doesn't travel with team due to personal reasons",
+     "url": "https://www.cbssports.com/nfl/news/is-brock-purdy-playing-vs-giants-49ers-qb-game-status-update/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "49ers QB Brock Purdy ruled questionable for Sunday due to 'personal reasons' with wife expecting second child",
-     "url": "https://sports.yahoo.com/nfl/article/49ers-qb-brock-purdy-ruled-questionable-for-sunday-due-to-personal-reasons-with-wife-expecting-second-child-001505186.html"
+     "title": "Dueling reports leave 49ers biggest Week 13 question unanswered",
+     "url": "https://sports.yahoo.com/nfl/articles/dueling-reports-leave-49ers-biggest-210842954.html"
     },
     {
      "source": "CBS Sports",
-     "title": "NFLPA and NFL announce independent review of Jalen Hurts' blood clot diagnosis and treatment",
-     "url": "https://www.cbssports.com/nfl/news/nflpa-and-nfl-announce-independent-review-jalen-hurts-blood-clot-diagnosis-treatment/"
+     "title": "Seahawks RB Jadarian Price suffers season-ending injury in practice, per report",
+     "url": "https://www.cbssports.com/nfl/news/seahawks-rb-jadarian-price-suffers-season-ending-injury-update/"
     },
     {
      "source": "CBS Sports",
-     "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
-     "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Joe Burrow injury update: QB left practice early, but Bengals still 'feel good' about his chances of playing",
-     "url": "https://www.cbssports.com/nfl/news/joe-burrow-injury-update-qb-left-practice-early-bengals-feel-good-chances-playing/"
+     "title": "NFL fines Saints QB Tyler Shough for delaying game after he suffered injury vs. Bengals",
+     "url": "https://www.cbssports.com/nfl/news/nfl-fines-saints-qb-tyler-shough-delaying-game-injury-bengals/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Chiefs, with Kenneth Walker III back, do just enough to get past punchless Rams",
-     "url": "https://sports.yahoo.com/nfl/live/chiefs-rams-score-live-updates-inactives-highlights-stats-where-to-watch-week-13-thursday-night-football-235524892.html"
+     "title": "Bengals elevate quarterback from practice squad to active roster",
+     "url": "https://sports.yahoo.com/nfl/articles/bengals-elevate-quarterback-practice-squad-024711685.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Illinois lawmakers pass stadium bill that could keep Bears in-state amid plans for Indiana move",
-     "url": "https://www.cbssports.com/nfl/news/illinois-lawmakers-pass-bill-bears-to-stay-in-the-state-scrap-indiana-move/"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "NFL news, live updates: NFL, NFLPA launch investigation into handling of Jalen Hurts' blood clots; Drew Lock to undergo season-ending surgery",
-     "url": "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-13-163138734.html"
+     "title": "Most important Week 13 NFL matchups for playoff picture: Texans face another must-win, Rams in big spot",
+     "url": "https://www.cbssports.com/nfl/news/important-week-13-nfl-matchups-playoff-picture-texans-rams/"
     },
     {
      "source": "CBS Sports",
-     "title": "Kyler Murray breaks silence on Vikings' trade for Kirk Cousins",
-     "url": "https://www.cbssports.com/nfl/news/kyler-murray-breaks-silence-vikings-trade-kirk-cousins/"
+     "title": "Steelers vs. Texans: Predicting which team will win pivotal AFC showdown with playoffs looming",
+     "url": "https://www.cbssports.com/nfl/news/steelers-vs-texans-preview-how-to-watch-odds-prediction/"
     },
     {
      "source": "CBS Sports",
-     "title": "DK Metcalf gives blunt response when asked about Steelers QB Mason Rudolph",
-     "url": "https://www.cbssports.com/nfl/news/steelers-starting-qb-dk-metcalf-mason-rudolph-aaron-rodgers/"
+     "title": "Patriots vs. Bills: How to watch AFC East matchup as Buffalo looks to even the score",
+     "url": "https://www.cbssports.com/nfl/news/patriots-vs-bills-how-to-watch-odds-spread-prediction-preview/"
     },
     {
      "source": "CBS Sports",
-     "title": "With record turnover across the NFL, the backup quarterback has never been more important",
-     "url": "https://www.cbssports.com/nfl/news/with-record-turnover-across-nfl-backup-quarterback-never-more-important/"
+     "title": "NFL teams have reportedly expressed interest in Bill Belichick: Where former Pats HC could land",
+     "url": "https://www.cbssports.com/nfl/news/nfl-teams-have-expressed-interest-bill-belichick-landing-spots-cowboys-jets-titans/"
     },
     {
      "source": "CBS Sports",
-     "title": "Broncos OC delivers stern message to Bo Nix after not chasing down Jalen Ramsey on pick-six",
-     "url": "https://www.cbssports.com/nfl/news/broncos-oc-bo-nix-pick-six/"
+     "title": "Prisco's Week 13 NFL picks: Bears edge Jaguars in thriller, Commanders win close one vs. Titans",
+     "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Myles Garrett injury: Rams star pass rusher exits loss vs. Chiefs early with hamstring injuries",
+     "url": "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/"
     }
    ],
-   "updatedAt": "2026-12-05T11:30:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   },
   "soccer": {
    "brief": [
-    "Bayern beat Paderborn 1–0 on Friday to go two points clear of Dortmund atop the Bundesliga, while ten-man PSG won 2–0 at Toulouse to move nine points clear in Ligue 1.",
-    "Chelsea host Liverpool in Saturday's early Premier League game without João Pedro, Reece James and Maxence Lacroix, while Liverpool are missing Hugo Ekitike, Cody Gakpo and Ryan Gravenberch; Man United face Coventry and Man City visit Brentford later.",
-    "Arsenal, held 1–1 at Brentford for a fourth straight draw, visit Tottenham in Sunday's North London derby with William Saliba back from a long back injury but Martín Zubimendi still out with a hamstring problem.",
-    "League leaders Barcelona host Celta on Saturday without Lamine Yamal, and Champions League matchday 6 follows on Tuesday and Wednesday with Barcelona–Man City and Arsenal–Real Madrid.",
-    "Bradford City opened the FA Cup second round by beating seventh-tier Wimborne Town 2–0, and ten-man Sheffield United held West Ham 1–1 in the Championship.",
-    "Daegu beat Seoul E-Land 2–0 to win promotion back to K League 1 after one season, and E-Land now meet last-placed Gwangju in a two-legged promotion-relegation playoff on Dec. 9 and 12.",
-    "LAFC named Wilfried Nancy head coach, and the MLS conference semifinals start Saturday night with New England hosting Columbus."
+    "Chelsea beat ten-man Liverpool 3–0 at Stamford Bridge, with Moisés Caicedo, Emmanuel Emegha and Estêvão scoring after Bradley Barcola was sent off for a second yellow card.",
+    "Man City were held 1–1 at Brentford after Erling Haaland's penalty, so leaders Arsenal can go six points clear by winning Sunday's North London derby at Tottenham (16:30 UTC).",
+    "Matheus Cunha scored twice as Man United beat Coventry 3–1 for Mauricio Pochettino's first win, after fans blocking the team bus delayed kickoff by more than 90 minutes.",
+    "Raphinha scored twice to reach 100 Barcelona goals in a 4–1 win over Celta that moved the leaders nine points clear, and Real Madrid visit Athletic Club on Sunday.",
+    "Patrik Schick's hat-trick lifted Leverkusen past Gladbach 3–1 and into second in the Bundesliga, Mainz won 3–1 at Leipzig, and Dortmund visit Schalke in Sunday's Revierderby.",
+    "Wolves beat Southampton 4–1 to top the Championship on goal difference from West Brom and Stoke, all on 38 points, while Leicester won 5–0 at Dover in the FA Cup second round.",
+    "Carles Gil's 89th-minute penalty sent New England past Columbus 2–1 into the MLS Eastern Conference final, with three more conference semifinals on Sunday."
    ],
    "headlines": [
     {
      "source": "Yahoo Sports",
-     "title": "Chelsea vs. Liverpool, Premier League: Preview, team news, how to watch",
-     "url": "https://sports.yahoo.com/soccer/articles/chelsea-vs-liverpool-premier-league-010537162.html"
+     "title": "Chelsea punish Liverpool after Bradley Barcola's red card",
+     "url": "https://sports.yahoo.com/soccer/articles/chelsea-x-liverpool-highlights-summary-124700887.html"
+    },
+    {
+     "source": "GOAL",
+     "title": "'Not smart!' - Iraola rips into Barcola after Chelsea red",
+     "url": "https://www.goal.com/en-us/news/andoni-iraola-criticises-bradley-barcola-red-card-liverpool-chelsea/blt6d5e9366590d010d"
     },
     {
      "source": "CBS Sports",
-     "title": "Wilfried Nancy joins LAFC as head coach in return to MLS",
-     "url": "https://www.cbssports.com/soccer/news/wilfried-nancy-joins-lafc-as-head-coach-in-return-to-mls/"
+     "title": "Pochettino nabs first Man U win after training ground protest delays match",
+     "url": "https://www.cbssports.com/soccer/news/mauricio-pochettino-earns-first-manchester-united-win-after-fan-protest-training-ground/"
+    },
+    {
+     "source": "GOAL",
+     "title": "'I don't blame them' - Glazer responds to Man Utd protests",
+     "url": "https://www.goal.com/en-us/news/avram-glazer-man-utd-fan-protests-police-officers-injured-coventry/blt1f9ff91e39bc51ba"
+    },
+    {
+     "source": "GOAL",
+     "title": "Maresca brushes off Arsenal comparisons after draw",
+     "url": "https://www.goal.com/en-us/news/arsenal-enzo-maresca-man-city-five-month-project-after-brentford/bltc39d91c19051ddac"
+    },
+    {
+     "source": "GOAL",
+     "title": "Arteta demands ruthless Arsenal edge in derby",
+     "url": "https://www.goal.com/en-us/news/mikel-arteta-arsenal-tottenham-north-london-derby-title-race/blt52274ef70cd84400"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Arteta on Saliba return, Dowman future and Spurs",
-     "url": "https://sports.yahoo.com/soccer/articles/arteta-saliba-return-dowman-future-163015978.html"
+     "title": "Barcelona win over Celta Vigo as Inter Milan draw at Frosinone",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-win-over-celta-vigo-231830538.html"
     },
     {
      "source": "GOAL",
-     "title": "Pochettino urges Man Utd unity for Coventry clash",
-     "url": "https://www.goal.com/en-us/news/mauricio-pochettino-man-utd-fans-coventry-city/bltda1979bd63aaeb0c"
+     "title": "Flick hails Raphinha after 100th Barca goal",
+     "url": "https://www.goal.com/en-us/news/hansi-flick-barcelona-captain-raphinha-100-goal-milestone-celta-vigo/blt0a7d7e99a22cb336"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "Columbus Crew season ends in Foxboro as Revolution win on late penalty kick",
+     "url": "https://sports.yahoo.com/soccer/articles/live-updates-crew-faces-england-000002011.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Arsenal heavily featured in FIFPRO player workload report ahead of North London Derby against Tottenham",
-     "url": "https://www.cbssports.com/soccer/news/arsenal-fifpro-player-workload-report-north-london-derby-tottenham/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Frosinone's rise explained: Newly promoted club exceeding expectations ahead of Saturday's showdown with Inter",
-     "url": "https://www.cbssports.com/soccer/news/frosinones-rise-explained-newly-promoted-club-exceeding-expectations-ahead-of-saturdays-showdown-with-inter/"
+     "title": "MLS conference semifinals preview: Potential chaos awaits",
+     "url": "https://www.cbssports.com/soccer/news/mls-conference-semifinals-preview-intrigue-all-around-with-top-seeds-tumbling/"
     },
     {
      "source": "GOAL",
-     "title": "Three European giants eye Man City keeper Donnarumma for 2027",
-     "url": "https://www.goal.com/en-us/news/three-european-giants-alert-man-city-gianluigi-donnarumma-enzo-maresca-ffp-2027/blt65a54824ed45204e"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Emma Hayes, USWNT insist team is 'in development' before Concacaf W Championship third-place match",
-     "url": "https://www.cbssports.com/soccer/news/emma-hayes-uswnt-insist-team-is-in-development-before-concacaf-w-championship-third-place-match/"
+     "title": "Matarazzo REJECTS USMNT approach to stay at Sociedad",
+     "url": "https://www.goal.com/en-us/news/pellegrino-matarazzo-rejects-usmnt-approach-to-stay-at-real-sociedad/bltd71390431a9f4daf"
     },
     {
      "source": "GOAL",
-     "title": "Gasperini defends Roma rotation after Bologna defeat",
-     "url": "https://www.goal.com/en-us/news/gian-piero-gasperini-roma-rotation-policy-bologna-serie-a/blt2ae51983472396a6"
-    },
-    {
-     "source": "GOAL",
-     "title": "Ronaldo taking 1,000-goal chase 'step by step' after Al-Nassr win",
-     "url": "https://www.goal.com/en-us/news/cristiano-ronaldo-1-000-goal-al-nassr-saudi-pro-league/blt59d7954c4feb5741"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "MLS to replace conferences with five divisions, shrink playoff field in 2027-2028 season",
-     "url": "https://www.cbssports.com/soccer/news/mls-replace-conferences-five-divisions-shrink-playoff-field-in-2027-2028-season/"
-    },
-    {
-     "source": "GOAL",
-     "title": "Ethan Mbappe shrugs off Kylian comparisons and copies Olise",
-     "url": "https://www.goal.com/en-us/news/ethan-mbappe-kylian-mbappe-michael-olise-lille/blt94eb3d766b89f168"
+     "title": "Foden faces uncertain future as Maresca warns of Man City exodus",
+     "url": "https://www.goal.com/en-us/news/phil-foden-man-city-future-enzo-maresca-enzo-fernandez/bltd90f320622a3e0c5"
     }
    ],
-   "updatedAt": "2026-12-05T11:45:00Z"
+   "updatedAt": "2026-12-06T11:30:00Z"
   }
  },
  "articles": [
+  {
+   "id": "pbs-860cd83028ab",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T20:46:34Z",
+   "source": "pbs",
+   "summary": "LULAC says a 48-year-old man shot by ICE agents after they stopped his work crew in San Antonio is in critical but stable condition.",
+   "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+   "url": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says"
+  },
+  {
+   "id": "pbs-3f80163dc865",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T18:22:37Z",
+   "source": "pbs",
+   "summary": "Luigi Mangione apologized for killing UnitedHealthcare CEO Brian Thompson ahead of his federal sentencing later this month, rejecting the idea that he is a hero.",
+   "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
+   "url": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo"
+  },
+  {
+   "id": "pbs-58ed79035faa",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T17:13:08Z",
+   "source": "pbs",
+   "summary": "Days after Orange County dropped John Wayne's name from its airport over his past racist remarks, Trump renamed a California national forest after the actor.",
+   "title": "Trump renames California national forest after John Wayne days after airport removal",
+   "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal"
+  },
+  {
+   "id": "pbs-e682baafdfaa",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T17:03:49Z",
+   "source": "pbs",
+   "summary": "At the Doha Forum, Iran's foreign minister called the war with the U.S. dangerous, and Qatar said mediation efforts face many challenges.",
+   "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
+   "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
+  },
+  {
+   "id": "pbs-7905f5911ff9",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T16:49:09Z",
+   "source": "pbs",
+   "summary": "A federal judge in Boston vacated a policy requiring lawfully admitted refugees awaiting green cards to return to custody, granting class certification to the plaintiffs.",
+   "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+   "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally"
+  },
+  {
+   "id": "pbs-b25d9fab592a",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T16:07:12Z",
+   "source": "pbs",
+   "summary": "A 42-year-old Chinese immigrant chef died after being beaten on a New York City subway train and platform; three teens, including a 12-year-old, are charged.",
+   "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
+   "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged"
+  },
+  {
+   "id": "pbs-b3ec9a77144b",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T15:52:19Z",
+   "source": "pbs",
+   "summary": "The military executed Nidal Hasan by firing squad at Fort Hood for the 2009 shooting that killed 13, the first U.S. military execution since 1961.",
+   "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+   "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
+  },
+  {
+   "id": "pbs-3c59a4efb9fb",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T15:42:04Z",
+   "source": "pbs",
+   "summary": "House committees said Nvidia CEO Jensen Huang answered \"I do not recall\" or \"I don't know\" more than 200 times in a closed-door interview.",
+   "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+   "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview"
+  },
+  {
+   "id": "pbs-a9910c136bed",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T15:29:06Z",
+   "source": "pbs",
+   "summary": "Trump named UN Ambassador Mike Waltz White House press secretary starting Jan. 1, filling a role largely vacant since Karoline Leavitt left in August.",
+   "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+   "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+  },
+  {
+   "id": "npr-e5301f35c1ad",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T12:39:58Z",
+   "source": "npr",
+   "summary": "A Manatee County commissioner explains how a Florida amendment reducing property tax revenue affects local government budgets.",
+   "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets"
+  },
+  {
+   "id": "npr-86a1855f68b8",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T12:00:00Z",
+   "source": "npr",
+   "summary": "A Zimbabwean writer cleared of claims that award-winning work was AI-generated has sparked debate about racial bias, AI detectors and what counts as human writing.",
+   "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
+  },
   {
    "id": "time-980cce570c19",
    "added": "2026-12-05T12:00:00Z",
@@ -3154,6 +3178,69 @@
    "summary": "Gun-sale estimates have risen for months while gun deaths fell 5% in 2025, though firearm suicides rose for a sixth straight year.",
    "title": "Americans Are Buying More Guns. Gun Violence Is Falling. What's Going On?",
    "url": "https://time.com/article/2026/12/05/americans-are-buying-more-guns-gun-violence-is-falling-what-s-going-on-/"
+  },
+  {
+   "id": "time-b862d7dee591",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T12:00:00Z",
+   "source": "time",
+   "summary": "President Trump has chosen UN Ambassador Michael Waltz to serve as the next White House press secretary.",
+   "title": "Trump Names Michael Waltz as Next White House Press Secretary",
+   "url": "https://time.com/article/2026/12/05/trump-names-michael-waltz-as-next-white-house-press-secretary/"
+  },
+  {
+   "id": "npr-2dff3cc8cd24",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T10:43:08Z",
+   "source": "npr",
+   "summary": "Gunmen attacked a mining camp in Pakistan's Balochistan province, killing five people, while about two dozen others, including foreigners, remain held captive.",
+   "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+   "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+  },
+  {
+   "id": "npr-0d6594575a29",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T10:00:00Z",
+   "source": "npr",
+   "summary": "Some advocates and researchers say patients who develop lasting problems after psychedelic treatment need more attention as the drugs gain ground in mental health care.",
+   "title": "For some patients, psychedelic treatment brings new troubles",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects"
+  },
+  {
+   "id": "npr-304a5f6a9c6b",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T10:00:00Z",
+   "source": "npr",
+   "summary": "Cities including Boston are using wildfire-style incident command protocols to prepare for Medicaid work requirements that Boston officials say could affect 40,000 residents.",
+   "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+   "url": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command"
+  },
+  {
+   "id": "npr-b5af65c35a8c",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T10:00:00Z",
+   "source": "npr",
+   "summary": "A Nicaraguan man the U.S. said it sent to Mexico ended up in Africa, a case advocates cite as showing the risks of rapid deportations to third countries.",
+   "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+   "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa"
+  },
+  {
+   "id": "npr-93123432994d",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T05:33:26Z",
+   "source": "npr",
+   "summary": "President Trump chose UN Ambassador Mike Waltz as White House press secretary, months after Waltz left a national security post over a Signal chat mishap.",
+   "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+   "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+  },
+  {
+   "id": "npr-63a5f53530d6",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-05T03:49:54Z",
+   "source": "npr",
+   "summary": "House lawmakers released a 253-page transcript of Nvidia CEO Jensen Huang's nearly 12 hours of closed-door testimony, given before his Senate hearing.",
+   "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
   },
   {
    "id": "pbs-299a966932c2",
@@ -3201,6 +3288,15 @@
    "url": "https://www.pbs.org/newshour/health/flu-cases-surge-across-the-u-s-fueled-by-holiday-gatherings-and-shopping"
   },
   {
+   "id": "pbs-301bb9480900",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-04T23:45:03Z",
+   "source": "pbs",
+   "summary": "As Nvidia's CEO faces scrutiny over chip sales abroad, this segment explains U.S. efforts to restrict China's access to advanced AI chips.",
+   "title": "Why the U.S. wants to keep advanced AI chips out of China's hands",
+   "url": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands"
+  },
+  {
    "id": "pbs-05f35edb2d97",
    "added": "2026-12-05T12:00:00Z",
    "published": "2026-12-04T23:40:55Z",
@@ -3237,6 +3333,15 @@
    "url": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court"
   },
   {
+   "id": "npr-3a06f8d6e9df",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-04T20:55:52Z",
+   "source": "npr",
+   "summary": "A federal judge ruled that the Kennedy Center's main building can close for renovations, citing the poor state of its facilities and finances.",
+   "title": "Federal court allows Kennedy Center's main building to close for renovations",
+   "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations"
+  },
+  {
    "id": "pbs-9316452f3a4a",
    "added": "2026-12-05T12:00:00Z",
    "published": "2026-12-04T19:57:56Z",
@@ -3244,6 +3349,15 @@
    "summary": "The Supreme Court declined to stop Nidal Hasan's firing-squad execution, set for Saturday at Fort Hood in the first U.S. military execution since 1961.",
    "title": "Supreme Court won't halt firing squad execution of Fort Hood shooter Nidal Hasan",
    "url": "https://www.pbs.org/newshour/nation/supreme-court-wont-halt-firing-squad-execution-of-fort-hood-shooter"
+  },
+  {
+   "id": "e360-f3e4697e02a6",
+   "added": "2026-12-06T11:55:00Z",
+   "published": "2026-12-04T16:14:00Z",
+   "source": "e360",
+   "summary": "A sweeping federal permitting overhaul was signed into law, reducing public input and environmental safeguards to speed energy and infrastructure projects.",
+   "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
+   "url": "https://e360.yale.edu/digest/permitting-reform-bill"
   },
   {
    "id": "time-11a90dcb46e9",
@@ -3453,42 +3567,6 @@
    "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
   },
   {
-   "id": "time-0c35a7e3f535",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-03T12:00:00Z",
-   "source": "time",
-   "summary": "President Trump called false a Washington Post report that he asked allies about possible successors to Defense Secretary Pete Hegseth.",
-   "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth",
-   "url": "https://time.com/article/2026/12/03/trump-denies-pete-hegseth-defense-secretary-replacements-report/"
-  },
-  {
-   "id": "time-17f3b86117d0",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-03T12:00:00Z",
-   "source": "time",
-   "summary": "Nvidia CEO Jensen Huang is scheduled to testify before senators at a televised hearing.",
-   "title": "Nvidia CEO Jensen Huang to Face Senators in Televised Hearing",
-   "url": "https://time.com/article/2026/12/03/jensen-huang-nvidia-affair-china-megaspeed-testimony-senate/"
-  },
-  {
-   "id": "time-e811e2659e16",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-03T12:00:00Z",
-   "source": "time",
-   "summary": "Reports indicate fighting in the Strait of Hormuz has been more intense than the U.S. government has publicly disclosed.",
-   "title": "Reports Suggest Fighting in Hormuz More Intense Than U.S. Has Disclosed",
-   "url": "https://time.com/article/2026/12/03/iran-us-strait-hormuz-fighting-war-blockade-trump/"
-  },
-  {
-   "id": "npr-86dab7a8b5fe",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-03T11:44:42Z",
-   "source": "npr",
-   "summary": "Secretary of State Marco Rubio warned the war in Ukraine could extend beyond its borders as drone attacks escalate and raise concerns within NATO.",
-   "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
-  },
-  {
    "id": "e360-69292545efd8",
    "added": "2026-12-04T12:00:00Z",
    "published": "2026-12-03T11:03:00Z",
@@ -3498,168 +3576,6 @@
    "url": "https://e360.yale.edu/features/public-lands-sale-interior-department"
   },
   {
-   "id": "npr-69264ea461fc",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-03T10:00:00Z",
-   "source": "npr",
-   "summary": "Nvidia CEO Jensen Huang faced Senate questions about how advanced AI chips reach China and about his ties to a former Megaspeed executive officials link to Chinese intelligence.",
-   "title": "Nvidia's Huang to tell Senate he 'did not see clearly' China's geopolitical risks",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
-  },
-  {
-   "id": "npr-d2fdc7aa22c5",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-03T10:00:00Z",
-   "source": "npr",
-   "summary": "People harmed by the immigration crackdown are invoking a 1940s federal law as a possible route to suing the federal government.",
-   "title": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
-   "url": "https://www.npr.org/2026/12/03/g-s1-156680/immigration-advocates-are-turning-to-an-obscure-law-to-try-to-sue-the-trump-administration"
-  },
-  {
-   "id": "npr-c5359d5fe501",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-03T06:55:46Z",
-   "source": "npr",
-   "summary": "Earth's average November temperature hit a record that many climate models had not projected until the 2030s, alarming scientists.",
-   "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-   "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
-  },
-  {
-   "id": "npr-d5aaf1c11fd9",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-03T06:42:51Z",
-   "source": "npr",
-   "summary": "Cubans facing an economic crisis are collecting goods from the Halima container ship, which sank near a Cuban port.",
-   "title": "Cubans brave the sea to scavenge goods from a sunken cargo ship",
-   "url": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship"
-  },
-  {
-   "id": "npr-828dc93562f6",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-03T04:32:36Z",
-   "source": "npr",
-   "summary": "The administration proposed school meal rules that would lower sugar and raise protein, along with a federal definition of ultraprocessed food.",
-   "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food"
-  },
-  {
-   "id": "pbs-f39e77b33fc3",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-03T00:54:45Z",
-   "source": "pbs",
-   "summary": "A watchdog report says DHS rushed to hire deportation officers and dropped longstanding training safeguards, weakening officer readiness.",
-   "title": "ICE 'weakened officer readiness' by sharply cutting training for hiring spree, watchdog finds",
-   "url": "https://www.pbs.org/newshour/politics/ice-weakened-officer-readiness-by-sharply-cutting-training-for-hiring-spree-watchdog-finds"
-  },
-  {
-   "id": "pbs-956479d94c6b",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-03T00:22:27Z",
-   "source": "pbs",
-   "summary": "China and North Korea agreed to expand cooperation as ties improve after Pyongyang had focused more on its relationship with Russia.",
-   "title": "Xi and Kim agree to deepen cooperation between China and North Korea",
-   "url": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea"
-  },
-  {
-   "id": "pbs-93cf018959f4",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T23:55:43Z",
-   "source": "pbs",
-   "summary": "Lawmakers criticized Nvidia CEO Jensen Huang's testimony as investigators examine whether the company exposed the U.S. to Chinese espionage.",
-   "title": "'Willful blindness': Lawmakers accuse Huang of not taking national security seriously",
-   "url": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously"
-  },
-  {
-   "id": "npr-00d5e5861757",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-02T23:53:57Z",
-   "source": "npr",
-   "summary": "The Supreme Court heard arguments on whether states can ban AR-15-style weapons, and neither side appeared to hold a clear advantage.",
-   "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
-  },
-  {
-   "id": "pbs-92375be3b35e",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T23:50:54Z",
-   "source": "pbs",
-   "summary": "Officials are assessing damage from a storm that caused floods and mudslides; at least 200 people were rescued and one man is presumed dead.",
-   "title": "Southern California assesses damage from powerful storm and floods",
-   "url": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods"
-  },
-  {
-   "id": "pbs-5c8cc58985a8",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T23:40:16Z",
-   "source": "pbs",
-   "summary": "The Supreme Court heard arguments on whether states and cities can ban AR-15-style rifles, with justices appearing divided.",
-   "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
-   "url": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans"
-  },
-  {
-   "id": "pbs-503a2be4fff3",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T23:03:11Z",
-   "source": "pbs",
-   "summary": "A federal appeals court cleared the way for the firing-squad execution of Nidal Hasan for the 2009 Fort Hood attack.",
-   "title": "Fort Hood gunman Nidal Hasan's execution by firing squad can proceed, US appeals court rules",
-   "url": "https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules"
-  },
-  {
-   "id": "pbs-429ef9d3e7c9",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T22:23:27Z",
-   "source": "pbs",
-   "summary": "Global average temperatures set a November record, reaching warmth that climate models had not projected for several more years.",
-   "title": "'Crazy' November record heat was so far above normal, it hit levels not expected until the 2030s",
-   "url": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s"
-  },
-  {
-   "id": "pbs-03c260311d8f",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T22:12:03Z",
-   "source": "pbs",
-   "summary": "Federal officials announced a definition of ultraprocessed food and proposed school lunch rules aimed at obesity and chronic disease.",
-   "title": "WATCH: Rollins and RFK Jr. unveil definition of ultraprocessed food, proposed school lunch rules",
-   "url": "https://www.pbs.org/newshour/health/watch-rollins-and-rfk-jr-unveil-definition-of-ultraprocessed-food-proposed-school-lunch-rules"
-  },
-  {
-   "id": "npr-ba798d1f7d52",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-02T22:04:13Z",
-   "source": "npr",
-   "summary": "Scientists say El Niño-driven storms pounding California preview a warmer future, while residents of hard-hit coastal towns worry about current damage.",
-   "title": "The El Niño storms battering California's coast are a window into its climate future",
-   "url": "https://www.npr.org/2026/12/02/nx-s1-6043186/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future"
-  },
-  {
-   "id": "pbs-c4cc949e9866",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T22:02:06Z",
-   "source": "pbs",
-   "summary": "The U.S. cautioned against letting Russia's war in Ukraine spread, while Poland asked NATO allies to consider shooting down threatening missiles and drones.",
-   "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
-   "url": "https://www.pbs.org/newshour/world/rubio-warns-against-widening-the-ukraine-war-as-poland-seeks-missile-shootdowns-at-nato"
-  },
-  {
-   "id": "pbs-6125695bd2b2",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T17:56:27Z",
-   "source": "pbs",
-   "summary": "Russian strikes on Kyiv and Kharkiv killed 14 people, Ukrainian officials said, as Moscow widens attacks on cities, energy sites and transport.",
-   "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
-   "url": "https://www.pbs.org/newshour/world/russian-attacks-in-the-cities-of-kyiv-and-kharkiv-kill-a-total-of-14-people-ukrainian-officials-say"
-  },
-  {
-   "id": "npr-3f70ad1fe276",
-   "added": "2026-12-03T11:30:42Z",
-   "published": "2026-12-02T12:59:13Z",
-   "source": "npr",
-   "summary": "India's plan to expand Parliament and redraw districts could shift political influence toward populous northern states.",
-   "title": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
-   "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
-  },
-  {
    "id": "e360-22c1933e6c5f",
    "added": "2026-12-02T11:40:00Z",
    "published": "2026-12-01T13:29:00Z",
@@ -3667,53 +3583,44 @@
    "summary": "Satellite analysis shows forest clearing for a vast rice and sugarcane project in Indonesia has continued despite officials saying they would reverse the plan.",
    "title": "Indonesia Continues Clearing Forest for Mega-Farm, Despite Vow to Stop",
    "url": "https://e360.yale.edu/digest/indonesia-deforestation-continues-despite-pledge"
-  },
-  {
-   "id": "e360-73672142b653",
-   "added": "2026-12-01T11:45:00Z",
-   "published": "2026-11-30T19:12:00Z",
-   "source": "e360",
-   "summary": "Mosquitoes moving upslope on Kauai are spreading avian malaria to endemic honeycreepers, and researchers warn the last wild birds could be lost by Christmas.",
-   "title": "Disease-Carrying Mosquitos Push Hawaii's Honeycreepers to the Brink",
-   "url": "https://e360.yale.edu/digest/mosquitoes-climb-chase-hawaiian-honeycreepers-toward-extinction"
   }
  ],
  "edition": {
-  "no": 56,
-  "date": "2026-12-05"
+  "no": 57,
+  "date": "2026-12-06"
  },
  "extras": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "fact": {
-   "answer": "The Moon isn't actually bigger near the horizon; photos show it is the same width low or high. We perceive the sky as a flattened bowl, so the brain judges the horizon Moon to be farther away, and because it looks no smaller, reads it as larger. The Ponzo perspective illusion is thought to be at the heart of it.\n\nPeople have noticed this for millennia; a seventh-century B.C.E. tablet from Nineveh depicts it. The air doesn't magnify the low Moon, it squashes it slightly, and the effect persists over open sea, so nearby trees aren't the cause.\n\nAt the next moonrise, look through a paper towel tube or hold your fingernail beside it, and the 'giant' Moon shrinks to normal. Its orange tint is real, though: air scatters away bluer light.",
-   "question": "Why does the Moon look bigger near the horizon?",
+   "answer": "Wind starts with the sun heating Earth unevenly. Warm air rises and leaves lower pressure behind, while cooler air sinks and builds higher pressure. Air flows from high pressure toward low pressure to even out the difference, and that flow is wind; the bigger the pressure gap, the faster it blows.\n\nEarth's rotation steers it. Because of the Coriolis effect, winds tend to curve to the right in the Northern Hemisphere and the other way in the Southern. High overhead, the jet stream can race along at more than 200 miles per hour.\n\nYou can feel the process at the beach. By day, cooler air over the ocean rushes onto the warmer land as a sea breeze; at night the ground cools faster than the water, and the breeze reverses.",
+   "question": "Why does the wind blow?",
    "sources": [
     {
-     "name": "NASA",
-     "url": "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/"
+     "name": "NOAA",
+     "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-does-wind-blow"
     },
     {
-     "name": "Scientific American",
-     "url": "https://www.scientificamerican.com/article/why-does-the-moon-look-bigger-near-the-horizon/"
+     "name": "Science News Explores",
+     "url": "https://www.snexplores.org/article/explainer-winds-and-where-they-come"
     }
    ]
   },
-  "updatedAt": "2026-12-05T12:00:00Z",
+  "updatedAt": "2026-12-06T12:05:00Z",
   "word": {
-   "definition": "A force or motivation that gets something started or makes it move faster; an incentive or stimulus that leads to more activity.",
-   "example": "The client's tight deadline gave us the impetus we needed to finally clean up the shared drive.",
-   "pos": "noun",
-   "pron": "IM-puh-tus",
+   "definition": "Willing to agree to, accept or go along with something that is suggested or asked; also, open to being influenced or handled in a certain way.",
+   "example": "My manager was amenable to pushing the meeting to Thursday, which gave me time to finish the budget numbers.",
+   "pos": "adjective",
+   "pron": "uh-MEE-nuh-bul",
    "source": {
     "name": "Merriam-Webster",
-    "url": "https://www.merriam-webster.com/dictionary/impetus"
+    "url": "https://www.merriam-webster.com/dictionary/amenable"
    },
    "synonyms": [
-    "incentive",
-    "motivation",
-    "stimulus"
+    "willing",
+    "agreeable",
+    "inclined"
    ],
-   "word": "impetus"
+   "word": "amenable"
   }
  }
 }
