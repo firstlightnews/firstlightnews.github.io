@@ -2,147 +2,163 @@
  "weather": {
   "cities": [
    {
-    "cond": "Sunny",
-    "hi": 51,
-    "lo": 34,
+    "cond": "Increasing clouds",
+    "hi": 54,
+    "lo": 40,
     "name": "Baltimore",
     "rain": 0
    }
   ],
-  "date": "2026-12-08",
-  "updatedAt": "2026-12-08T11:32:00Z"
+  "date": "2026-12-09",
+  "updatedAt": "2026-12-09T11:35:00Z"
  },
  "digest": {
-  "date": "2026-12-08",
-  "generatedAt": "2026-12-08T12:05:00Z",
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T12:05:00Z",
   "items": [
    {
-    "headline": "Court blocks posting of unredacted 'USAID files'",
+    "headline": "Trump presses Fed to cut ahead of expected hike",
+    "sources": [
+     {
+      "name": "TIME",
+      "url": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/"
+     }
+    ],
+    "summary": "President Trump publicly urged the Federal Reserve to cut interest rates before a widely expected quarter-point increase. Reports said a White House aide emailed Fed governors with the same message."
+   },
+   {
+    "headline": "Republicans split on how to avoid Friday shutdown",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown"
+     }
+    ],
+    "summary": "The House unveiled a stopgap bill to fund most of the government through mid-March and wants it passed on its own. Senate Republicans led by John Thune want to combine top agenda items, including the farm bill, into one larger package."
+   },
+   {
+    "headline": "Senate lets Saudi nuclear deal stand",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia"
+     }
+    ],
+    "summary": "A resolution to reject President Trump's civilian nuclear agreement with Saudi Arabia failed 50-49 in the Senate. Critics argued the deal lacks safeguards and could fuel a nuclear arms race in the Middle East."
+   },
+   {
+    "headline": "Ocasio-Cortez to run for Schumer's Senate seat",
     "sources": [
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/07/g-s1-157890/trump-administration-usaid"
-     }
-    ],
-    "summary": "A federal court on Monday blocked the Trump administration from publishing unredacted USAID emails and communications. The files included the names of agency employees and partners."
-   },
-   {
-    "headline": "Trump says he's 'entitled' to TikTok settlement money for D.C. projects",
-    "sources": [
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+     },
      {
       "name": "TIME",
-      "url": "https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/"
+      "url": "https://time.com/article/2026/12/08/aoc-bid-schumer-senate-seat/"
      }
     ],
-    "summary": "President Trump defended using $300 million from a TikTok legal settlement to pay for projects in Washington. Some Republicans and Democrats questioned whether the plan is legal."
+    "summary": "Rep. Alexandria Ocasio-Cortez announced she will seek the New York Senate seat Chuck Schumer is vacating at the end of 2028. The decision takes her out of the 2028 presidential race and reshapes the Democratic field's progressive lane."
    },
    {
-    "headline": "Lawmakers strike deal to delay SNAP cost-sharing",
-    "sources": [
-     {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/07/snap-food-assistance-delay-farm-bill/"
-     }
-    ],
-    "summary": "Congressional agriculture leaders agreed to push back by two years the start of new state cost-sharing requirements for SNAP food benefits. Experts say the delay could ease pressure on state budgets."
-   },
-   {
-    "headline": "Trump and China demand harsh punishment in NYC subway killing",
-    "sources": [
-     {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/"
-     }
-    ],
-    "summary": "President Trump and China's Foreign Ministry called for severe punishment after three teenagers allegedly beat Jacky Liang on a New York subway platform. The case has prompted protests and a debate over crime policy."
-   },
-   {
-    "headline": "Sara Brenner named acting FDA commissioner",
-    "sources": [
-     {
-      "name": "TIME",
-      "url": "https://time.com/article/2026/12/07/what-to-know-about-dr-sara-brenner-new-fda-leader/"
-     }
-    ],
-    "summary": "Health Secretary Robert F. Kennedy Jr. named Dr. Sara Brenner to lead the Food and Drug Administration on an acting basis. TIME reviews her background, her vaccine-related record and the challenges facing the agency."
-   },
-   {
-    "headline": "Tesla and SpaceX call off merger",
+    "headline": "EEOC ends workforce race and sex reporting rule",
     "sources": [
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
      }
     ],
-    "summary": "Tesla and SpaceX have canceled a planned merger that would have combined Elon Musk's control over both companies. The companies called it off at least for now."
+    "summary": "The Equal Employment Opportunity Commission voted 2-1 to end a requirement, in place since 1966, that employers report the race and sex of their workers. The agency had used the data to look for job discrimination."
    },
    {
-    "headline": "Zelensky warns Russia plans more hybrid attacks on Europe",
+    "headline": "Indictment says Megaspeed executive diverted Nvidia chips to China",
+    "sources": [
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+     }
+    ],
+    "summary": "Federal prosecutors allege a Chinese executive working on behalf of Megaspeed diverted Nvidia AI chips to China. The case adds to scrutiny of how advanced U.S. chips reach Chinese buyers."
+   },
+   {
+    "headline": "Mamdani unveils plan to tax New York's rich",
     "sources": [
      {
       "name": "TIME",
-      "url": "https://time.com/article/2026/12/07/zelensky-ukraine-russia-hybrid-attacks-europe/"
+      "url": "https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/"
+     },
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/politics/nyc-mayor-mamdani-wants-to-tax-the-rich-heres-how-he-wants-to-do-it"
      }
     ],
-    "summary": "Ukrainian President Volodymyr Zelensky warned that Russia is preparing to step up hybrid attacks on Britain and other European countries. The U.K. pledged to send more long-range missiles to Ukraine."
+    "summary": "New York City Mayor Zohran Mamdani proposed higher city income and business taxes estimated to raise more than $8 billion a year. The plan would need approval from state lawmakers."
    },
    {
-    "headline": "Germany's far-right AfD poised to lead its first state",
+    "headline": "AfD's Siegmund elected premier of Saxony-Anhalt",
     "sources": [
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+     },
+     {
+      "name": "TIME",
+      "url": "https://time.com/article/2026/12/08/far-right-party-afd-to-govern-german-state/"
      }
     ],
-    "summary": "The AfD is set to take power in the eastern state of Saxony-Anhalt, the first time the far-right party would lead a German state government. Immigrants, churches and others are organizing opposition."
+    "summary": "State lawmakers elected Ulrich Siegmund of the Alternative for Germany as premier of Saxony-Anhalt. He is the first far-right leader of a German state since World War II."
    },
    {
-    "headline": "Malaysia deports 1,450 Myanmar nationals",
+    "headline": "Zelensky urges unity after Trump's troop and aid threat",
+    "sources": [
+     {
+      "name": "TIME",
+      "url": "https://time.com/article/2026/12/08/trump-threatens-pull-us-troops-cut-ukraine-aid-zelensky-response/"
+     },
+     {
+      "name": "PBS NewsHour",
+      "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
+     }
+    ],
+    "summary": "Ukrainian President Volodymyr Zelensky called for Europe and the U.S. to stay united and urged Washington to keep troops in Europe and pressure Russia. His comments followed President Trump's threat to pull troops and cut Ukraine aid if the government shuts down."
+   },
+   {
+    "headline": "Arctic Report Card published despite funding cut",
     "sources": [
      {
       "name": "NPR",
-      "url": "https://www.npr.org/2026/12/07/g-s1-157819/malaysia-deports-1-450-myanmar-nationals-including-children-despite-safety-fears"
+      "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic"
      }
     ],
-    "summary": "Malaysia deported 1,450 people to Myanmar, including children, saying it needed to ease crowding and costs in detention centers. The U.N. and rights groups objected, citing safety fears in Myanmar."
-   },
-   {
-    "headline": "Warming helped fuel a record El Niño",
-    "sources": [
-     {
-      "name": "Yale e360",
-      "url": "https://e360.yale.edu/digest/record-2026-el-nino"
-     }
-    ],
-    "summary": "The U.N. weather agency says the current El Niño is the strongest on record. Scientists find that climate change has made it significantly stronger."
+    "summary": "This year's Arctic Report Card finds the region is warming faster than the rest of the planet. Scientists completed the report after federal funding for it ended."
    }
   ],
-  "overview": "President Trump threatened to pull U.S. troops from South Korea, Japan and Europe and halt aid to Ukraine if the government shuts down, as Congress faces a Friday deadline for stopgap funding. Democratic senators are pressing an amendment to bar Pentagon money for military action against Iran until Congress authorizes the war. A federal court blocked the administration from posting unredacted \"USAID files\" that named agency employees and partners. Key agriculture lawmakers agreed to delay new state cost-sharing for SNAP benefits by two years. Trump said he is \"entitled\" to spend $300 million from a TikTok settlement on Washington projects, drawing criticism from both parties. Robert F. Kennedy Jr. named Dr. Sara Brenner acting FDA commissioner. Tesla and SpaceX called off their planned merger, at least for now.\n\nAbroad, Iran said four tankers caught fire after hitting mines in the Strait of Hormuz, while U.S. forces disabled a tanker evading the blockade and destroyed two Iranian drone boats reportedly laying mines. Ukrainian President Volodymyr Zelensky warned that Russia plans more hybrid attacks on Europe as Britain pledged more long-range missiles for Kyiv. China's Foreign Ministry joined Trump in demanding harsh punishment in the New York subway killing of Jacky Liang. In South Korea, winter rain partly washed away a reservoir embankment under construction in Yeongdeok, forcing temporary evacuations. Malaysia deported 1,450 Myanmar nationals, including children, despite U.N. objections. Germany's far-right AfD is poised to lead a state government for the first time, in Saxony-Anhalt. The U.N. weather agency says the current El Niño is the strongest on record, and scientists find warming made it significantly stronger."
+  "overview": "The Federal Reserve announces its rate decision this afternoon, with a quarter-point hike widely expected, after President Trump publicly urged a cut and an aide reportedly emailed Fed governors. House and Senate Republicans are split over how to avert a shutdown at Friday's deadline: the House wants a stopgap through mid-March, while Senate Republicans want to bundle top priorities, including the farm bill, into one bill. The Senate voted 50-49 against a resolution to block Trump's civilian nuclear deal with Saudi Arabia. Rep. Alexandria Ocasio-Cortez said she will run for Chuck Schumer's Senate seat rather than for president. The EEOC voted 2-1 to scrap a 1966 rule requiring employers to report workers' race and sex. A U.S. indictment alleges a Chinese executive working for Megaspeed diverted Nvidia AI chips to China. New York Mayor Zohran Mamdani proposed city tax increases on high earners and businesses projected to raise more than $8 billion a year. White House communications director Stephen Cheung said he will leave in the new year.\n\nAbroad, North Korea fired several short-range ballistic missiles toward the Sea of Japan days after Kim Jong Un's state visit to China. In Germany, Saxony-Anhalt lawmakers elected the AfD's Ulrich Siegmund as premier, the first far-right head of a German state since World War II. Ukraine's Volodymyr Zelensky urged Europe and the U.S. to stay united after Trump threatened troop withdrawals and aid cuts. Israel's parliament must vote within days on Gadi Eisenkot's minority government. Washington announced new sanctions on shipping networks it says help Iran. Britain announced a social media ban for children under 16. China's exports rose more than 30% from a year earlier in November. This year's Arctic Report Card says the Arctic is warming faster than the rest of the planet."
  },
  "status": {
-  "lastRun": "2026-12-08T12:10:00Z",
+  "lastRun": "2026-12-09T12:05:00Z",
   "sources": {
    "e360": {
     "newCount": 1,
-    "newest": "2026-12-07T13:32:00Z",
+    "newest": "2026-12-08T15:24:00Z",
     "ok": true,
     "stale": false
    },
    "npr": {
-    "newCount": 10,
-    "newest": "2026-12-07T22:59:54Z",
-    "ok": true,
-    "stale": false
-   },
-   "pbs": {
-    "newCount": 0,
-    "newest": "2026-12-06T23:14:59Z",
+    "newCount": 11,
+    "newest": "2026-12-08T20:34:56Z",
     "ok": true,
     "stale": true
    },
+   "pbs": {
+    "newCount": 13,
+    "newest": "2026-12-09T00:29:17Z",
+    "ok": true,
+    "stale": false
+   },
    "time": {
-    "newCount": 8,
-    "newest": "2026-12-08T10:30:00Z",
+    "newCount": 9,
+    "newest": "2026-12-09T09:35:53Z",
     "ok": true,
     "stale": false
    }
@@ -305,87 +321,95 @@
    "country": "eng",
    "group": "soccer",
    "name": "Championship",
-   "note": "Burnley's winless run at Turf Moor stretched to 25 games in a 1–1 draw with Preston, while Wolves, West Brom and Stoke stay level on 38 points ahead of midweek games.",
+   "note": "Wolves won 1–0 at QPR to go three points clear, Middlesbrough won 2–0 at West Ham to move second on goal difference, and West Brom were held 1–1 by Cardiff.",
    "order": 2,
-   "phase": "Matchday 20 Dec. 8–9",
+   "phase": "Matchday 20 · Stoke at Lincoln tonight",
    "results": [
+    {
+     "as": 2,
+     "away": "Middlesbrough",
+     "home": "West Ham",
+     "hs": 0,
+     "t": "2026-12-08T20:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Wolves",
+     "home": "QPR",
+     "hs": 0,
+     "t": "2026-12-08T19:45:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Cardiff",
+     "home": "West Brom",
+     "hs": 1,
+     "t": "2026-12-08T19:45:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Bolton",
+     "home": "Swansea",
+     "hs": 1,
+     "t": "2026-12-08T19:45:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Norwich",
+     "home": "Blackburn",
+     "hs": 2,
+     "t": "2026-12-08T19:45:00Z"
+    },
+    {
+     "as": 2,
+     "away": "Sheffield United",
+     "home": "Millwall",
+     "hs": 2,
+     "t": "2026-12-08T19:45:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Charlton",
+     "home": "Wrexham",
+     "hs": 2,
+     "t": "2026-12-08T19:45:00Z"
+    },
     {
      "as": 1,
      "away": "Preston",
      "home": "Burnley",
      "hs": 1,
      "t": "2026-12-06T12:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Southampton",
-     "home": "Wolves",
-     "hs": 4,
-     "t": "2026-12-05T15:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "West Brom",
-     "home": "Portsmouth",
-     "hs": 0,
-     "t": "2026-12-05T15:00:00Z"
-    },
-    {
-     "as": 0,
-     "away": "QPR",
-     "home": "Stoke",
-     "hs": 1,
-     "t": "2026-12-05T15:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Derby",
-     "home": "Middlesbrough",
-     "hs": 1,
-     "t": "2026-12-05T12:30:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Blackburn",
-     "home": "Bolton",
-     "hs": 3,
-     "t": "2026-12-05T12:30:00Z"
-    },
-    {
-     "as": 4,
-     "away": "Swansea",
-     "dateOnly": true,
-     "home": "Bristol City",
-     "hs": 2,
-     "t": "2026-12-05T12:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Birmingham",
-     "dateOnly": true,
-     "home": "Charlton",
-     "hs": 2,
-     "t": "2026-12-05T12:00:00Z"
     }
    ],
    "table": [
     {
      "d": 5,
-     "gd": 15,
-     "gp": 19,
+     "gd": 16,
+     "gp": 20,
      "l": 3,
      "pos": 1,
-     "pts": 38,
+     "pts": 41,
      "team": "Wolves",
+     "w": 12
+    },
+    {
+     "d": 6,
+     "gd": 14,
+     "gp": 20,
+     "l": 3,
+     "pos": 2,
+     "pts": 39,
+     "team": "Middlesbrough",
      "w": 11
     },
     {
-     "d": 5,
+     "d": 6,
      "gd": 13,
-     "gp": 19,
+     "gp": 20,
      "l": 3,
-     "pos": 2,
-     "pts": 38,
+     "pos": 3,
+     "pts": 39,
      "team": "West Brom",
      "w": 11
     },
@@ -394,70 +418,20 @@
      "gd": 8,
      "gp": 19,
      "l": 5,
-     "pos": 3,
+     "pos": 4,
      "pts": 38,
      "team": "Stoke",
      "w": 12
-    },
-    {
-     "d": 6,
-     "gd": 12,
-     "gp": 19,
-     "l": 3,
-     "pos": 4,
-     "pts": 36,
-     "team": "Middlesbrough",
-     "w": 10
-    },
-    {
-     "d": 3,
-     "gd": 8,
-     "gp": 19,
-     "l": 6,
-     "pos": 5,
-     "pts": 33,
-     "team": "Swansea",
-     "w": 10
-    },
-    {
-     "d": 5,
-     "gd": 12,
-     "gp": 19,
-     "l": 5,
-     "pos": 6,
-     "pts": 32,
-     "team": "Birmingham",
-     "w": 9
     }
    ],
    "upcoming": [
-    {
-     "away": "Wolves",
-     "home": "QPR",
-     "t": "2026-12-08T19:45:00Z"
-    },
-    {
-     "away": "Cardiff",
-     "home": "West Brom",
-     "t": "2026-12-08T19:45:00Z"
-    },
-    {
-     "away": "Bolton",
-     "home": "Swansea",
-     "t": "2026-12-08T19:45:00Z"
-    },
-    {
-     "away": "Middlesbrough",
-     "home": "West Ham",
-     "t": "2026-12-08T20:00:00Z"
-    },
     {
      "away": "Stoke",
      "home": "Lincoln City",
      "t": "2026-12-09T19:45:00Z"
     }
    ],
-   "updatedAt": "2026-12-07T11:40:00Z"
+   "updatedAt": "2026-12-09T12:10:00Z"
   },
   "eflcup": {
    "country": "eng",
@@ -1901,10 +1875,26 @@
   "nba": {
    "group": "nba",
    "name": "NBA",
-   "note": "Boston visits Atlanta and San Antonio visits Memphis in tonight's NBA Cup semifinals, with the final on Friday, Dec. 11, in Indianapolis.",
+   "note": "Jayson Tatum scored 33 as Boston won 111–97 at Atlanta and Victor Wembanyama had 35 points and 14 rebounds as San Antonio won 109–91 at Memphis, setting up Friday's NBA Cup final in Indianapolis.",
    "order": 1,
-   "phase": "Regular season · NBA Cup semifinals tonight",
+   "phase": "Regular season · NBA Cup final Friday",
    "results": [
+    {
+     "as": 109,
+     "away": "Spurs",
+     "home": "Grizzlies",
+     "hs": 91,
+     "label": "NBA Cup semifinal",
+     "t": "2026-12-09T02:30:00Z"
+    },
+    {
+     "as": 111,
+     "away": "Celtics",
+     "home": "Hawks",
+     "hs": 97,
+     "label": "NBA Cup semifinal",
+     "t": "2026-12-09T00:00:00Z"
+    },
     {
      "as": 120,
      "away": "Warriors",
@@ -1932,55 +1922,6 @@
      "home": "Pacers",
      "hs": 138,
      "t": "2026-12-08T00:00:00Z"
-    },
-    {
-     "as": 102,
-     "away": "Kings",
-     "home": "Nuggets",
-     "hs": 115,
-     "t": "2026-12-07T02:00:00Z"
-    },
-    {
-     "as": 104,
-     "away": "Clippers",
-     "home": "Timberwolves",
-     "hs": 105,
-     "t": "2026-12-07T00:00:00Z"
-    },
-    {
-     "as": 117,
-     "away": "Lakers",
-     "home": "Thunder",
-     "hs": 113,
-     "t": "2026-12-07T00:00:00Z"
-    },
-    {
-     "as": 118,
-     "away": "Magic",
-     "home": "Cavaliers",
-     "hs": 105,
-     "t": "2026-12-06T23:00:00Z"
-    },
-    {
-     "as": 115,
-     "away": "Wizards",
-     "home": "Knicks",
-     "hs": 112,
-     "t": "2026-12-06T23:00:00Z"
-    },
-    {
-     "as": 109,
-     "away": "Bucks",
-     "home": "Jazz",
-     "hs": 136,
-     "t": "2026-12-06T22:00:00Z"
-    },
-    {
-     "as": 110,
-     "away": "Suns",
-     "home": "Rockets",
-     "hs": 121,
-     "t": "2026-12-06T20:30:00Z"
     }
    ],
    "table": [
@@ -1991,7 +1932,7 @@
     },
     {
      "note": "East",
-     "rec": "15-8",
+     "rec": "16-8",
      "team": "Celtics"
     },
     {
@@ -2002,11 +1943,11 @@
     {
      "note": "East",
      "rec": "14-8",
-     "team": "Hawks"
+     "team": "Pistons"
     },
     {
      "note": "West",
-     "rec": "19-5",
+     "rec": "20-5",
      "team": "Spurs"
     },
     {
@@ -2027,19 +1968,78 @@
    ],
    "upcoming": [
     {
-     "away": "Celtics",
-     "home": "Hawks",
-     "label": "NBA Cup semifinal",
-     "t": "2026-12-09T00:00:00Z"
+     "away": "Bulls",
+     "home": "Magic",
+     "t": "2026-12-11T00:00:00Z"
+    },
+    {
+     "away": "Pacers",
+     "home": "Wizards",
+     "t": "2026-12-11T00:00:00Z"
+    },
+    {
+     "away": "Knicks",
+     "home": "Hornets",
+     "t": "2026-12-11T00:00:00Z"
+    },
+    {
+     "away": "Pistons",
+     "home": "76ers",
+     "t": "2026-12-11T00:00:00Z"
+    },
+    {
+     "away": "Cavaliers",
+     "home": "Heat",
+     "t": "2026-12-11T00:30:00Z"
+    },
+    {
+     "away": "Pelicans",
+     "home": "Nets",
+     "t": "2026-12-11T00:30:00Z"
+    },
+    {
+     "away": "Raptors",
+     "home": "Bucks",
+     "t": "2026-12-11T01:00:00Z"
+    },
+    {
+     "away": "Trail Blazers",
+     "home": "Mavericks",
+     "t": "2026-12-11T01:00:00Z"
+    },
+    {
+     "away": "Thunder",
+     "home": "Suns",
+     "t": "2026-12-11T02:00:00Z"
+    },
+    {
+     "away": "Nuggets",
+     "home": "Warriors",
+     "t": "2026-12-11T03:00:00Z"
+    },
+    {
+     "away": "Jazz",
+     "home": "Lakers",
+     "t": "2026-12-11T03:00:00Z"
+    },
+    {
+     "away": "Timberwolves",
+     "home": "Kings",
+     "t": "2026-12-11T03:00:00Z"
+    },
+    {
+     "away": "Rockets",
+     "home": "Clippers",
+     "t": "2026-12-11T03:30:00Z"
     },
     {
      "away": "Spurs",
-     "home": "Grizzlies",
-     "label": "NBA Cup semifinal",
-     "t": "2026-12-09T02:30:00Z"
+     "home": "Celtics",
+     "label": "NBA Cup final",
+     "t": "2026-12-12T01:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-08T11:50:00Z"
+   "updatedAt": "2026-12-09T12:10:00Z"
   },
   "nfl": {
    "group": "nfl",
@@ -2278,85 +2278,100 @@
    "country": "eur",
    "group": "soccer",
    "name": "Champions League",
-   "note": "Roma ended PSG's perfect start with a 2–2 draw in Paris, Lille came from behind to beat Bayern 2–1, Alexander Isak scored twice in Liverpool's 3–0 win at Club Brugge and Barcelona won 4–1 at Sabah.",
+   "note": "Raphinha's 78th-minute winner beat Man City 2–1 and sent Barcelona top, Slavia Praha stunned Bayern 5–3 in Munich, and Willian Pacho's 89th-minute equalizer earned PSG a 1–1 draw at Aston Villa.",
    "order": 1,
-   "phase": "League phase · Matchday 6 on Dec. 8–9",
+   "phase": "League phase · Matchday 6 concludes Dec. 9",
    "results": [
     {
-     "as": 3,
-     "away": "Liverpool",
-     "home": "Club Brugge",
+     "as": 1,
+     "away": "Man City",
+     "home": "Barcelona",
+     "hs": 2,
+     "t": "2026-12-08T20:00:00Z"
+    },
+    {
+     "as": 5,
+     "away": "Slavia Praha",
+     "home": "Bayern",
+     "hs": 3,
+     "t": "2026-12-08T20:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "PSG",
+     "home": "Aston Villa",
+     "hs": 1,
+     "t": "2026-12-08T20:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "RB Leipzig",
+     "dateOnly": true,
+     "home": "Man United",
+     "hs": 1,
+     "t": "2026-12-08T12:00:00Z"
+    },
+    {
+     "as": 1,
+     "away": "Club Brugge",
+     "dateOnly": true,
+     "home": "Napoli",
+     "hs": 2,
+     "t": "2026-12-08T12:00:00Z"
+    },
+    {
+     "as": 0,
+     "away": "Sporting",
+     "dateOnly": true,
+     "home": "Roma",
      "hs": 0,
-     "t": "2026-11-25T20:00:00Z"
+     "t": "2026-12-08T12:00:00Z"
     },
     {
-     "as": 1,
-     "away": "Bayern",
-     "home": "Lille",
-     "hs": 2,
-     "t": "2026-11-25T20:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Roma",
-     "home": "PSG",
-     "hs": 2,
-     "t": "2026-11-25T20:00:00Z"
+     "as": 3,
+     "away": "Galatasaray",
+     "dateOnly": true,
+     "home": "AEK Athens",
+     "hs": 3,
+     "t": "2026-12-08T12:00:00Z"
     },
     {
      "as": 2,
-     "away": "Man United",
-     "home": "Sporting",
-     "hs": 2,
-     "t": "2026-11-25T20:00:00Z"
-    },
-    {
-     "as": 4,
-     "away": "Barcelona",
-     "home": "Sabah",
-     "hs": 1,
-     "t": "2026-11-25T17:45:00Z"
-    },
-    {
-     "as": 1,
-     "away": "PSV",
-     "home": "Real Madrid",
-     "hs": 5,
-     "t": "2026-11-24T20:00:00Z"
-    },
-    {
-     "as": 2,
-     "away": "Napoli",
-     "home": "Man City",
-     "hs": 2,
-     "t": "2026-11-24T20:00:00Z"
-    },
-    {
-     "as": 1,
-     "away": "Dortmund",
-     "home": "Arsenal",
-     "hs": 1,
-     "t": "2026-11-24T20:00:00Z"
+     "away": "Sabah",
+     "dateOnly": true,
+     "home": "Villarreal",
+     "hs": 4,
+     "t": "2026-12-08T12:00:00Z"
     }
    ],
    "table": [
     {
      "d": 0,
+     "gd": 12,
+     "gp": 6,
+     "l": 1,
+     "pos": 1,
+     "pts": 15,
+     "team": "Barcelona",
+     "w": 5
+    },
+    {
+     "d": 0,
      "gd": 10,
      "gp": 5,
      "l": 0,
-     "pos": 1,
+     "pos": 2,
      "pts": 15,
      "team": "Real Madrid",
      "w": 5
     },
     {
-     "d": 1,
+     "d": 2,
      "gd": 15,
-     "gp": 5,
+     "gp": 6,
      "l": 0,
-     "pos": 2,
-     "pts": 13,
+     "pos": 3,
+     "pts": 14,
      "team": "PSG",
      "w": 4
     },
@@ -2365,19 +2380,9 @@
      "gd": 14,
      "gp": 5,
      "l": 1,
-     "pos": 3,
-     "pts": 12,
-     "team": "Como",
-     "w": 4
-    },
-    {
-     "d": 0,
-     "gd": 11,
-     "gp": 5,
-     "l": 1,
      "pos": 4,
      "pts": 12,
-     "team": "Barcelona",
+     "team": "Como",
      "w": 4
     },
     {
@@ -2403,21 +2408,6 @@
    ],
    "upcoming": [
     {
-     "away": "Man City",
-     "home": "Barcelona",
-     "t": "2026-12-08T20:00:00Z"
-    },
-    {
-     "away": "PSG",
-     "home": "Aston Villa",
-     "t": "2026-12-08T20:00:00Z"
-    },
-    {
-     "away": "Slavia Praha",
-     "home": "Bayern",
-     "t": "2026-12-08T20:00:00Z"
-    },
-    {
      "away": "Como",
      "home": "Real Betis",
      "t": "2026-12-09T17:45:00Z"
@@ -2433,7 +2423,7 @@
      "t": "2026-12-09T20:00:00Z"
     }
    ],
-   "updatedAt": "2026-12-07T11:40:00Z"
+   "updatedAt": "2026-12-09T12:10:00Z"
   },
   "uecl": {
    "country": "eur",
@@ -2760,8 +2750,8 @@
  },
  "sportsnews": {
   "home": {
-   "overview": "Seattle ran over Dallas 36–10 on Monday Night Football, with Zach Charbonnet and AJ Barner each scoring twice on the ground as the Seahawks moved to 7–5 and the Cowboys fell to 5–8. The Chargers fired offensive coordinator Mike McDaniel, and Week 14 opens Thursday with Vikings at Patriots. In the NBA, Scottie Barnes tied the Raptors' franchise record with 54 points in a 117–111 win over Charlotte, and Stephen Curry returned from injury with 47 points as Golden State edged New Orleans 120–119. Tyrese Haliburton scored 33 in Indiana's 138–110 rout of Miami, and tonight's NBA Cup semifinals send Boston to Atlanta and San Antonio to Memphis. Guardians closer Emmanuel Clase was found guilty in baseball's pitch-rigging case as the MLB lockout continues.\n\nSevilla hammered winless Málaga 6–1 to climb to fifth in La Liga, and Notts County won 4–2 at Guiseley before the FA Cup third-round draw paired Chelsea with Manchester United and Nottingham Forest with Liverpool. The Champions League returns tonight with Barcelona hosting Man City and Aston Villa hosting PSG, before Arsenal welcome leaders Real Madrid on Wednesday. Gwangju visit Seoul E-Land in Wednesday's K League promotion-relegation first leg. In the KBO, Hanwha rookie catcher Heo In-seo won a Golden Glove to complete a record four-award season.",
-   "updatedAt": "2026-12-08T11:58:00Z"
+   "overview": "Boston and San Antonio will meet in Friday's NBA Cup final in Indianapolis after both won on the road Tuesday night. Jayson Tatum scored 33 with 10 rebounds and Payton Pritchard added 20 as the Celtics beat Atlanta 111–97, while Victor Wembanyama poured in 35 points and 14 rebounds in the Spurs' 109–91 rout of Memphis, though guards Dylan Harper and Keldon Johnson left hurt. Thirteen regular-season games fill Thursday's NBA slate. In the NFL, Minnesota lost edge rusher Andrew Van Ginkel for the season ahead of Thursday night's trip to New England, and Jerry Jones said he won't fire Brian Schottenheimer during the season. Baseball's lockout drags on.\n\nBarcelona went top of the Champions League as Raphinha's late goal beat Man City 2–1, while Slavia Praha shocked Bayern 5–3 in Munich and Willian Pacho's 89th-minute equalizer saved PSG a 1–1 draw at Aston Villa. Arsenal host leaders Real Madrid tonight, with Liverpool facing Porto. Wolves won 1–0 at QPR to lead the Championship by three points, and Bournemouth chase a perfect sixth Europa League win Thursday against Viktoria Plzeň. Seoul E-Land and Gwangju opened their K League promotion-relegation playoff on Wednesday. The KBO is in its offseason, with free agency under way.",
+   "updatedAt": "2026-12-09T12:20:00Z"
   },
   "kbo": {
    "brief": [
@@ -2822,184 +2812,173 @@
   },
   "nba": {
    "brief": [
-    "Scottie Barnes scored a career-high 54 points, tying the Raptors' franchise record, as Toronto beat Charlotte 117-111.",
-    "Stephen Curry scored a season-high 47 points with nine 3-pointers in his return from a nine-game absence, and Charles Bassey's late layup gave Golden State a 120-119 win at New Orleans after Zion Williamson missed a 3 at the buzzer.",
-    "The win was Golden State's first on the road in 40 days and lifted the Warriors to 12-10, while the Pelicans fell to 7-17.",
-    "Tyrese Haliburton scored 33 as Indiana routed Miami 138-110, and Julius Randle had 24 in Brooklyn's 118-91 win at Chicago.",
-    "Tonight's NBA Cup semifinals put Boston at Atlanta at 7 p.m. ET and San Antonio at Memphis at 9:30 p.m. ET, with the final Friday in Indianapolis."
+    "Jayson Tatum had 33 points and 10 rebounds and Payton Pritchard added 20 off the bench as Boston beat Atlanta 111-97 to reach its first NBA Cup final.",
+    "Victor Wembanyama scored 35 with 14 rebounds and three blocks, and Stephon Castle added 20, as San Antonio routed Memphis 109-91 in the other semifinal.",
+    "Spurs guards Dylan Harper (ankle) and Keldon Johnson (hamstring) were hurt in the semifinal, and their status for the final is uncertain.",
+    "The Celtics and Spurs meet in the NBA Cup final Friday at 8 p.m. ET at Hinkle Fieldhouse in Indianapolis.",
+    "The regular season resumes Thursday with 13 games, including Thunder at Suns and Rockets at Clippers."
    ],
    "headlines": [
     {
-     "source": "Yahoo Sports",
-     "title": "Scottie Barnes ties Raptors record with 54 points while hitting just 1 3-point shot in win over Hornets",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/scottie-barnes-ties-raptors-record-with-54-points-while-hitting-just-1-3-point-shot-034531736.html"
+     "source": "CBS Sports",
+     "title": "Victor Wembanyama leads Spurs past Grizzlies into NBA Cup final",
+     "url": "https://www.cbssports.com/nba/news/victor-wembanyama-leads-spurs-past-grizzlies-into-nba-cup-final/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Stephen Curry erupts in return from oblique injury, drops 47 points to lead Warriors past Pelicans",
-     "url": "https://sports.yahoo.com/nba/breaking-news/article/stephen-curry-erupts-in-return-from-oblique-injury-drops-47-points-to-lead-warriors-past-pelicans-034734023.html"
+     "title": "Celtics beat Hawks 111-97 to advance to NBA Cup championship",
+     "url": "https://sports.yahoo.com/nba/articles/celtics-beat-hawks-111-97-023911526.html"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "Wembanyama, Tatum set up Spurs-Celtics NBA Cup final showdown",
+     "url": "https://sports.yahoo.com/nba/articles/wembanyama-tatum-set-spurs-celtics-060042145.html"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "3 takeaways as Wembanyama scores 35 points to lead Spurs to NBA Cup title game",
+     "url": "https://sports.yahoo.com/nba/articles/3-takeaways-wembanyamas-35-points-083211590.html"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "Hawks' cup run ends at hands of Celtics, 111-97",
+     "url": "https://sports.yahoo.com/nba/articles/hawks-cup-run-ends-hands-024830285.html"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "Why Spurs have to be favorites to win NBA Cup over Celtics",
+     "url": "https://sports.yahoo.com/nba/articles/why-spurs-favorites-win-nba-075402649.html"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "4 Takeaways From The Grizzlies' 109-91 NBA Cup Semifinal Loss To Spurs",
+     "url": "https://sports.yahoo.com/nba/articles/4-takeaways-grizzlies-109-91-065815983.html"
+    },
+    {
+     "source": "Yahoo Sports",
+     "title": "Stephon Castle breaks down how Spurs are different since 2025 NBA Cup",
+     "url": "https://sports.yahoo.com/nba/articles/stephon-castle-breaks-down-spurs-075208802.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Tyrese Haliburton drops 33 as Pacers blow out Heat",
-     "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-drops-33-as-pacers-blow-out-heat/"
+     "title": "NBA Hater Report: Let Selena Gomez and the 2008 housing crisis explain the state of the Knicks",
+     "url": "https://www.cbssports.com/nba/news/nba-hater-report-knicks-title-defense-expectations/"
     },
     {
      "source": "CBS Sports",
-     "title": "Celtics, Hawks clash for spot in NBA Cup title game",
-     "url": "https://www.cbssports.com/nba/news/celtics-hawks-clash-for-spot-in-nba-cup-title-game/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Grizzlies host Wembanyama, Spurs in NBA Cup semifinals",
-     "url": "https://www.cbssports.com/nba/news/grizzlies-host-wembanyama-spurs-in-nba-cup-semifinals/"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "Nets blow out Bulls to avenge loss for season's sweetest win",
-     "url": "https://sports.yahoo.com/nba/articles/nets-blow-bulls-avenge-loss-040203802.html"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "From LeBron to Jordan: All the records Raptors' Scottie Barnes broke in 54-point outburst",
-     "url": "https://sports.yahoo.com/nba/articles/lebron-jordan-records-raptors-scottie-102530050.html"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "Warriors superstar Stephen Curry gives props to his 'guy' Jordan Poole after beating Pelicans",
-     "url": "https://sports.yahoo.com/nba/articles/warriors-superstar-stephen-curry-gives-072509637.html"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Five bold predictions for 2026 NBA Cup: A new champion, a record for futility, a surprising early exit",
-     "url": "https://www.cbssports.com/nba/news/bold-predictions-2026-nba-cup-new-champion/"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "Scottie Barnes shouts out Raptors crowd for spurring on 54-point performance",
-     "url": "https://sports.yahoo.com/nba/articles/scottie-barnes-shouts-raptors-crowd-065749634.html"
+     "title": "NBA, EuroLeague negotiations are reportedly on a 'knife's edge': Here's what it means for NBA Europe",
+     "url": "https://www.cbssports.com/nba/news/nba-euroleague-negotiations-what-that-means-for-nba-europe/"
     }
    ],
-   "updatedAt": "2026-12-08T11:55:00Z"
+   "updatedAt": "2026-12-09T12:15:00Z"
   },
   "nfl": {
    "brief": [
-    "Seattle routed Dallas 36-10 on Monday Night Football as Zach Charbonnet and tight end AJ Barner each ran for two touchdowns and the Seahawks piled up 208 rushing yards.",
-    "Dak Prescott committed three turnovers, two interceptions and a lost fumble, as the Cowboys fell to 5-8 while Seattle improved to 7-5 in the NFC playoff race.",
-    "The Chargers fired offensive coordinator Mike McDaniel after 12 games, with Los Angeles 31st in offensive points per game and last in offensive touchdowns.",
-    "Washington's Jayden Daniels aims to play in Week 14 after tests showed no ankle damage, while Atlanta's Michael Penix Jr. will miss the game with a shoulder injury.",
-    "Jacksonville signed running back J.K. Dobbins, per report, with Bhayshul Tuten ailing.",
+    "Minnesota edge rusher Andrew Van Ginkel needs shoulder surgery and will miss the rest of the season, a major blow before Thursday's game at New England.",
+    "Jerry Jones said he will not make an in-season coaching change after Dallas's 36-10 loss at Seattle, the worst of Brian Schottenheimer's tenure.",
+    "Eli Manning, Rob Gronkowski and Ben Roethlisberger are among 25 players advancing in Pro Football Hall of Fame voting, with the list cut to 13 in three weeks.",
+    "Detroit's Jahmyr Gibbs is chasing Chris Johnson's yards-from-scrimmage record while Seattle's Jaxon Smith-Njigba chases Calvin Johnson's receiving-yards record in a tight Offensive Player of the Year race.",
     "Week 14 opens Thursday with Vikings at Patriots, and Sunday night brings Bills at Packers."
    ],
    "headlines": [
     {
      "source": "CBS Sports",
-     "title": "Seahawks overpower Cowboys 36-10 behind four rushing touchdowns",
-     "url": "https://www.cbssports.com/nfl/news/seahawks-overpower-cowboys-36-10-behind-four-rushing-touchdowns/"
+     "title": "Vikings lose key defensive playmaker for remainder of the season, per report",
+     "url": "https://www.cbssports.com/nfl/news/vikings-lose-andrew-van-ginkel-for-rest-of-season-injury-update/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Jerry Jones insists he won't make in-season coaching change: 'I don't owe y'all an answer'",
+     "url": "https://www.cbssports.com/nfl/news/jerry-jones-wont-fire-brian-schottenheimer-cowboys-coaching-change/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Top Seahawks takeaways from 36-10 drubbing of Cowboys",
-     "url": "https://sports.yahoo.com/nfl/articles/top-seahawks-takeaways-36-10-051353128.html"
+     "title": "Vikings lose sack leader to injury ahead of Patriots game",
+     "url": "https://sports.yahoo.com/nfl/articles/vikings-lose-sack-leader-injury-000244698.html"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Eli Manning, Rob Gronkowski, Ben Roethlisberger among 25 players advancing in Pro Football Hall of Fame vote",
+     "url": "https://www.cbssports.com/nfl/news/25-players-advancing-pro-football-hall-of-fame-vote/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Cowboys hit a new low with another embarrassing loss to Seahawks",
-     "url": "https://sports.yahoo.com/nfl/live/cowboys-seahawks-score-live-updates-week-13-monday-night-football-stats-highlights-where-to-watch-235218987.html"
+     "title": "Vikings' Jordan Addison gets notable injury upgrade before Patriots game",
+     "url": "https://sports.yahoo.com/nfl/articles/vikings-jordan-addison-gets-notable-015059024.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Chargers fire offensive coordinator Mike McDaniel: Stint with Justin Herbert ends after 12 games",
-     "url": "https://www.cbssports.com/nfl/news/chargers-fire-offensive-coordinator-mike-mcdaniel/"
+     "title": "Is the blueprint out on Buffalo? How Patriots handed Bills their only two losses of the season",
+     "url": "https://www.cbssports.com/nfl/news/is-the-blueprint-out-on-buffalo-how-patriots-handed-bills-their-only-two-losses-of-the-season/"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Historic OPOY race: Jahmyr Gibbs, Jaxon Smith-Njigba battle for award as both look to rewrite record books",
+     "url": "https://www.cbssports.com/nfl/news/historic-opoy-race-jahmyr-gibbs-jaxon-smith-njigba-award-rewrite-record-books/"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Why Seahawks are back after huge NFC win over Cowboys on MNF",
-     "url": "https://sports.yahoo.com/nfl/articles/why-seahawks-back-huge-nfc-073639684.html"
+     "title": "Vikings-Patriots First Injury Report",
+     "url": "https://sports.yahoo.com/nfl/articles/vikings-patriots-first-injury-report-011759076.html"
     },
     {
      "source": "CBS Sports",
-     "title": "Jayden Daniels injury: Commanders QB aims to play in Week 14 after tests reveal no ankle damage",
-     "url": "https://www.cbssports.com/nfl/news/jayden-daniels-injury-update-commanders-titans/"
-    },
-    {
-     "source": "Yahoo Sports",
-     "title": "Winners, losers as Seahawks crush Cowboys 36-10 on Monday Night Football",
-     "url": "https://sports.yahoo.com/nfl/articles/winners-losers-seahawks-crush-cowboys-232815535.html"
+     "title": "North Carolina's Bill Belichick stiff arms NFL speculation ahead of Tar Heels' Mayo Bowl date with Illinois",
+     "url": "https://www.cbssports.com/nfl/news/bill-belichick-nfl-north-carolina-bowl/"
     },
     {
      "source": "CBS Sports",
-     "title": "Michael Penix Jr. to miss Week 14 with shoulder injury as Falcons' quarterback woes intensify",
-     "url": "https://www.cbssports.com/nfl/news/michael-penix-jr-ruled-out-for-week-13-matchup-vs-lions-with-shoulder-injury/"
+     "title": "NFL playoff picture: Ranking NFC wild card contenders with Packers, Rams, Seahawks in tie",
+     "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-ranking-nfc-wild-card-contenders-packers-rams-seahawks/"
     },
     {
      "source": "CBS Sports",
-     "title": "Will Chargers fire Jim Harbaugh? Why Mike McDaniel's ouster as OC might save coach's job during lost season",
-     "url": "https://www.cbssports.com/nfl/news/will-chargers-fire-jim-harbaugh-mike-mcdaniels-ouster-oc-save-coach-job-lost-season/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "NFL playoff picture, standings: Broncos, Chiefs inch closer to AFC's No. 1 seed as Bills give ground",
-     "url": "https://www.cbssports.com/nfl/news/2026-nfl-playoff-picture-standings-broncos-chiefs-nfc-afc-bills/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "J.K. Dobbins signs with Jaguars: Jacksonville adds former Broncos RB with Bhayshul Tuten ailing, per report",
-     "url": "https://www.cbssports.com/nfl/news/j-k-dobbins-signs-jaguars-jacksonville-broncos-rb-bhayshul-tuten-ailing-report/"
-    },
-    {
-     "source": "CBS Sports",
-     "title": "Giants' Malik Nabers explains sideline outburst directed at J.J. McCarthy, teammate downplays incident",
-     "url": "https://www.cbssports.com/nfl/news/malik-nabers-j-j-mccarthy-sideline-outburst-giants-qb/"
+     "title": "Prisco's NFL Week 14 Power Rankings: Steelers changing the narrative, Bears climb to No. 2",
+     "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-14-power-rankings-steelers-changing-narrative-bears-climb/"
     }
    ],
-   "updatedAt": "2026-12-08T11:55:00Z"
+   "updatedAt": "2026-12-09T12:15:00Z"
   },
   "soccer": {
    "brief": [
-    "Sevilla thrashed winless Málaga 6–1 in Monday's Andalusian derby, with Ruben Vargas scoring twice, to climb to fifth in La Liga.",
-    "Notts County won 4–2 at Guiseley to close the FA Cup second round, and the third-round draw set up Chelsea vs. Manchester United and Nottingham Forest vs. Liverpool among six all-Premier League ties, with Arsenal at Bradford.",
-    "The Champions League's sixth matchday starts tonight with Barcelona hosting Man City, Aston Villa hosting PSG and Bayern hosting Slavia Praha, and Arsenal host leaders Real Madrid on Wednesday.",
-    "Declan Rice signed a new long-term contract with Premier League leaders Arsenal.",
-    "In Thursday's Europa League, perfect Bournemouth host Viktoria Plzeň, and Brighton host Monaco in the Conference League.",
-    "K League 1's last-placed Gwangju visit Seoul E-Land on Wednesday in the first leg of the promotion-relegation playoff, with the return in Gwangju on Saturday.",
-    "In the Championship tonight, joint leaders Wolves visit QPR and West Brom host Cardiff."
+    "Fermín López and Raphinha scored as Barcelona beat Man City 2–1 to go top of the Champions League table, with Erling Haaland's goal not enough for City.",
+    "Slavia Praha stunned Bayern 5–3 in Munich, with David Jurásek and Oskar Kubiak each scoring twice to end Bayern's long unbeaten Champions League home record.",
+    "Willian Pacho's 89th-minute equalizer rescued a 1–1 draw for PSG at Aston Villa after Leon Goretzka's opener, and Mason Mount scored in Man United's 1–1 draw with RB Leipzig.",
+    "Matchday 6 concludes tonight with Arsenal hosting leaders Real Madrid, Liverpool hosting Porto and Real Betis hosting Como.",
+    "In the Championship, Wolves won 1–0 at QPR to go three points clear, Middlesbrough won 2–0 at West Ham and West Brom drew 1–1 with Cardiff.",
+    "Thursday's Europa League has Bournemouth hosting Viktoria Plzeň, with Brighton hosting Monaco in the Conference League.",
+    "Seoul E-Land hosted Gwangju on Wednesday in the first leg of the K League promotion-relegation playoff, with the return in Gwangju on Saturday."
    ],
    "headlines": [
     {
+     "source": "Yahoo Sports",
+     "title": "Barcelona beat Manchester City 2-1 to go top of the Champions League table",
+     "url": "https://sports.yahoo.com/soccer/articles/barcelona-beat-manchester-city-2-071300689.html"
+    },
+    {
+     "source": "CBS Sports",
+     "title": "Slavia Prague stun Bayern Munich 5-3 in Champions League as woes mount for German giants",
+     "url": "https://www.cbssports.com/soccer/news/slavia-prague-stun-bayern-munich-5-3-in-champions-league-as-woes-mount-for-german-giants/"
+    },
+    {
      "source": "GOAL",
-     "title": "Sevilla beat Malaga 6-1 in Andalusian derby as Fofana scores again",
-     "url": "https://www.goal.com/en-in/news/sevilla-beat-malaga-6-1-in-andalusian-derby-as-fofana-scores-again/blt89e05cf620e515ab"
+     "title": "'One of the worst matches that we played!' - Luis Enrique blasts sloppy PSG despite late Willian Pacho rescue at Aston Villa",
+     "url": "https://www.goal.com/en-qa/news/luis-enrique-blasts-sloppy-psg-willian-pacho-rescue-aston-villa-champions-league/bltff3f5fbec43eb7fa"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Full FA Cup third round draw with Mauricio Pochettino set for reunion while Arsenal face Bradford",
-     "url": "https://sports.yahoo.com/soccer/articles/full-fa-cup-third-round-203704806.html"
-    },
-    {
-     "source": "GOAL",
-     "title": "Rice signs new long-term Arsenal deal",
-     "url": "https://www.goal.com/en-us/news/declan-rice-signs-new-arsenal-contract-until-2031/blt81efb7582a2c9e51"
+     "title": "Slavia Prague end Bayern Munich's 40-match unbeaten Champions League home record with 5-3 victory",
+     "url": "https://sports.yahoo.com/soccer/articles/slavia-prague-end-bayern-munichs-223926556.html"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Barcelona vs Manchester City, Champions League: Preview",
-     "url": "https://sports.yahoo.com/soccer/articles/barcelona-vs-manchester-city-champions-040000232.html"
-    },
-    {
-     "source": "GOAL",
-     "title": "Emery issues PSG warning over Villa star Mbaye",
-     "url": "https://www.goal.com/en-us/news/unai-emery-psg-aston-villa-gbp47m-sensation-ibrahim-mbaye-champions-league/bltf4004d65e632d5d9"
+     "title": "Aston Villa suffer late heartbreak as PSG snatch Champions League draw",
+     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-suffer-heartbreak-psg-221505209.html"
     },
     {
      "source": "Yahoo Sports",
-     "title": "Aston Villa v PSG predicted XI: Leon Goretzka to start as Unai Emery looks to combat PSG midfield",
-     "url": "https://sports.yahoo.com/soccer/articles/aston-villa-v-psg-predicted-060319297.html"
-    },
-    {
-     "source": "GOAL",
-     "title": "Pochettino admits impossible to relax as Man Utd boss",
-     "url": "https://www.goal.com/en-us/news/mauricio-pochettino-manchester-united-pressure-protesting-fans-rb-leipzig/blt48c1e20563885015"
+     "title": "Man Utd survive Leipzig onslaught to earn Champions League point",
+     "url": "https://sports.yahoo.com/soccer/articles/united-survive-leipzig-onslaught-earn-220814139.html"
     },
     {
      "source": "GOAL",
@@ -3007,25 +2986,259 @@
      "url": "https://www.goal.com/en-us/news/manuel-pellegrini-real-betis-como-champions-league-cesc-fabregas/blt54511ae1a4ae1aa8"
     },
     {
+     "source": "GOAL",
+     "title": "Man Utd and Spurs alerted as Watkins eyes shock Prem return",
+     "url": "https://www.goal.com/en-us/news/man-utd-tottenham-alerted-unsettled-ollie-watkins-eyes-shock-january-premier-league-return/blt6d8ea8c3cde759b7"
+    },
+    {
      "source": "Yahoo Sports",
-     "title": "Five of the best European fixtures to watch this midweek",
-     "url": "https://sports.yahoo.com/soccer/articles/five-best-european-fixtures-watch-080200291.html"
+     "title": "Bayern Munich player ratings vs Slavia Prague: Olise stands alone as Ulreich and Kim implode in 5-3 Champions League shock",
+     "url": "https://uk.sports.yahoo.com/news/bayern-munich-player-ratings-vs-225742264.html"
     },
     {
      "source": "GOAL",
-     "title": "'He is a problem!' - Scholes delivers brutal verdict on Odegaard",
-     "url": "https://www.goal.com/en-us/news/paul-scholes-martin-odegaard-problem-arsenal-title-race/blt3f384da22962a685"
-    },
-    {
-     "source": "GOAL",
-     "title": "Beukema calls on Napoli to deliver amid Allegri crisis",
-     "url": "https://www.goal.com/en-us/news/sam-beukema-napoli-max-allegri-club-brugge-champions-league/blt244520c2394137bc"
+     "title": "Napoli lead €18m Andre Luiz race as De Bruyne talks delay deal",
+     "url": "https://www.goal.com/en-us/news/napoli-lead-race-corinthians-midfielder-andre-luiz-kevin-de-bruyne-talks-delay-deal/blt934b673c4bf7c441"
     }
    ],
-   "updatedAt": "2026-12-08T11:55:00Z"
+   "updatedAt": "2026-12-09T12:15:00Z"
   }
  },
  "articles": [
+  {
+   "id": "time-f75790947a74",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-09T09:35:53Z",
+   "source": "time",
+   "summary": "Trump publicly urged the Federal Reserve to cut rates before an expected quarter-point hike, and reports said an aide emailed Fed governors with the same message.",
+   "title": "'Very Unfair!': Trump Sends Message to Fed Urging Rate Cut Ahead of Expected Hike",
+   "url": "https://time.com/article/2026/12/09/trump-federal-reserve-rate-hike-kevin-warsh-inflation/"
+  },
+  {
+   "id": "pbs-b55ed8042413",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-09T00:29:17Z",
+   "source": "pbs",
+   "summary": "The Senate rejected, 50-49, a resolution of disapproval against President Trump's civilian nuclear deal with Saudi Arabia, effectively affirming the agreement.",
+   "title": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+   "url": "https://pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia"
+  },
+  {
+   "id": "pbs-a705aea939ba",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T23:55:00Z",
+   "source": "pbs",
+   "summary": "With a Friday funding deadline, the House is pushing a stopgap through mid-March while Senate Republicans want to bundle top agenda items into one larger bill.",
+   "title": "House and Senate Republicans at odds over how to avoid government shutdown",
+   "url": "https://www.pbs.org/newshour/show/house-and-senate-republicans-at-odds-over-how-to-avoid-government-shutdown"
+  },
+  {
+   "id": "time-5e810b48516f",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T21:22:12Z",
+   "source": "time",
+   "summary": "The administration proposed loosening rocket launch safety and population exposure rules, a change that would favor the space industry and has drawn criticism.",
+   "title": "Trump Administration Moves to Ease Rocket Launch Safety Laws",
+   "url": "https://time.com/article/2026/12/08/trump-administration-rocket-launch-safety-laws/"
+  },
+  {
+   "id": "time-c52064eadbb1",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T21:18:19Z",
+   "source": "time",
+   "summary": "NYC Mayor Mamdani proposed higher city income and business taxes, estimated to raise over $8 billion a year, which would need approval from state lawmakers.",
+   "title": "Zohran Mamdani Unveils 'Tax The Rich' Proposal. Here's How It Would Work",
+   "url": "https://time.com/article/2026/12/08/zohran-mamdani-unveils-tax-the-rich-proposal-here-s-how-it-would-work/"
+  },
+  {
+   "id": "time-12f01c5a83c0",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T20:40:35Z",
+   "source": "time",
+   "summary": "Communications Director Stephen Cheung said he will leave the White House at the start of the new year for the private sector.",
+   "title": "White House Communications Director Stephen Cheung Leaving White House",
+   "url": "https://time.com/article/2026/12/08/white-house-communication-director-announces-departure/"
+  },
+  {
+   "id": "npr-e983a6dd15a9",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T20:34:56Z",
+   "source": "npr",
+   "summary": "Israeli filmmakers Yuval Abraham and Rachel Szor argue that a military term for collateral damage has made civilian deaths in Gaza seem routine.",
+   "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers"
+  },
+  {
+   "id": "npr-aabd4d50dd5d",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T19:00:00Z",
+   "source": "npr",
+   "summary": "This year's Arctic Report Card says the region is warming faster than the rest of the planet; scientists completed it after federal funding ended.",
+   "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic"
+  },
+  {
+   "id": "time-dddaf964811d",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T18:31:58Z",
+   "source": "time",
+   "summary": "Zelensky urged the U.S. to keep troops in Europe after Trump threatened troop withdrawals and aid cuts tied to a possible government shutdown.",
+   "title": "Zelensky Calls for Europe-U.S. Unity as Trump Threatens to Pull Troops and Cut Ukraine Aid",
+   "url": "https://time.com/article/2026/12/08/trump-threatens-pull-us-troops-cut-ukraine-aid-zelensky-response/"
+  },
+  {
+   "id": "npr-6295d74c8463",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T18:31:00Z",
+   "source": "npr",
+   "summary": "The EEOC voted 2-1 to end a longstanding requirement that employers report workforce race and sex data, which the agency used to look for job discrimination.",
+   "title": "Trump's EEOC overturns 1966 rule requiring companies to report workers' race and sex",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069289/eeoc-data-discrimination-employment"
+  },
+  {
+   "id": "time-644887171145",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T17:44:19Z",
+   "source": "time",
+   "summary": "Ocasio-Cortez's choice to seek a Senate seat instead of the presidency reshapes the progressive lane of the 2028 Democratic field.",
+   "title": "AOC's Decision Upends 2028 Presidential Race—and Leaves a Void on the Left",
+   "url": "https://time.com/article/2026/12/08/aoc-decision-upends-2028-presidential-field-leaves-void-on-left/"
+  },
+  {
+   "id": "time-077c613bbf76",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T17:10:58Z",
+   "source": "time",
+   "summary": "NASA released early images from the Nancy Grace Roman Space Telescope, which will later study exoplanets and dark energy.",
+   "title": "New NASA Space Telescope Images Reveal a Dazzling Look at our Galaxy—and Beyond",
+   "url": "https://time.com/article/2026/12/08/nasa-nancy-grace-roman-space-telescope-images/"
+  },
+  {
+   "id": "npr-4353b0978b34",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T15:48:09Z",
+   "source": "npr",
+   "summary": "After an Ebola death in the Democratic Republic of Congo, the burial was complicated by logistical problems, including a missing coffin.",
+   "title": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+   "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo"
+  },
+  {
+   "id": "e360-eb593c70fc9b",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T15:24:00Z",
+   "source": "e360",
+   "summary": "An analysis found hundreds of Chinese traditional medicine listings claiming pangolin, leopard or other threatened species parts, raising questions about their sourcing.",
+   "title": "Where Do the Rare Wildlife Parts Used in Chinese Medicine Come From?",
+   "url": "https://e360.yale.edu/digest/chinese-medicine-wildlife"
+  },
+  {
+   "id": "time-8fbc5e7bbd62",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T14:54:33Z",
+   "source": "time",
+   "summary": "Ocasio-Cortez announced she will run for the Senate seat being vacated by Chuck Schumer, forgoing a 2028 presidential campaign.",
+   "title": "Alexandria Ocasio-Cortez Announces 2028 Senate Bid for Schumer's Seat",
+   "url": "https://time.com/article/2026/12/08/aoc-bid-schumer-senate-seat/"
+  },
+  {
+   "id": "time-503ddc703819",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T14:41:02Z",
+   "source": "time",
+   "summary": "Lawmakers in Saxony-Anhalt elected an AfD member as state premier, the first far-right regional government in Germany since World War II.",
+   "title": "Far-Right Party to Govern German State for First Time Since World War II",
+   "url": "https://time.com/article/2026/12/08/far-right-party-afd-to-govern-german-state/"
+  },
+  {
+   "id": "npr-667b7f9d574c",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T13:59:29Z",
+   "source": "npr",
+   "summary": "The death of a Chinese chef in New York has drawn anger in China and tributes from Asian celebrities, with some raising concerns about discrimination and safety.",
+   "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute"
+  },
+  {
+   "id": "npr-a5950d741e1e",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T13:58:43Z",
+   "source": "npr",
+   "summary": "Rep. Alexandria Ocasio-Cortez announced she will seek the Senate seat held by Chuck Schumer, whose term ends at the close of 2028.",
+   "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+  },
+  {
+   "id": "npr-8edb41b4ccdc",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T12:29:28Z",
+   "source": "npr",
+   "summary": "Ulrich Siegmund of the Alternative for Germany won the governorship of Saxony-Anhalt, the first far-right leader of a German state since World War II.",
+   "title": "A far-right party will lead a German state for the first time since the Nazi era",
+   "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+  },
+  {
+   "id": "pbs-22edba1ea575",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T12:00:00Z",
+   "source": "pbs",
+   "summary": "Britain announced a ban on social media use for children under 16.",
+   "title": "UK announces ban on social media for children under 16",
+   "url": "https://www.pbs.org/newshour/world/uk-announces-ban-on-social-media-for-children-under-16"
+  },
+  {
+   "id": "pbs-8dd660aeda74",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T12:00:00Z",
+   "source": "pbs",
+   "summary": "A U.S. indictment alleges a Chinese executive working on behalf of Megaspeed diverted Nvidia AI chips to China.",
+   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges",
+   "url": "https://www.pbs.org/newshour/nation/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-u-s-indictment-alleges"
+  },
+  {
+   "id": "pbs-92dbfecd67fe",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T12:00:00Z",
+   "source": "pbs",
+   "summary": "A Utah judge dismissed the murder case against a man who had spent decades on death row.",
+   "title": "Utah judge throws out murder case against man who spent decades on death row",
+   "url": "https://www.pbs.org/newshour/nation/utah-judge-throws-out-murder-case-against-man-who-spent-decades-on-death-row"
+  },
+  {
+   "id": "pbs-a2e83bbcbd1f",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T12:00:00Z",
+   "source": "pbs",
+   "summary": "Ukrainian President Volodymyr Zelenskyy urged Washington to pressure Russia after President Trump threatened to cut aid to Ukraine.",
+   "title": "Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid to Ukraine",
+   "url": "https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine"
+  },
+  {
+   "id": "pbs-ea1470576132",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T12:00:00Z",
+   "source": "pbs",
+   "summary": "Treasury Secretary Scott Bessent and DNI Jay Clayton announced new sanctions against shipping facilitators the administration says are helping Iran.",
+   "title": "WATCH: Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran",
+   "url": "https://www.pbs.org/newshour/economy/watch-bessent-and-clayton-announce-new-sanctions-against-illicit-shipping-facilitators-helping-iran"
+  },
+  {
+   "id": "pbs-fd1d68fc1f4f",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T12:00:00Z",
+   "source": "pbs",
+   "summary": "New York City Mayor Zohran Mamdani outlined a plan to raise taxes on high earners and businesses.",
+   "title": "NYC Mayor Mamdani wants to 'tax the rich.' Here's how he wants to do it",
+   "url": "https://www.pbs.org/newshour/politics/nyc-mayor-mamdani-wants-to-tax-the-rich-heres-how-he-wants-to-do-it"
+  },
+  {
+   "id": "npr-4d40195028e1",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T11:52:35Z",
+   "source": "npr",
+   "summary": "Rep. Don Beyer discusses the roughly $300 million funding source for Trump's proposed Washington arch and how Democrats could challenge it in January.",
+   "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress"
+  },
   {
    "id": "time-47e9076da37a",
    "added": "2026-12-08T11:30:00Z",
@@ -3036,6 +3249,33 @@
    "url": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/"
   },
   {
+   "id": "npr-76c79e51c95b",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T10:00:00Z",
+   "source": "npr",
+   "summary": "Most economists and demographers warn a shrinking U.S. population would have serious consequences, while the Trump administration views the decline as a success.",
+   "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline"
+  },
+  {
+   "id": "npr-91a875e44a68",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T10:00:00Z",
+   "source": "npr",
+   "summary": "An Arizona case before the Supreme Court examines how far states can go in purging voter rolls and requiring citizenship documents for federal voter registration.",
+   "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+  },
+  {
+   "id": "npr-d6daf24644b1",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-08T10:00:00Z",
+   "source": "npr",
+   "summary": "Austin-based Aalo Atomics aims to begin producing small nuclear plants in factories within a few years, amid administration efforts to ease rules for small reactors.",
+   "title": "Inside one company's plans to mass-produce nuclear power",
+   "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump"
+  },
+  {
    "id": "time-87a2cb7bc446",
    "added": "2026-12-08T11:30:00Z",
    "published": "2026-12-08T09:30:00Z",
@@ -3043,6 +3283,24 @@
    "summary": "Trump defended using $300 million from a TikTok legal settlement for Washington projects, drawing criticism from some Republicans and Democrats over its legality.",
    "title": "Trump Says He's 'Entitled' to Use TikTok Settlement to Pay for D.C. Projects",
    "url": "https://time.com/article/2026/12/08/trump-tiktok-settlement-fund-projects-washington-dc/"
+  },
+  {
+   "id": "pbs-9bfb8e4833ba",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-07T23:57:39Z",
+   "source": "pbs",
+   "summary": "Senate Democratic leader Chuck Schumer outlined plans for the new majority, including bills on stock trading, health care and tariffs, and opposition to Iran war funding.",
+   "title": "Schumer says Democrats will launch new majority with bills on stock trading, healthcare and tariffs",
+   "url": "https://www.pbs.org/newshour/politics/schumer-says-democrats-will-launch-new-majority-with-bills-on-stock-trading-healthcare-and-tariffs"
+  },
+  {
+   "id": "pbs-025cb1e865a6",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-07T23:43:54Z",
+   "source": "pbs",
+   "summary": "Ukraine's army chief reports lower battlefield losses and a stabilized front in places, while calling Kostiantynivka the hardest area to hold.",
+   "title": "Ukraine army chief says battlefield losses fell 25% after reinforcement changes",
+   "url": "https://www.pbs.org/newshour/world/ukraine-army-chief-says-battlefield-losses-fell-25-after-reinforcement-changes"
   },
   {
    "id": "npr-f1bd01c60035",
@@ -3063,6 +3321,15 @@
    "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
   },
   {
+   "id": "pbs-231304579572",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-07T21:30:35Z",
+   "source": "pbs",
+   "summary": "The U.S. has excluded South Africa from the G20 summit in Florida amid a diplomatic rift between the two countries.",
+   "title": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+   "url": "https://www.pbs.org/newshour/world/why-the-trump-administration-has-barred-south-africa-from-the-g20-summit-in-florida"
+  },
+  {
    "id": "time-3ed6c20677ea",
    "added": "2026-12-08T11:30:00Z",
    "published": "2026-12-07T21:20:55Z",
@@ -3070,6 +3337,24 @@
    "summary": "Congressional agriculture leaders agreed to delay by two years new state cost-sharing requirements for SNAP benefits, which experts say could ease pressure on state budgets.",
    "title": "Key Lawmakers Strike a Deal to Delay SNAP Changes. Here's What It Could Mean for Food Assistance",
    "url": "https://time.com/article/2026/12/07/snap-food-assistance-delay-farm-bill/"
+  },
+  {
+   "id": "pbs-59aeb3bc9daa",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-07T21:17:22Z",
+   "source": "pbs",
+   "summary": "A bipartisan compromise would require military and civilian aircraft in crowded airspace to carry pilot-alert systems, with an exception for high-security missions.",
+   "title": "Congress poised to vote on aviation safety reforms to prevent another D.C. midair collision",
+   "url": "https://www.pbs.org/newshour/nation/congress-poised-to-vote-on-aviation-safety-reforms-to-prevent-another-d-c-midair-collision"
+  },
+  {
+   "id": "pbs-8c17a55547fa",
+   "added": "2026-12-09T12:00:00Z",
+   "published": "2026-12-07T21:01:43Z",
+   "source": "pbs",
+   "summary": "A deep-sea vessel has restarted the search for MH370 in the southern Indian Ocean over a planned 60-day period.",
+   "title": "Malaysia resumes search for MH370 airliner missing for 12 years",
+   "url": "https://www.pbs.org/newshour/world/malaysia-resumes-search-for-mh370-airliner-missing-for-12-years"
   },
   {
    "id": "time-241ebcda4827",
@@ -3324,195 +3609,6 @@
    "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
   },
   {
-   "id": "npr-25887d852a25",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T12:00:00Z",
-   "source": "npr",
-   "summary": "An immune protein found in iguanas shows strong activity against dengue, yellow fever and West Nile viruses, though human use remains distant.",
-   "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
-   "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas"
-  },
-  {
-   "id": "time-00474028260b",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T12:00:00Z",
-   "source": "time",
-   "summary": "Senate Democratic leader Chuck Schumer will leave office in 2028, ending a congressional career of nearly five decades.",
-   "title": "Chuck Schumer to Retire in 2028 After Nearly Five Decades in Congress",
-   "url": "https://time.com/article/2026/12/06/chuck-schumer-to-retire-in-2028-after-nearly-five-decades-in-congress/"
-  },
-  {
-   "id": "time-140dcb381ad9",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T12:00:00Z",
-   "source": "time",
-   "summary": "Israeli opposition leader Gadi Eisenkot says he has formed a minority government, setting up a parliamentary vote to replace Benjamin Netanyahu.",
-   "title": "Eisenkot Says He Has Formed a Government, Setting Up Vote to Oust Netanyahu",
-   "url": "https://time.com/article/2026/12/06/gadi-eisenkot-israel-minority-government-netanyahu/"
-  },
-  {
-   "id": "time-bfc6bfe73520",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T12:00:00Z",
-   "source": "time",
-   "summary": "Lebanon's army faces mounting challenges as United Nations peacekeeping forces prepare to withdraw from the country.",
-   "title": "The Challenge Facing Lebanon's Army as U.N. Peacekeepers Prepare to Leave",
-   "url": "https://time.com/article/2026/12/06/the-challenge-facing-lebanon-s-army-as-u-n-peacekeepers-prepare-to-leave/"
-  },
-  {
-   "id": "npr-b41d9329399f",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T10:00:00Z",
-   "source": "npr",
-   "summary": "A new 23-hours-a-day, five-days-a-week stock trading schedule has begun, and many Wall Street professionals are skeptical of its impact.",
-   "title": "You can now trade stocks almost around the clock, 5 days a week. Not many are happy",
-   "url": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it"
-  },
-  {
-   "id": "npr-df38ac007322",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T10:00:00Z",
-   "source": "npr",
-   "summary": "A 30-year-old former ISIS fighter has returned to Minneapolis, where he assists U.S. authorities while rebuilding his life after serious injuries.",
-   "title": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
-   "url": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds"
-  },
-  {
-   "id": "npr-ad0bea5dd336",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T09:20:25Z",
-   "source": "npr",
-   "summary": "A truck fire in a tunnel in southeastern China trapped vehicles and killed 26 passengers on a long-distance bus, according to state media.",
-   "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-   "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
-  },
-  {
-   "id": "npr-5372474c446c",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T08:53:14Z",
-   "source": "npr",
-   "summary": "Barrick halted work at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans.",
-   "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
-   "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
-  },
-  {
-   "id": "npr-3cf9cfdf5356",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-06T00:28:49Z",
-   "source": "npr",
-   "summary": "Trump renamed two California landmarks after John Wayne following Orange County's removal of the actor's name from its airport.",
-   "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change"
-  },
-  {
-   "id": "npr-22fca70e3f24",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-05T22:30:54Z",
-   "source": "npr",
-   "summary": "The U.S. military executed Nidal Hasan by firing squad for the 2009 Fort Hood shooting that killed 13 people.",
-   "title": "Fort Hood shooter executed by army firing squad",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad"
-  },
-  {
-   "id": "npr-00123aaa7e41",
-   "added": "2026-12-07T11:55:00Z",
-   "published": "2026-12-05T22:01:00Z",
-   "source": "npr",
-   "summary": "UN Ambassador Mike Waltz will become White House press secretary on Jan. 1, filling a role largely vacant since summer.",
-   "title": "What you need to know about new White House press secretary Mike Waltz",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
-  },
-  {
-   "id": "pbs-860cd83028ab",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T20:46:34Z",
-   "source": "pbs",
-   "summary": "LULAC says a 48-year-old man shot by ICE agents after they stopped his work crew in San Antonio is in critical but stable condition.",
-   "title": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-   "url": "https://www.pbs.org/newshour/nation/man-shot-by-ice-in-san-antonio-in-critical-but-stable-condition-hispanic-civil-rights-group-says"
-  },
-  {
-   "id": "pbs-3f80163dc865",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T18:22:37Z",
-   "source": "pbs",
-   "summary": "Luigi Mangione apologized for killing UnitedHealthcare CEO Brian Thompson ahead of his federal sentencing later this month, rejecting the idea that he is a hero.",
-   "title": "Luigi Mangione says he's 'not a hero,' apologizes for killing UnitedHealthcare CEO",
-   "url": "https://www.pbs.org/newshour/nation/luigi-mangione-says-hes-not-a-hero-apologizes-for-killing-unitedhealthcare-ceo"
-  },
-  {
-   "id": "pbs-58ed79035faa",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T17:13:08Z",
-   "source": "pbs",
-   "summary": "Days after Orange County dropped John Wayne's name from its airport over his past racist remarks, Trump renamed a California national forest after the actor.",
-   "title": "Trump renames California national forest after John Wayne days after airport removal",
-   "url": "https://www.pbs.org/newshour/nation/trump-renames-california-national-forest-after-john-wayne-days-after-airport-removal"
-  },
-  {
-   "id": "pbs-e682baafdfaa",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T17:03:49Z",
-   "source": "pbs",
-   "summary": "At the Doha Forum, Iran's foreign minister called the war with the U.S. dangerous, and Qatar said mediation efforts face many challenges.",
-   "title": "Iran says war with U.S. remains volatile as leaders at Doha Forum voice frustration",
-   "url": "https://www.pbs.org/newshour/world/iran-says-war-with-u-s-remains-volatile-as-leaders-at-doha-forum-voice-frustration"
-  },
-  {
-   "id": "pbs-7905f5911ff9",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T16:49:09Z",
-   "source": "pbs",
-   "summary": "A federal judge in Boston vacated a policy requiring lawfully admitted refugees awaiting green cards to return to custody, granting class certification to the plaintiffs.",
-   "title": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
-   "url": "https://www.pbs.org/newshour/politics/judge-strikes-down-trump-administration-policy-that-allows-detention-of-refugees-in-country-legally"
-  },
-  {
-   "id": "pbs-b25d9fab592a",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T16:07:12Z",
-   "source": "pbs",
-   "summary": "A 42-year-old Chinese immigrant chef died after being beaten on a New York City subway train and platform; three teens, including a 12-year-old, are charged.",
-   "title": "Chinese immigrant chef dies after NYC subway attack, 12-year-old among charged",
-   "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged"
-  },
-  {
-   "id": "pbs-b3ec9a77144b",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T15:52:19Z",
-   "source": "pbs",
-   "summary": "The military executed Nidal Hasan by firing squad at Fort Hood for the 2009 shooting that killed 13, the first U.S. military execution since 1961.",
-   "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
-   "url": "https://www.pbs.org/newshour/nation/army-firing-squad-is-set-to-execute-nidal-hasan-for-fatally-shooting-13-at-fort-hood"
-  },
-  {
-   "id": "pbs-3c59a4efb9fb",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T15:42:04Z",
-   "source": "pbs",
-   "summary": "House committees said Nvidia CEO Jensen Huang answered \"I do not recall\" or \"I don't know\" more than 200 times in a closed-door interview.",
-   "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
-   "url": "https://www.pbs.org/newshour/politics/nvidia-ceo-huang-said-he-did-not-know-or-could-not-recall-more-than-200-times-in-private-interview"
-  },
-  {
-   "id": "pbs-a9910c136bed",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T15:29:06Z",
-   "source": "pbs",
-   "summary": "Trump named UN Ambassador Mike Waltz White House press secretary starting Jan. 1, filling a role largely vacant since Karoline Leavitt left in August.",
-   "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-   "url": "https://www.pbs.org/newshour/politics/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
-  },
-  {
-   "id": "npr-e5301f35c1ad",
-   "added": "2026-12-06T11:55:00Z",
-   "published": "2026-12-05T12:39:58Z",
-   "source": "npr",
-   "summary": "A Manatee County commissioner explains how a Florida amendment reducing property tax revenue affects local government budgets.",
-   "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets"
-  },
-  {
    "id": "e360-f3e4697e02a6",
    "added": "2026-12-06T11:55:00Z",
    "published": "2026-12-04T16:14:00Z",
@@ -3520,53 +3616,44 @@
    "summary": "A sweeping federal permitting overhaul was signed into law, reducing public input and environmental safeguards to speed energy and infrastructure projects.",
    "title": "Controversial Permitting Reform Bill Becomes U.S. Law",
    "url": "https://e360.yale.edu/digest/permitting-reform-bill"
-  },
-  {
-   "id": "e360-69292545efd8",
-   "added": "2026-12-04T12:00:00Z",
-   "published": "2026-12-03T11:03:00Z",
-   "source": "e360",
-   "summary": "The Interior Department's strategic plan would offer federal lands to states, localities and tribes, which a former BLM director warns could bring more development.",
-   "title": "A Plan to Sell Off U.S. Public Lands Comes with Steep Risks",
-   "url": "https://e360.yale.edu/features/public-lands-sale-interior-department"
   }
  ],
  "edition": {
-  "no": 59,
-  "date": "2026-12-08"
+  "no": 60,
+  "date": "2026-12-09"
  },
  "extras": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "fact": {
-   "answer": "A metal railing and a wooden bench in the same room are the same temperature. The difference is how fast each pulls heat from your hand. Your skin is warmer than the room, and metal conducts heat much better than wood, so it draws warmth away from your fingers faster, and your nerves read that quick heat loss as cold.\n\nSo the idea that metal is \"colder\" is a trick of sensation. The effect also runs in reverse: when both materials are hotter than your hand, the metal feels hotter than the wood.\n\nThat's why a metal door handle can feel icy on a winter morning while a wooden one doesn't, and why metal sitting in the sun can feel hotter than wood beside it.",
-   "question": "Why does metal feel colder than wood at the same temperature?",
+   "answer": "Inside the oven, a part called a magnetron produces microwaves, a form of electromagnetic radiation similar to radio waves. They bounce off the metal walls and are absorbed by the food, making its water molecules vibrate; the friction between molecules produces the heat that cooks it.\n\nA common myth is that microwaves cook food from the inside out. In thick foods, the waves heat the outer layers, and the center cooks mainly as that heat is conducted inward. Microwaving also does not make food radioactive.\n\nThat is why watery foods like fresh vegetables cook quickly, and why metal pans and foil are a bad idea: metal reflects microwaves, which can cook food unevenly and damage the oven.",
+   "question": "How does a microwave oven heat food?",
    "sources": [
     {
-     "name": "University of Illinois Physics",
-     "url": "https://van.physics.illinois.edu/ask/listing/1829"
+     "name": "U.S. FDA",
+     "url": "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens"
     },
     {
-     "name": "HyperPhysics (Georgia State University)",
-     "url": "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html"
+     "name": "U.S. EPA",
+     "url": "https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens"
     }
    ]
   },
-  "updatedAt": "2026-12-08T12:15:00Z",
+  "updatedAt": "2026-12-09T12:25:00Z",
   "word": {
-   "definition": "To all outward appearances; in a way that seems true on the surface but may hide what is really going on.",
-   "example": "The meeting was ostensibly about the budget, but most of the hour went to arguing over next year's hiring plan.",
-   "pos": "adverb",
-   "pron": "ah-STEN-suh-blee",
+   "definition": "To notice or make out something that is hard to see or understand, or to tell one thing apart from another.",
+   "example": "After a few weeks on the team, she could discern which deadlines were firm and which had some give.",
+   "pos": "verb",
+   "pron": "dih-SURN",
    "source": {
     "name": "Merriam-Webster",
-    "url": "https://www.merriam-webster.com/dictionary/ostensibly"
+    "url": "https://www.merriam-webster.com/dictionary/discern"
    },
    "synonyms": [
-    "apparently",
-    "seemingly",
-    "supposedly"
+    "notice",
+    "spot",
+    "see"
    ],
-   "word": "ostensibly"
+   "word": "discern"
   }
  }
 }
